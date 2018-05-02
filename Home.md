@@ -1,3 +1,3 @@
 Welcome to the IWXXM wiki!
 
-Please see information on [UML Development](https://github.com/wmo-im/iwxxm/wiki/UML-Development)
+This wiki is dedicated to the development of IWXXM and information shown may change with time.  For published information on IWXXM please make reference to the [World Meteorological Organisation (WMO) Information System (WIS) Wiki](https://wiswiki.wmo.int/tiki-index.php?page=TT-AvXML&structure=WIS+up).
