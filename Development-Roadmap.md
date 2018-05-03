@@ -1,6 +1,7 @@
 The intention of this page is to record consolidated activities with regard to development of IWXXM.  Readers should aware that items on this page may be changed from time to time.  Furthermore, items and milestones indicated do not imply commitments to have them be made available as indicated.
 
 ## IWXXM 3.1
+(Publication and approval dates TBC)
 * Add SIGWX representations for WAFCs SIGWX products and otherwise ([#42](https://github.com/wmo-im/iwxxm/issues/42))
 * Combine METAR and SPECI products to enable WFS dissemination ([#15](https://github.com/wmo-im/iwxxm/issues/15))
 * Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([#46](https://github.com/wmo-im/iwxxm/issues/46))
