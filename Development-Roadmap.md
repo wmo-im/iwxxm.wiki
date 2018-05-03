@@ -1,4 +1,4 @@
-The intention of this page is to record consolidated activities with regard to development of IWXXM.  Readers should be aware that items on this page may be changed from time to time.  Furthermore, items and milestones indicated do not imply commitments to have them be made available as indicated.
+The intention of this page is to record consolidated activities with regard to development of IWXXM.  Readers should aware that items on this page may be changed from time to time.  Furthermore, items and milestones indicated do not imply commitments to have them be made available as indicated.
 
 ## IWXXM 3.1
 * Add SIGWX representations
