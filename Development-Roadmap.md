@@ -7,5 +7,5 @@ The intention of this page is to record consolidated activities with regard to d
 
 ## IWXXM 3.0
 * Simplify representation with the removal of O&M (#77)
-* Consolidate schematrons to include checking of COLLECT bulletins and WMO Code Registry
+* Consolidate schematrons to include checking of COLLECT bulletins and WMO Code Registry (#32, #60)
 
