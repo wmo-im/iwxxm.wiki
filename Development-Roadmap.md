@@ -6,6 +6,7 @@ The intention of this page is to record consolidated activities with regard to d
 * Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([#46](https://github.com/wmo-im/iwxxm/issues/46))
 
 ## IWXXM 3.0
+(Release candidates to be available in Jun 2018.  Approval expected in May 2019)
 * Simplify representation with the removal of O&M ([#77](https://github.com/wmo-im/iwxxm/issues/77))
 * Add Space Weather Advisory ([#50](https://github.com/wmo-im/iwxxm/issues/50))
 * Add Amendment 78 changes ([#49](https://github.com/wmo-im/iwxxm/issues/49))
