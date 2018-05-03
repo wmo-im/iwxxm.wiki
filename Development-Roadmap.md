@@ -9,6 +9,6 @@ The intention of this page is to record consolidated activities with regard to d
 * Simplify representation with the removal of O&M ([#77](https://github.com/wmo-im/iwxxm/issues/77))
 * Space weather advisory ([#50](https://github.com/wmo-im/iwxxm/issues/50))
 * Amendment 78 to ICAO Annex 3 changes ([#49](https://github.com/wmo-im/iwxxm/issues/49))
-* Consolidate schematrons on checking COLLECT bulletins and WMO Code Registry ([#32](https://github.com/wmo-im/iwxxm/issues/32), [#60](https://github.com/wmo-im/iwxxm/issues/60))
+* Add schematrons to check COLLECT bulletins and WMO Code Registry ([#32](https://github.com/wmo-im/iwxxm/issues/32), [#60](https://github.com/wmo-im/iwxxm/issues/60))
 
 
