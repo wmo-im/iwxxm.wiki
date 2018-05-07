@@ -17,5 +17,5 @@ The intention of this page is to record consolidated activities with regard to d
 * Restructure element RunwayState ([#48](https://github.com/wmo-im/iwxxm/issues/48))
 * Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([#46](https://github.com/wmo-im/iwxxm/issues/48)) 
 * Ensure that minimum information content of failed translation messages is correct ([#41](https://github.com/wmo-im/iwxxm/issues/41))
-
+* Add schema/Schematron checks to ensure that extended content always has a web accessible schema definition ([#29](https://github.com/wmo-im/iwxxm/issues/29))
 
