@@ -15,6 +15,7 @@ The intention of this page is to record consolidated activities with regard to d
 * Add schematrons to check COLLECT bulletins and WMO Code Registry ([#32](https://github.com/wmo-im/iwxxm/issues/32), [#60](https://github.com/wmo-im/iwxxm/issues/60))
 * Simplify element names as per ([#81](https://github.com/wmo-im/iwxxm/issues/72))
 * Restructure element RunwayState ([#48](https://github.com/wmo-im/iwxxm/issues/48))
+* Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([#46](https://github.com/wmo-im/iwxxm/issues/48))
 
 
 
