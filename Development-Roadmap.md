@@ -13,7 +13,6 @@ The intention of this page is to record consolidated activities with regard to d
 * Add Amendment 78 changes ([#49](https://github.com/wmo-im/iwxxm/issues/49))
 * Add support for Amendment 77 TC SIGMET centre and CB positions ([#57](https://github.com/wmo-im/iwxxm/issues/57))
 * Add schematrons to check COLLECT bulletins and WMO Code Registry ([#32](https://github.com/wmo-im/iwxxm/issues/32), [#60](https://github.com/wmo-im/iwxxm/issues/60))
-
 * Modify element names as per #81
 
 
