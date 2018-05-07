@@ -5,7 +5,7 @@ The intention of this page is to record consolidated activities with regard to d
 * Add SIGWX representations for WAFCs SIGWX products and otherwise ([#42](https://github.com/wmo-im/iwxxm/issues/42))
 * Combine METAR and SPECI products to enable WFS dissemination ([#15](https://github.com/wmo-im/iwxxm/issues/15))
 * Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([#46](https://github.com/wmo-im/iwxxm/issues/46))
-* Adopt "Use of GML for Aviation Data" as an IWXXM convention and projections to be used by producers which should be understandable by users ([#44](https://github.com/wmo-im/iwxxm/issues/44), [#53](https://github.com/wmo-im/iwxxm/issues/53) and [#54](https://github.com/wmo-im/iwxxm/issues/54))
+* Adopt "Use of GML for Aviation Data" as an IWXXM convention ([#54](https://github.com/wmo-im/iwxxm/issues/54))
 
 ## IWXXM 3.0
 (Release candidates to be made available from June 2018.  Approval expected in May 2019)
