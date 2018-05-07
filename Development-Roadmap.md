@@ -9,7 +9,8 @@ The intention of this page is to record consolidated activities with regard to d
 ## IWXXM 3.0
 (Release candidates to be made available from June 2018.  Approval expected in May 2019)
 * Simplify representation with the removal of O&M ([#77](https://github.com/wmo-im/iwxxm/issues/77))
-* Add Space Weather Advisory ([#50](https://github.com/wmo-im/iwxxm/issues/50)), including add Amendment 78 changes ([#49](https://github.com/wmo-im/iwxxm/issues/49)) and add support for Amendment 77 TC SIGMET centre and CB positions ([#57](https://github.com/wmo-im/iwxxm/issues/57))
+* Add Space Weather Advisory ([#50](https://github.com/wmo-im/iwxxm/issues/50))
+* Add Amendment 78 changes ([#49](https://github.com/wmo-im/iwxxm/issues/49)), including add support for Amendment 77 TC SIGMET centre and CB positions ([#57](https://github.com/wmo-im/iwxxm/issues/57)), and TC ADVISORY changes in Amendment 78 ([#72](https://github.com/wmo-im/iwxxm/issues/72))
 * Add schematrons to check COLLECT bulletins and WMO Code Registry ([#32](https://github.com/wmo-im/iwxxm/issues/32), [#60](https://github.com/wmo-im/iwxxm/issues/60))
 * Modify element names as per #81
 
