@@ -6,6 +6,8 @@ The intention of this page is to record consolidated activities with regard to d
 * Combine METAR and SPECI products to enable WFS dissemination ([#15](https://github.com/wmo-im/iwxxm/issues/15))
 * Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([#46](https://github.com/wmo-im/iwxxm/issues/46))
 * Adopt "Use of GML for Aviation Data" as an IWXXM convention ([#54](https://github.com/wmo-im/iwxxm/issues/54))
+* Develop a generalized representation for area forecast products ([#83](https://github.com/wmo-im/iwxxm/issues/83))
+* Combine METAR and SPECI product to enable WFS dissemination ([#15](https://github.com/wmo-im/iwxxm/issues/15))
 
 ## IWXXM 3.0
 (Release candidates to be made available from June 2018.  Approval expected in May 2019)
