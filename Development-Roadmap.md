@@ -21,3 +21,4 @@ The intention of this page is to record consolidated activities with regard to d
 * Add schema/Schematron checks to ensure that extended content always has a web accessible schema definition ([#29](https://github.com/wmo-im/iwxxm/issues/29))
 * Add nilReason for METAR and SPECI ([#23](https://github.com/wmo-im/iwxxm/issues/23))
 * Improve TAF BECMG time support ([#13](https://github.com/wmo-im/iwxxm/issues/13))
+* Add explicit TL/AT/FM to TAF and TREND ([#7](https://github.com/wmo-im/iwxxm/issues/7))
