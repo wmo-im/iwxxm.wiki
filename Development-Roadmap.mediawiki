@@ -1,0 +1,29 @@
+The intention of this page is to record consolidated activities with regard to development of IWXXM.  Readers should aware that items on this page may be changed from time to time.  Furthermore, items and milestones indicated do not imply commitments to have them be made available as indicated.
+
+=== IWXXM 3.1 ===
+(Publication is initially targeted to be in 2019)
+* Add SIGWX representations for WAFCs SIGWX products and otherwise ([https://github.com/wmo-im/iwxxm/issues/42 #42])
+* Combine METAR and SPECI products to enable WFS dissemination ([https://github.com/wmo-im/iwxxm/issues/15 #15])
+* Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([https://github.com/wmo-im/iwxxm/issues/46 #46])
+* Adopt "Use of GML for Aviation Data" as an IWXXM convention ([https://github.com/wmo-im/iwxxm/issues/54 #54])
+* [New] Develop a generalized representation for area forecast products ([https://github.com/wmo-im/iwxxm/issues/83 #83])
+* [New] Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([https://github.com/wmo-im/iwxxm/issues/48 #48])
+
+=== IWXXM 3.0 ===
+(Release candidates to be made available from June 2018.  Approval expected in May 2019)
+* [Done] Simplify representation with the removal of O&M ([https://github.com/wmo-im/iwxxm/issues/27 #27])
+* [Done] Add Amendment 78 changes ([https://github.com/wmo-im/iwxxm/issues/49 #49]), including
+** [Done] Space Weather Advisory ([https://github.com/wmo-im/iwxxm/issues/50 #50])
+** [Done] TC ADVISORY changes in Amendment 78 ([https://github.com/wmo-im/iwxxm/issues/72 #72])
+* [Done] Add support for Amendment 77 AIRMET/SIGMET TC centre and CB positions</s> ([https://github.com/wmo-im/iwxxm/issues/57 #57]) and changes in Amendment 78 ([https://github.com/wmo-im/iwxxm/issues/49 #49])
+* [Done] Add nilReason for METAR and SPECI ([https://github.com/wmo-im/iwxxm/issues/16 #16], [https://github.com/wmo-im/iwxxm/issues/23 #23])
+* [New+Done] Mandate the use of UUID as gml:id with schematron rules ([https://github.com/wmo-im/iwxxm/issues/31 #31])
+* [New+Done] Make SIGMET sub-types (VA and TC) optional to allow cancellations with the SIGMET type ([https://github.com/wmo-im/iwxxm/issues/18 #18])
+* [Done] Add schematrons to check COLLECT bulletins and WMO Code Registry ([https://github.com/wmo-im/iwxxm/issues/32 #32], [https://github.com/wmo-im/iwxxm/issues/60 #60]) and to ensure that extended content always has a web accessible schema definition ([https://github.com/wmo-im/iwxxm/issues/29 #29])
+* [Done] Ensure that minimum information content of failed translation messages is correct ([https://github.com/wmo-im/iwxxm/issues/41 #41])
+* [New+Done] Add issue times onto IWXXM messages in support of standalone IWXXM messages ([https://github.com/wmo-im/iwxxm/issues/47 #47]) 
+* [Done] Restructure element RunwayState ([https://github.com/wmo-im/iwxxm/issues/48 #48])
+* [Done] Simplify element names as per ([https://github.com/wmo-im/iwxxm/issues/72 #72])
+* [Done] Re-introduce iwxxm:AirspaceVolumePropertyType to allow nilReason to be used with AirspaceVolume ([https://github.com/wmo-im/iwxxm/issues/94 #94])
+* [Done] Add explicit TL/AT/FM to TAF and TREND ([https://github.com/wmo-im/iwxxm/issues/7 #7]).  Improve TAF BECMG time support ([https://github.com/wmo-im/iwxxm/issues/13 #13])
+
