@@ -6,7 +6,7 @@ The intention of this page is to record consolidated activities with regard to d
 * Combine METAR and SPECI products to enable WFS dissemination ([https://github.com/wmo-im/iwxxm/issues/15 #15])
 * Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([https://github.com/wmo-im/iwxxm/issues/46 #46])
 * Adopt "Use of GML for Aviation Data" as an IWXXM convention ([https://github.com/wmo-im/iwxxm/issues/54 #54])
-* [New] Develop a generalized representation for area forecast products ([https://github.com/wmo-im/iwxxm/issues/83 #83])
+* Develop a generalized representation for area forecast products ([https://github.com/wmo-im/iwxxm/issues/83 #83])
 * [New] Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([https://github.com/wmo-im/iwxxm/issues/48 #48])
 
 === IWXXM 3.0 ===
@@ -26,4 +26,4 @@ The intention of this page is to record consolidated activities with regard to d
 * [Done] Simplify element names as per ([https://github.com/wmo-im/iwxxm/issues/72 #72])
 * [Done] Re-introduce iwxxm:AirspaceVolumePropertyType to allow nilReason to be used with AirspaceVolume ([https://github.com/wmo-im/iwxxm/issues/94 #94])
 * [Done] Add explicit TL/AT/FM to TAF and TREND ([https://github.com/wmo-im/iwxxm/issues/7 #7]).  Improve TAF BECMG time support ([https://github.com/wmo-im/iwxxm/issues/13 #13])
-
+* [Moved] <s>Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([https://github.com/wmo-im/iwxxm/issues/48 #48])</s>
