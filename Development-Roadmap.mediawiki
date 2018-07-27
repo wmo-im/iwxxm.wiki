@@ -9,7 +9,7 @@ The intention of this page is to record consolidated plans and activities with r
 * Develop a generalized representation for area forecast products ([https://github.com/wmo-im/iwxxm/issues/83 #83])
 
 === IWXXM 3.0 ===
-(Release candidates to be made available from June 2018.  Approval expected in May 2019)
+(Release Candidate 1 was published in July 2018.  Approval expected in May 2019)
 * <nowiki>[Done]</nowiki> Simplify representation with the removal of O&M ([https://github.com/wmo-im/iwxxm/issues/27 #27])
 * <nowiki>[Done]</nowiki> Add Amendment 78 changes ([https://github.com/wmo-im/iwxxm/issues/49 #49]), including
 ** <nowiki>[Done]</nowiki> Space Weather Advisory ([https://github.com/wmo-im/iwxxm/issues/50 #50])
