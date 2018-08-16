@@ -48,4 +48,5 @@ The XM namespace pattern shall be ‘http://www.??xm.aero/schema/{X}.{Y}’ wher
 * a patch version designator shall not appear in the XML namespace
 * The use of only the first two version elements is consistent with the principle that the third number in a version designator designates patch releases only, with no change of content, so users should only use the latest patch versio
 
+<h2>Applicability</h2>
 It has been decided to adopt the "version policy" and "use of deprecation" (though lately there were some discussions on whether "use of depreciation" is applicable to IWXXM.  See [https://github.com/wmo-im/iwxxm/issues/102 #102]).  For "namespace policy" more discussions are required (See [https://github.com/wmo-im/iwxxm/issues/28 #28]).
