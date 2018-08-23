@@ -1,0 +1,19 @@
+<h2>Tentative agenda</h2>
+
+1. Confirmation of the proposal to add new entries to [http://codes.wmo.int codes.wmo.int] with respect to the introduction of Space Weather Advisory [see https://github.com/wmo-im/iwxxm/issues/50 #50]. The content for review is on the test site at:
+:[http://test.wmocodes.info/49-2/SpaceWxLocation]
+:[http://test.wmocodes.info/49-2/SpaceWxPhenomena]
+
+2. Should code table D-1: nilReason be used [https://github.com/wmo-im/iwxxm/issues/97 #97]
+
+3. Proposed changes to iwxxm:runwayState [https://github.com/wmo-im/iwxxm/issues/101 #101]
+
+4. Proposed changes to iwxxm:seaState [https://github.com/wmo-im/iwxxm/issues/106 #106]
+
+5. Use of aixm:ElevatedPoint [https://github.com/wmo-im/iwxxm/issues/108 #108]
+
+6. Review the structure of IWXXM messages to see if there is a need for alignment [https://github.com/wmo-im/iwxxm/issues/104 #104]
+
+7. Use of AirspaceVolume to describe weather phenomenon [https://github.com/wmo-im/iwxxm/issues/100 #100]
+
+8. AOB
