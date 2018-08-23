@@ -1,6 +1,6 @@
 <h2>Tentative agenda</h2>
 
-# Confirmation of the proposal to add new entries to [http://codes.wmo.int codes.wmo.int] with respect to the introduction of Space Weather Advisory [see https://github.com/wmo-im/iwxxm/issues/50 #50]. The content for review is on the test site at:
+# Confirmation of the proposal to add new entries to [http://codes.wmo.int codes.wmo.int] with respect to the introduction of Space Weather Advisory see [https://github.com/wmo-im/iwxxm/issues/50 #50]. The content for review is on the test site at:
 #*[http://test.wmocodes.info/49-2/SpaceWxLocation]
 #*[http://test.wmocodes.info/49-2/SpaceWxPhenomena]
 # Should code table D-1: nilReason be used [https://github.com/wmo-im/iwxxm/issues/97 #97]
