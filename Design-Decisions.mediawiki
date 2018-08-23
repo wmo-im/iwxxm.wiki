@@ -1,0 +1,4 @@
+This page contains consolidated design decisions from various meeting including, but not limited to, WMO TT-AvXML, ICAO WG-MIE, etc.
+
+* IWXXM 3.0.0RC2
+** [https://github.com/wmo-im/iwxxm/wiki/TT_AvXML-Telecon-20180824 TT-AvXML Telecon 20180824 (Being drafted)]
