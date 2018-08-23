@@ -1,6 +1,7 @@
 * [https://github.com/wmo-im/iwxxm/wiki Home]
 * [https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models Common approaches across exchange models]
 * [https://github.com/wmo-im/iwxxm/wiki/Design-Decisions Design Decisions]
-** [https://github.com/wmo-im/iwxxm/wiki/TT_AvXML-Telecon-20180824 TT-AvXML Telecon 20180824]
+** IWXXM 3.0.0RC2
+*** [https://github.com/wmo-im/iwxxm/wiki/TT_AvXML-Telecon-20180824 TT-AvXML Telecon 20180824]
 * [https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap Development Roadmap]
 * [https://github.com/wmo-im/iwxxm/wiki/Modelling-and-Schema-Generation Modelling and Schema Generation]
