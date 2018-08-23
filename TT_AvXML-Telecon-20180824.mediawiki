@@ -10,3 +10,6 @@
 # Review the structure of IWXXM messages to see if there is a need for alignment [https://github.com/wmo-im/iwxxm/issues/104 #104]
 # Use of AirspaceVolume to describe weather phenomenon [https://github.com/wmo-im/iwxxm/issues/100 #100]
 # AOB
+
+<h2>Conclusion</h2>
+To be included
