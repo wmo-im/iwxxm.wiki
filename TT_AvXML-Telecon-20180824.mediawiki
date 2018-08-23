@@ -9,7 +9,8 @@
 # Use of aixm:ElevatedPoint in IWXXM 3 which may affect spatial index harvesting from IWXXM messages of different versions ([https://github.com/wmo-im/iwxxm/issues/108 #108])
 # Review the structure of IWXXM messages to see if there is a need for alignment ([https://github.com/wmo-im/iwxxm/issues/104 #104])
 # Use of AirspaceVolume to describe weather phenomenon ([https://github.com/wmo-im/iwxxm/issues/100 #100])
-# From Mark Oberfield: Also for your consideration and review there some additional examples of TAC-to-XML IWXXM 3.0.0RC1 translations in GitHub iwxxm-translation repository. These translations should not be considered authorative as they still require close vetting and verification of what is intended for successful translation. In some cases, the TAC-to-XML-Guidance.txt guidance allowed forvarying interpretation of what is to be done when converting TAC content to XML. Some of these cases have been written up as GitHub issues to be discussed.
+# From Mark Oberfield: Also for your consideration and review there some additional examples of TAC-to-XML IWXXM 3.0.0RC1 translations in [https://github.com/wmo-im/iwxxm-translation/tree/master/Amd78-2018 GitHub iwxxm-translation repository].
+#: (Note: These translations should not be considered authorative as they still require close vetting and verification of what is intended for successful translation. In some cases, the TAC-to-XML-Guidance.txt guidance allowed forvarying interpretation of what is to be done when converting TAC content to XML. Some of these cases have been written up as GitHub issues to be discussed.)
 # AOB
 
 <h2>Conclusion</h2>
