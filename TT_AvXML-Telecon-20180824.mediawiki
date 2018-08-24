@@ -4,11 +4,11 @@
 #*[http://test.wmocodes.info/49-2/SpaceWxLocation]
 #*[http://test.wmocodes.info/49-2/SpaceWxPhenomena]
 # Should code table D-1: nilReason be used ([https://github.com/wmo-im/iwxxm/issues/97 #97])
+# Use of AirspaceVolume to describe weather phenomenon ([https://github.com/wmo-im/iwxxm/issues/100 #100])
 # Proposed changes to iwxxm:runwayState ([https://github.com/wmo-im/iwxxm/issues/101 #101])
 # Proposed changes to iwxxm:seaState ([https://github.com/wmo-im/iwxxm/issues/106 #106])
-# Use of aixm:ElevatedPoint in IWXXM 3 which may affect spatial index harvesting from IWXXM messages of different versions ([https://github.com/wmo-im/iwxxm/issues/108 #108])
 # Review the structure of IWXXM messages to see if there is a need for alignment ([https://github.com/wmo-im/iwxxm/issues/104 #104])
-# Use of AirspaceVolume to describe weather phenomenon ([https://github.com/wmo-im/iwxxm/issues/100 #100])
+# Use of aixm:ElevatedPoint in IWXXM 3 which may affect spatial index harvesting from IWXXM messages of different versions ([https://github.com/wmo-im/iwxxm/issues/108 #108])
 # Review additional examples of TAC-to-XML IWXXM 3.0.0RC1 translations provided by Mark Oberfield in [https://github.com/wmo-im/iwxxm-translation/tree/master/Amd78-2018 GitHub iwxxm-translation repository].
 # AOB
 
