@@ -10,6 +10,7 @@ The intention of this page is to record consolidated plans and activities with r
 
 === IWXXM 3.0 ===
 (Release Candidate 1 was published in July 2018.  Release Candidate 2 to be published by Oct 2018.  Approval expected in May 2019)
+* <nowiki>[RC2]</nowiki> Use entries in code list http://codes.wmo.int/common/nil for nilReason descriptions
 * <nowiki>[RC2]</nowiki> Add attribute fromPreviousReport in metarSpeci.xsd to signify the condition identified by runway state code figure 99 ([https://github.com/wmo-im/iwxxm/issues/101 #101])
 * <nowiki>[RC2]</nowiki> Rename iwxxm:seaState in metarSpeci.xsd to iwxxm:seaCondition ([https://github.com/wmo-im/iwxxm/issues/106 #106])
 * <nowiki>[RC1]</nowiki> Simplify representation with the removal of O&M ([https://github.com/wmo-im/iwxxm/issues/27 #27])
