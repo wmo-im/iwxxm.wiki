@@ -10,6 +10,17 @@ The intention of this page is to record consolidated plans and activities with r
 
 === IWXXM 3.0 ===
 (Release Candidate 1 was published in July 2018.  Release Candidate 2 to be published by Oct 2018.  Approval expected in May 2019)
+* <nowiki>[RC2]</nowiki> Aligned element naming and ordering across different types of reports ([https://github.com/wmo-im/iwxxm/issues/127 #127]):
+** TAF:
+*** previousReportValidPeriod now located immediately after validTime
+** SIGMET:
+*** volcanicAshMovedToFIR now moved from SIGMET to VolcanicAshSIGMET
+** TCA:
+*** expectedNextAdvisoryTime -> nextAdvisoryTime
+*** The elements in iwxxm:observation and iwxxm:forecast describing the maximum 10-minute mean surface wind speed were aligned as maximumSurfaceWindSpeed
+*** The multiplicity of iwxxm:forecast has changed from [4] to [1..*] to cater for upcoming relaxation of the interval and total duration of the forecast
+** VAA: 
+*** A significant revamp of the report to improve the representation
 * <nowiki>[RC2]</nowiki> Modified the documentation for iwxxm:extremeClockwiseWindDirection and iwxxm:extremeCounterClockwiseWindDirection in METAR and SPECI to clarify the relationship with their TAC counterparts ([https://github.com/wmo-im/iwxxm/issues/123 #123])
 * <nowiki>[RC2]</nowiki> Modified TropicalCycloneSIGMET and VolcanicAshSIGMET and associated schematron rules to better align with cancellation messages of their TAC counterparts ([https://github.com/wmo-im/iwxxm/issues/122 #122])
 * <nowiki>[RC2]</nowiki> Fixed issues with regard to the placement of iwxxm:extension ([https://github.com/wmo-im/iwxxm/issues/118 #118])
