@@ -10,9 +10,15 @@ The intention of this page is to record consolidated plans and activities with r
 
 === IWXXM 3.0 ===
 (Release Candidate 1 was published in July 2018.  Release Candidate 2 to be published by Oct 2018.  Approval expected in May 2019)
+* <nowiki>[RC2]</nowiki> Modified the documentation for iwxxm:extremeClockwiseWindDirection and iwxxm:extremeCounterClockwiseWindDirection in METAR and SPECI to clarify the relationship with their TAC counterparts ([https://github.com/wmo-im/iwxxm/issues/123 #123])
+* <nowiki>[RC2]</nowiki> Modified TropicalCycloneSIGMET and VolcanicAshSIGMET and associated schematron rules to better align with cancellation messages of their TAC counterparts ([https://github.com/wmo-im/iwxxm/issues/122 #122])
+* <nowiki>[RC2]</nowiki> Fixed issues with regard to the placement of iwxxm:extension ([https://github.com/wmo-im/iwxxm/issues/118 #118])
+* <nowiki>[RC2]</nowiki> Modified the documentation for attribute cloudAndVisibilityOK and iwxxm:windgustSpeed in METAR, SPECI and TAF and UML association target role in all reports (Items 4, 5 and 8 in [https://github.com/wmo-im/iwxxm/issues/115 #115])
+* <nowiki>[RC2]</nowiki> Renamed iwxxm:seaState in METAR and SPECI to iwxxm:seaCondition ([https://github.com/wmo-im/iwxxm/issues/106 #106])
+* <nowiki>[RC2]</nowiki> Removed the redundant iwxxm:previousReportAerodrom from TAF ([https://github.com/wmo-im/iwxxm/issues/104 #104])
+* <nowiki>[RC2]</nowiki> Added attribute fromPreviousReport in METAR and SPECI to signify the condition identified by runway state code figure 99 ([https://github.com/wmo-im/iwxxm/issues/101 #101])
+* <nowiki>[RC2]</nowiki> Removed iwxxm:geometryLowerLimitOperator and iwxxm:geometryUpperLimitOperator from SIGMET and AIRMET, iwxxm:windLowerLimit, iwxxm:windLowerLimitReference, iwxxm:windUpperLimit and iwxxm:windUpperLimitReference from VAA and iwxxm:locationLowerLimitOperator from SWA, all of them could be represented by the upper and lower limits descriptions in aixm:AirspaceVolume ([https://github.com/wmo-im/iwxxm/issues/100 #100])
 * <nowiki>[RC2]</nowiki> Use entries in code list http://codes.wmo.int/common/nil for nilReason descriptions
-* <nowiki>[RC2]</nowiki> Add attribute fromPreviousReport in metarSpeci.xsd to signify the condition identified by runway state code figure 99 ([https://github.com/wmo-im/iwxxm/issues/101 #101])
-* <nowiki>[RC2]</nowiki> Rename iwxxm:seaState in metarSpeci.xsd to iwxxm:seaCondition ([https://github.com/wmo-im/iwxxm/issues/106 #106])
 * <nowiki>[RC1]</nowiki> Simplify representation with the removal of O&M ([https://github.com/wmo-im/iwxxm/issues/27 #27])
 * <nowiki>[RC1]</nowiki> Add Amendment 78 changes ([https://github.com/wmo-im/iwxxm/issues/49 #49]), including
 ** Space Weather Advisory ([https://github.com/wmo-im/iwxxm/issues/50 #50])
