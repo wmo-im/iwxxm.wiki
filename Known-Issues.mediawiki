@@ -1,4 +1,4 @@
-This page is created to document all confirmed issues associated with <b>approved</b> versions of IWXXM.  We hope this will not only facilitate the management of the lifecycle of these issues but raised the awareness of IWXXM users with a view to minimize the impact of incidents that cannot be prevented.  One should note that these confirmed issues will only be addressed in subsequent versions of IWXXM, and for practical reasons we will not fix issues in superseded or going to be replaced versions.
+This page is created to document all confirmed issues which may affect operational use of <b>approved</b> versions of IWXXM.  We hope this will not only facilitate the management of the lifecycle of these issues but raised the awareness of IWXXM users with a view to minimize the impact of incidents that cannot be prevented.  One should note that these confirmed issues will only be addressed in subsequent versions of IWXXM, and for practical reasons we will not fix issues in superseded or going to be replaced versions.
 
 === IWXXM 2.1.1 ===
 * Incorrect example va-advisory-A2-1.xml ([https://github.com/wmo-im/iwxxm/issues/94#issuecomment-429740960 #94])
