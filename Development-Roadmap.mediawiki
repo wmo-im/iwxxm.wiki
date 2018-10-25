@@ -10,12 +10,15 @@ The intention of this page is to record consolidated plans and activities with r
 
 === IWXXM 3.0 ===
 (Release Candidate 1 was published in July 2018.  Release Candidate 2 to be published by Oct 2018.  Approval expected in May 2019)
-* <nowiki>[RC2]</nowiki> Aligned element naming and ordering across different types of reports ([https://github.com/wmo-im/iwxxm/issues/94 #94], [https://github.com/wmo-im/iwxxm/issues/121 #121] and [https://github.com/wmo-im/iwxxm/issues/127 #127]):
+* <nowiki>[RC2]</nowiki> Fixed representation of 'NO VA EXP', etc. in VAA and SIGMET ([https://github.com/wmo-im/iwxxm/issues/94 #94] and [https://github.com/wmo-im/iwxxm/issues/127 #127])
+* <nowiki>[RC2]</nowiki> Aligned element naming and ordering across different types of reports ([https://github.com/wmo-im/iwxxm/issues/121 #121]):
 ** TAF:
 *** previousReportValidPeriod now located immediately after validTime
 ** SIGMET:
 *** volcanicAshMovedToFIR now moved from SIGMET to VolcanicAshSIGMET
-*** fixed representation of 'NO VA EXP', etc.
+*** cancelledSequenceNumber -> cancelledReportSequenceNumber and cancelledValidPeriod -> cancelledReportValidPeriod
+** AIRMET:
+*** cancelledSequenceNumber -> cancelledReportSequenceNumber and cancelledValidPeriod -> cancelledReportValidPeriod
 ** TCA:
 *** expectedNextAdvisoryTime -> nextAdvisoryTime
 *** The elements in iwxxm:observation and iwxxm:forecast describing the maximum 10-minute mean surface wind speed were aligned as maximumSurfaceWindSpeed
