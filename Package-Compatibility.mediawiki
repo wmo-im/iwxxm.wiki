@@ -1,0 +1,1 @@
+The following table shows compatibility of IWXXM reports, realised as packages in the UML model, across different versions.  
