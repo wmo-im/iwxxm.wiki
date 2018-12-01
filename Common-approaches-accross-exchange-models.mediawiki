@@ -45,7 +45,7 @@ The proposed deprecation policy  for the XMs reads as follows:
 
 <h2>Namespace policy</h2>
 ''(See [https://github.com/wmo-im/iwxxm/issues/28 #28] for more discussions on this topic)''<br><br>
-The XM namespace pattern shall be ‘http://www.??xm.aero/schema/{X}.{Y}’ where {X}.{Y} are the first two version levels from the version designator of the corresponding XM release.  Furthermore:
+The XM namespace pattern shall be http://www.??xm.aero/schema/{X}.{Y} where {X}.{Y} are the first two version levels from the version designator of the corresponding XM release.  Furthermore:
 * the namespace shall incorporate the major and minor version designation
 * a patch version designator shall not appear in the XML namespace
 * The use of only the first two version elements is consistent with the principle that the third number in a version designator designates patch releases only, with no change of content, so users should only use the latest patch versio
