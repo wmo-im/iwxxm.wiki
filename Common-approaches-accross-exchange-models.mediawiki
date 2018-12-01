@@ -22,7 +22,7 @@ IWXXM previously used a versioning methodology adapted from other WMO standards 
 An optional increment may be added in order to distinguish between multiple ALPHA, BETA or RC versions (e.g. X.Y.Z_RC2)
 
 <h2>Use of deprecation</h2>
-''(See [https://github.com/wmo-im/iwxxm/issues/102 #102] for more discussions on this topic)''<br><br>
+''(Withheld.  See [https://github.com/wmo-im/iwxxm/issues/102 #102] for more discussions on this topic)''<br><br>
 The proposed deprecation policy  for the XMs reads as follows:
 * Requirements for deprecation information:
 ** Rationale – The reason for the deprecation, such as a replacement or a particular capability being no longer supported
@@ -44,7 +44,7 @@ The proposed deprecation policy  for the XMs reads as follows:
 * Capturing deprecation information in UML.  For example: Using Sparx EA Tagged Value or stereotype <<deprecated>>
 
 <h2>Namespace policy</h2>
-''(See [https://github.com/wmo-im/iwxxm/issues/28 #28] for more discussions on this topic)''<br><br>
+''(Withheld.  See [https://github.com/wmo-im/iwxxm/issues/28 #28] for more discussions on this topic)''<br><br>
 The XM namespace pattern shall be http://www.??xm.aero/schema/{X}.{Y} where {X}.{Y} are the first two version levels from the version designator of the corresponding XM release.  Furthermore:
 * the namespace shall incorporate the major and minor version designation
 * a patch version designator shall not appear in the XML namespace
