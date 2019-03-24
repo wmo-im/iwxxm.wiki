@@ -4,7 +4,7 @@ While the document [https://portal.opengeospatial.org/files/?artifact_id=62061 '
 
 __NOTOC__
 ===METAR/SPECI and TAF===
-iwxxm:aerodrome is the aerodrome location for the report through aixm:AirportHeliport and [https://ext.eurocontrol.int/aixm_confluence/pages/viewpage.action?pageId=3087545 this page] shows the basic data for this AIXM feature.  When the optional aixm:ARP is used to indicate the location of the Aerodrome Reference Point (ARP), ...  
+iwxxm:aerodrome is the aerodrome location for the report through aixm:AirportHeliport and [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_AirportHeliport.html this diagram] shows the basic data for this AIXM feature.  When the optional aixm:ARP is used to indicate the location of the Aerodrome Reference Point (ARP), ...  
 <pre>
 <iwxxm:aerodrome>
     <aixm:AirportHeliport gml:id="uuid.143d63d9-15f5-442e-9bdc-1f3db93fb619">
