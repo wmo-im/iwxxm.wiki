@@ -1,1 +1,37 @@
-TBA
+<div style="text-align: center;">--- Draft ---</div><br>
+
+While the document [https://portal.opengeospatial.org/files/?artifact_id=62061 ''Use of GML for Aviation Data''] prepared by  the Aviation Domain Working Group of OGC provides useful guidance on describing geospatial objects in IWXXM, allowing representations in either 3-dimentional CRS (3D) or 2-dimentional CRS + altitude (2.5D) can cause confusion (see [https://github.com/wmo-im/iwxxm/issues/120 #120] for details).  During a session of the ICAO METP WG-MIE/WG-MRI conjoint meeting in Nov 2018 where AIXM CCB and FIXM representative were present, the AIXM folks were also of the view that there would be less troublesome to use 2.5D representations only.  Further discussion within WMO TT-AvXML ([https://github.com/wmo-im/iwxxm/issues/140 #140]) confirmed the use of schematron rules to mandate the setting of srsDimension="2" when srsName is present to remind instance creators to use 2-dimensional CRS only.  The following summarizes those parts of IWXXM reports that implements such restriction:
+
+__NOTOC__
+===METAR/SPECI and TAF===
+iwxxm:aerodrome is the aerodrome location for the report through aixm:AirportHeliport and this page shows the basic data for this AIXM feature.  When the optional aixm:ARP is used to indicate the location of the Aerodrome Reference Point (ARP), ...  
+<pre>
+<iwxxm:aerodrome>
+    <aixm:AirportHeliport gml:id="uuid.143d63d9-15f5-442e-9bdc-1f3db93fb619">
+        <aixm:timeSlice>
+            <aixm:AirportHeliportTimeSlice gml:id="uuid.75c3340c-3679-4e31-8aec-efdabe375d49">
+                <gml:validTime/>
+                <aixm:interpretation>SNAPSHOT</aixm:interpretation>
+                <aixm:designator>YUDO</aixm:designator>
+                <aixm:name>DONLON/INTERNATIONAL</aixm:name>
+                <aixm:locationIndicatorICAO>YUDO</aixm:locationIndicatorICAO>
+                <aixm:ARP>
+                    <aixm:ElevatedPoint gml:id="uuid.dd2c810b-edaa-4ad9-bb65-9ab774d1522e"
+                                        srsDimension="2"
+                                        srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
+                        <gml:pos>12.34 -12.34</gml:pos>
+                    </aixm:ElevatedPoint>
+                </aixm:ARP>
+            </aixm:AirportHeliportTimeSlice>
+        </aixm:timeSlice>
+    </aixm:AirportHeliport>
+</iwxxm:aerodrome>
+</pre>
+
+===SIGMET===
+
+
+===TCA/VAA/SWA===
+
+
+
