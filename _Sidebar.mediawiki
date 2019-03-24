@@ -2,6 +2,6 @@
 * [https://github.com/wmo-im/iwxxm/wiki/Package-Compatibility Package Compatibility]
 * [https://github.com/wmo-im/iwxxm/wiki/Known-Issues Known Issues]
 * [https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap Development Roadmap]
-* [https://github.com/wmo-im/iwxxm/wiki/Use-of-GML-in-IWXXM]
+* [https://github.com/wmo-im/iwxxm/wiki/Use-of-GML-in-IWXXM Use of GML in IWXXM]
 * [https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models Common approaches across exchange models]
 * [https://github.com/wmo-im/iwxxm/wiki/Modelling-and-Schema-Generation Modelling and Schema Generation]
