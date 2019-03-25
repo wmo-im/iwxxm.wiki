@@ -9,13 +9,12 @@ __NOTOC__
 '''iwxxm:aerodrome''' is the aerodrome location for the report through aixm:AirportHeliport and [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_AirportHeliport.html this diagram] shows the associated data model.  The optional element aixm:ARP can be used to indicate, through aixm:ElevatedPoint, the location and/or the elevation of the Aerodrome Reference Point (ARP).
 
 Section 1.3 of ICAO Annex 14 (Aerodrome) defines common reference systems used which include:
-* World Geodetic System - 1984 (WGS-84) shall be used as the horizontal (geodetic) reference system. Reported aeronautical geographical coordinates (indicating latitude and longitude) shall be expressed in terms of the WGS-84 geodetic reference datum.
-* Mean sea level (MSL) datum, which gives the relationship of gravity-related height (elevation) to a surface known as the geoid, shall be used as the vertical reference system.
+* "World Geodetic System - 1984 (WGS-84) shall be used as the horizontal (geodetic) reference system. Reported aeronautical geographical coordinates (indicating latitude and longitude) shall be expressed in terms of the WGS-84 geodetic reference datum".
+* "Mean sea level (MSL) datum, which gives the relationship of gravity-related height (elevation) to a surface known as the geoid, shall be used as the vertical reference system".
 
-Doc 9674 (World Geodetic System - 1984 (WGS-84) Manual) further elaborate the Geoid which is the equipotential surface in the gravity field of the Earth which coincides with the undisturbed mean sea level (MSL) extended continuously through the
-continents.  The geoid is irregular in shape because of local gravitational disturbances (wind tides, salinity, current, etc.) and the direction of gravity is perpendicular to the geoid at every point (see [https://user-images.githubusercontent.com/30064374/54893049-07694300-4eef-11e9-8403-4c5b8aa35f4a.png illustration]).
+Doc 9674 (World Geodetic System - 1984 (WGS-84) Manual) further elaborate the Geoid which is "the equipotential surface in the gravity field of the Earth which coincides with the undisturbed mean sea level (MSL) extended continuously through the
+continents.  The geoid is irregular in shape because of local gravitational disturbances (wind tides, salinity, current, etc.) and the direction of gravity is perpendicular to the geoid at every point" (see [https://user-images.githubusercontent.com/30064374/54893049-07694300-4eef-11e9-8403-4c5b8aa35f4a.png illustration]).
 
-<br>
 <pre>
 <iwxxm:aerodrome>
     <aixm:AirportHeliport gml:id="uuid.143d63d9-15f5-442e-9bdc-1f3db93fb619">
