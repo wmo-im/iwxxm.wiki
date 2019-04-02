@@ -46,7 +46,54 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 ===AIRMET and SIGMET===
 '''iwxxm:issuingAirTrafficServicesUnit''' and '''iwxxm:originatingMeteorologicalWatchOffice''' represents "the ATS unit serving the FIR or CTA to which the report refers" and "MWO originating the report" respectively.  Represented using aixm:Units (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_Unit.html this diagram] for associated data model), optional aixm:AirportHeliport and aixm:AIP can be used to indicate the location of the ARP and the CRS requirements will be the same as those mentioned above.
 
-'''iwxxm:issuingAirTrafficServicesRegion''' represents "the ATS region (FIR, UIR, CTA, or FIR/UIR)" through aixm:Airspace...  
+'''iwxxm:issuingAirTrafficServicesRegion''' represents "the ATS region (FIR, UIR, CTA, or FIR/UIR)" through aixm:Airspace (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_AirspaceFeature.html?menu=open this diagram] for associated data model).  Optional ?? can be used to indicate the boundary of the ATS region as below and the CRS requirements will be the same as those for aixm:AIP.
+
+<br>
+<pre>
+<iwxxm:issuingAirTrafficServicesRegion>
+    <aixm:Airspace gml:id="uuid.e8411dad-219a-4018-ad55-c5791a87c86d">
+        <aixm:timeSlice>
+            <aixm:AirspaceTimeSlice gml:id="uuid.de6d3114-bafe-47d6-a47f-2fbe43581a54">
+                <gml:validTime/>
+                <aixm:interpretation>SNAPSHOT</aixm:interpretation>
+                <aixm:type>OTHER:FIR_UIR</aixm:type>
+                <aixm:designator>YUDD</aixm:designator>
+                <aixm:name>SHANLON FIR/UIR</aixm:name>
+                <aixm:geometryComponent>
+                    <aixm:AirspaceGeometryComponent gml:id="A-cd43e44a">
+                        <aixm:theAirspaceVolume>
+                            <aixm:AirspaceVolume gml:id="A-c3969fee">
+                                <aixm:horizontalProjection>
+                                    <aixm:Surface srsName="urn:ogc:def:crs:EPSG::4326" gml:id="SFIRAMSWELL">
+                                        <gml:patches>
+                                            <gml:PolygonPatch>
+                                                <gml:exterior>
+                                                    <gml:Ring>
+                                                        <gml:curveMember>
+                                                            <gml:Curve gml:id="CFIRAMSWELL">
+                                                                <gml:segments>
+                                                                    <gml:GeodesicString>
+                                                                        <gml:posList>...</gml:posList>
+                                                                    </gml:GeodesicString>
+                                                                </gml:segments>
+                                                            </gml:Curve>
+                                                        </gml:curveMember>
+                                                    </gml:Ring>
+                                                </gml:exterior>
+                                            </gml:PolygonPatch>
+                                        </gml:patches>
+                                        <aixm:horizontalAccuracy uom="KM">2.0</aixm:horizontalAccuracy>
+                                    </aixm:Surface>
+                                </aixm:horizontalProjection>
+                            </aixm:AirspaceVolume>
+                        </aixm:theAirspaceVolume>
+                    </aixm:AirspaceGeometryComponent>
+                </aixm:geometryComponent>
+            </aixm:AirspaceTimeSlice>
+        </aixm:timeSlice>
+    </aixm:Airspace>
+</iwxxm:issuingAirTrafficServicesRegion>
+</pre>
 
 ===Tropical Cyclone, Volcanic Ash and Space Weather Advisories===
 
