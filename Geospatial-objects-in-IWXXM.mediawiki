@@ -99,6 +99,8 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 </iwxxm:issuingAirTrafficServicesRegion>
 </pre>
 
+'''iwxxm:geometry''' is used by iwxxm:SIGMETEvolvingCondition and iwxxm:SIGMETPosition to indicate the geographic region affected by the reported phenomenon at a particular time (thunderstorms, volcanic ash, etc.).  This geometry covers all combinations of phenomenon historically reported in Annex 3: a boundary with a base and top, a TC centre position, and a VA line with a width.  ...
+
 ===Tropical Cyclone, Volcanic Ash and Space Weather Advisories===
 
 
