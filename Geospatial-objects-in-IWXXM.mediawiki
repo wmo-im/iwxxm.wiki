@@ -45,7 +45,7 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 ===AIRMET and SIGMET===
 '''iwxxm:issuingAirTrafficServicesUnit''' and '''iwxxm:originatingMeteorologicalWatchOffice''' represents "the ATS unit serving the FIR or CTA to which the report refers" and "MWO originating the report" respectively.  Represented using aixm:Units (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_Unit.html this diagram] for associated data model), optional aixm:AirportHeliport and aixm:AIP can be used to indicate the location of the ARP and the CRS requirements will be the same as those mentioned above.
 
-'''iwxxm:issuingAirTrafficServicesRegion''' represents "the ATS region (FIR, UIR, CTA, or FIR/UIR)" through aixm:Airspace (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_AirspaceFeature.html?menu=open this diagram] for associated data model).  Optional ?? can be used to indicate the boundary of the ATS region as below and the CRS requirements will be the same as those for aixm:AIP.
+'''iwxxm:issuingAirTrafficServicesRegion''' represents "the ATS region (FIR, UIR, CTA, or FIR/UIR)" through aixm:Airspace (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_AirspaceFeature.html this diagram] for associated data model).  Optional aixm:geometryComponent can be used to indicate the boundary of the ATS region as below.
 
 <pre>
 <iwxxm:issuingAirTrafficServicesRegion>
@@ -99,7 +99,54 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 </iwxxm:issuingAirTrafficServicesRegion>
 </pre>
 
-'''iwxxm:geometry''' is used by iwxxm:SIGMETEvolvingCondition and iwxxm:SIGMETPosition to indicate the geographic region affected by the reported phenomenon at a particular time (thunderstorms, volcanic ash, etc.).  This geometry covers all combinations of phenomenon historically reported in Annex 3: a boundary with a base and top, a TC centre position, and a VA line with a width.  ...
+'''iwxxm:geometry''' is used by iwxxm:AIRMETEvolvingCondition, iwxxm:SIGMETEvolvingCondition and iwxxm:SIGMETPosition to indicate the geographic region affected by the reported phenomenon at a particular time (thunderstorms, volcanic ash, etc.).  With aixm:AirspaceVolume (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_Unit.html this diagram] for associated data model) this geometry covers all combinations of phenomenon historically reported in Annex 3: a boundary with a base and top, a TC centre position, and a VA line with a width.
+
+<pre>
+<iwxxm:geometry>
+    <aixm:AirspaceVolume gml:id="uuid.08077323-fbd5-4e04-a787-fccff0543f0a">
+        <aixm:upperLimit uom="FL">500</aixm:upperLimit>
+        <aixm:upperLimitReference>STD</aixm:upperLimitReference>
+        <aixm:horizontalProjection>
+            <aixm:Surface gml:id="uuid.62695824-f234-4618-b459-90bb795cde9a"
+                          srsDimension="2"
+                          srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
+                <gml:polygonPatches>
+                    <gml:PolygonPatch>
+                        <gml:exterior>
+                            <gml:Ring>
+                                <gml:curveMember>
+                                    <gml:Curve gml:id="uuid.b7fa4047-2e78-431c-ba95-3fdf6343e3b5">
+                                        <gml:segments>
+                                            <gml:CircleByCenterPoint numArc="1">
+                                                <gml:pos>27.10 -73.10</gml:pos>
+                                                <gml:radius uom="[nmi_i]">250</gml:radius>
+                                            </gml:CircleByCenterPoint>
+                                        </gml:segments>
+                                    </gml:Curve>
+                                </gml:curveMember>
+                            </gml:Ring>
+                        </gml:exterior>
+                    </gml:PolygonPatch>
+                </gml:polygonPatches>
+            </aixm:Surface>
+        </aixm:horizontalProjection>
+    </aixm:AirspaceVolume>
+</iwxxm:geometry>
+</pre>
+
+'''iwxxm:tropicalCyclonePosition''' is used by iwxxm:TropicalCycloneSIGMETEvolvingConditionCollection and iwxxm:TropicalCycloneSIGMETPositionCollection to indicate the observed and/or forecast positions of the tropical cyclone involved.  As there is no measurement in the vertical dimension the inclusion of attribute srsDimension=2 to enforce the use of 2 dimensional CRS is mandatory.
+
+<pre>
+<iwxxm:tropicalCyclonePosition>
+    <gml:Point gml:id="uuid.1e0ca159-77e7-4d85-8ace-44aadf52f9af"
+               srsDimension="2"
+               srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
+        <gml:pos>27.6667 -73.75</gml:pos>
+    </gml:Point>
+</iwxxm:tropicalCyclonePosition>
+</pre>
+
+'''iwxxm:volcanicAshMovedToFIR''' is used by iwxxm:VolcanicAshSIGMET to indicate the FIR to which volcanic ash has moved in SIGMET cancellation reports.  Similar to iwxxm:issuingAirTrafficServicesRegion the FIR is represented through aixm:Airspace and the CRS requirements will be the same as those mentioned above.
 
 ===Tropical Cyclone, Volcanic Ash and Space Weather Advisories===
 
