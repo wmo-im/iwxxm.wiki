@@ -43,7 +43,7 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 '''iwxxm:CloudLayer/iwxxm:base''' represents the height of cloud base.  Section 4.5.3 in Appendix 3 to ICAO Annex 3 mentioned that "the height of cloud base shall be reported above aerodrome elevation".  While there are variations to this requirement, like "when a precision approach runway is in use which has a threshold elevation 15 m (50 ft) or more below the aerodrome elevation, local arrangements shall be made in order that the height of cloud bases reported to arriving aircraft shall refer to the threshold elevation. In the case of reports from offshore structures, the height of cloud base shall be given above mean sea level", there is no ambiguity of the reference level.  As there is also no requirement to indicate the reference level in reporting, this reference level for cloud base height is omitted in these IWXXM reports.
 
 ===AIRMET and SIGMET===
-'''iwxxm:issuingAirTrafficServicesUnit''' and '''iwxxm:originatingMeteorologicalWatchOffice''' represents "the ATS unit serving the FIR or CTA to which the report refers" and "MWO originating the report" respectively.  Represented using aixm:Units (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_Unit.html this diagram] for associated data model), optional aixm:AirportHeliport and aixm:AIP can be used to indicate the location of the ARP and the CRS requirements will be the same as those mentioned above.
+'''iwxxm:issuingAirTrafficServicesUnit''' and '''iwxxm:originatingMeteorologicalWatchOffice''' represents "the ATS unit serving the FIR or CTA to which the report refers" and "MWO originating the report" respectively.  Even though they are represented by aixm:Units (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_Unit.html this diagram] for associated data model), geospatial information of these entities are not expected to be included.
 
 '''iwxxm:issuingAirTrafficServicesRegion''' represents "the ATS region (FIR, UIR, CTA, or FIR/UIR)" through aixm:Airspace (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_AirspaceFeature.html this diagram] for associated data model).  Optional aixm:geometryComponent can be used to indicate the boundary of the ATS region as below.
 
@@ -149,6 +149,15 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 '''iwxxm:volcanicAshMovedToFIR''' is used by iwxxm:VolcanicAshSIGMET to indicate the FIR to which volcanic ash has moved in SIGMET cancellation reports.  Similar to iwxxm:issuingAirTrafficServicesRegion the FIR is represented through aixm:Airspace and the CRS requirements will be the same as those mentioned above.
 
 ===Tropical Cyclone, Volcanic Ash and Space Weather Advisories===
+'''iwxxm:issuingTropicalCycloneAdvisoryCentre''', '''iwxxm:issuingVolcanicAshAdvisoryCentre''' and '''iwxxm:issuingSpaceWeatherCentre''' are centres issuing the respective advisories.  Even though they are represented by aixm:Units (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_Unit.html this diagram] for associated data model), geospatial information of these entities are not expected to be included.
 
+'''iwxxm:tropicalCyclonePosition''' in iwxxm:TropicalCycloneObservedConditions and iwxxm:TropicalCycloneForecastConditions are represented by gml:Point and the CRS requirements are the same as the similarly named element in iwxxm:TropicalCycloneSIGMETEvolvingConditionCollection and iwxxm:TropicalCycloneSIGMETPositionCollection.
 
+'''iwxxm:cumulonimbusCloudLocation''' in iwxxm:TropicalCycloneObservedConditions indicates the location of cumulonimbus clouds associated with the tropical cyclone.  Represented by aixm:AirspaceVolume, it has the same CRS requirements as iwxxm:geometry in iwxxm:AIRMETEvolvingCondition, iwxxm:SIGMETEvolvingCondition or iwxxm:SIGMETPosition.
+
+'''iwxxm:ashCloudExtend''' in iwxxm:VolcanicAshCloudObservedOrEstimated and iwxxm:VolcanicAshCloudForecast indicates the horizontal and vertical extent of the ash cloud.  Represented by aixm:AirspaceVolume, it has the same CRS requirements as '''iwxxm:cumulonimbusCloudLocation''' in iwxxm:TropicalCycloneObservedConditions.
+
+'''iwxxm:verticalLayer''' in iwxxm:WindObservedOrEstimated indicates the vertical layer in terms of flight levels in which wind is provided.  There is no provision and requiremnt for CRS.
+
+'''iwxxm:location''' in iwxxm:SpaceWeatherRegion indicates the geographic location at which space weather phenomena occur. Represented by aixm:AirspaceVolume, it has the same CRS requirements as '''iwxxm:cumulonimbusCloudLocation''' in iwxxm:TropicalCycloneObservedConditions. 
 
