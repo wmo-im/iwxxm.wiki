@@ -155,7 +155,7 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 
 '''iwxxm:cumulonimbusCloudLocation''' in iwxxm:TropicalCycloneObservedConditions indicates the location of cumulonimbus clouds associated with the tropical cyclone.  Represented by aixm:AirspaceVolume, it has the same CRS requirements as iwxxm:geometry in iwxxm:AIRMETEvolvingCondition, iwxxm:SIGMETEvolvingCondition or iwxxm:SIGMETPosition.
 
-As '''metce:EruptingVolcano''' in iwxxm:volcano has no separate element for the volcano's summit height, the CRS used in this METCE feature can be 3-D, with srsName and srsDimension set appropriately in gml:Point which specifies the location and height of the volcano's summit.
+As '''metce:EruptingVolcano''' in iwxxm:volcano is using gml:Point to represent the location of the volcano.  It has the same CRS requirements as iwxxm:tropicalCyclonePosition.
 
 '''iwxxm:ashCloudExtent''' in iwxxm:VolcanicAshCloudObservedOrEstimated and iwxxm:VolcanicAshCloudForecast indicates the horizontal and vertical extent of the ash cloud.  Represented by aixm:AirspaceVolume, it has the same CRS requirements as '''iwxxm:cumulonimbusCloudLocation''' in iwxxm:TropicalCycloneObservedConditions.
 
