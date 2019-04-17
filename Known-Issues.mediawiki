@@ -4,3 +4,4 @@ This page is created to document all confirmed issues which may affect operation
 * Incorrect example va-advisory-A2-1.xml ([https://github.com/wmo-im/iwxxm/issues/94#issuecomment-429740960 #94])
 * Incorrect description in TAC-to-XML Guidance on representing 'NO VA EXP' in SIGMET ([https://github.com/wmo-im/iwxxm/issues/128 #128])
 * Inability to use xlink in iwxxm:geometry of SIGMET to represent the entire FIR ([https://github.com/wmo-im/iwxxm/issues/129 #129])
+* Deficiencies in representing a volcano in a Volcanic Ash Advisory ([https://github.com/wmo-im/iwxxm/issues/153 #153])
