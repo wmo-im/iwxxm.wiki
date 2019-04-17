@@ -28,6 +28,7 @@ continents.  The geoid is irregular in shape because of local gravitational dist
                 <aixm:ARP>
                     <aixm:ElevatedPoint gml:id="uuid.dd2c810b-edaa-4ad9-bb65-9ab774d1522e"
                                         srsDimension="2"
+                                        axisLables="Lat Lon"
                                         srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
                         <gml:pos>12.34 -12.34</gml:pos>
                         <aixm:elevation uom="M">12</aixm:elevation>
@@ -64,6 +65,7 @@ continents.  The geoid is irregular in shape because of local gravitational dist
                                 <aixm:horizontalProjection>
                                     <aixm:Surface gml:id="uuid.2161d1e6-4554-4143-8845-b9fb7e977728"
                                                   srsDimension="2"
+                                                  axisLabels="Lat Lon"
                                                   srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
                                         <gml:patches>
                                             <gml:PolygonPatch>
@@ -140,6 +142,7 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 <iwxxm:tropicalCyclonePosition>
     <gml:Point gml:id="uuid.1e0ca159-77e7-4d85-8ace-44aadf52f9af"
                srsDimension="2"
+               axisLabels="Lat Lon"
                srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
         <gml:pos>27.6667 -73.75</gml:pos>
     </gml:Point>
