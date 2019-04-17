@@ -28,7 +28,7 @@ continents.  The geoid is irregular in shape because of local gravitational dist
                 <aixm:ARP>
                     <aixm:ElevatedPoint gml:id="uuid.dd2c810b-edaa-4ad9-bb65-9ab774d1522e"
                                         srsDimension="2"
-                                        axisLables="Lat Lon"
+                                        axisLabels="Lat Lon"
                                         srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
                         <gml:pos>12.34 -12.34</gml:pos>
                         <aixm:elevation uom="M">12</aixm:elevation>
