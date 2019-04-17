@@ -1,1 +1,0 @@
-Enterprise Architect (Corporate Edition) 12.0.1215
