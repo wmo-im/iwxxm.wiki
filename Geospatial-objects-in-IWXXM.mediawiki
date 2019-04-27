@@ -150,6 +150,8 @@ continents.  The geoid is irregular in shape because of local gravitational dist
 
 '''iwxxm:volcanicAshMovedToFIR''' is used by iwxxm:VolcanicAshSIGMET to indicate the FIR to which volcanic ash has moved in SIGMET cancellation reports.  Similar to iwxxm:issuingAirTrafficServicesRegion the FIR is represented through aixm:Airspace and the CRS requirements will be the same as those mentioned above.
 
+As '''metce:volcano''' in iwxxm:eruptingvolcano of Volcanic Ash SIGMET is using gml:Point to represent the location of the volcano.  It has the same CRS requirements as iwxxm:tropicalCyclonePosition.
+
 ===Tropical Cyclone, Volcanic Ash and Space Weather Advisories===
 '''iwxxm:issuingTropicalCycloneAdvisoryCentre''', '''iwxxm:issuingVolcanicAshAdvisoryCentre''' and '''iwxxm:issuingSpaceWeatherCentre''' are centres issuing the respective advisories.  Even though they are represented by aixm:Unit (see [http://aixm.aero/sites/aixm.aero/files/imce/AIXM511HTML/AIXM/Diagram_Unit.html this diagram] for associated data model), geospatial information of these entities are not expected to be included.
 
