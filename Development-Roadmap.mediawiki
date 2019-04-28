@@ -9,7 +9,10 @@ The intention of this page is to record consolidated plans and activities with r
 * Develop a generalized representation for area forecast products ([https://github.com/wmo-im/iwxxm/issues/83 #83])
 
 === IWXXM 3.0 ===
-(Release Candidate 1 was published in July 2018.  Release Candidate 2 to be published by Oct 2018.  Approval expected in May 2019)
+(Release Candidate 1 was published in July 2018.  Release Candidate 2 was published in Oct 2018.  Release Candidate 3 was published in Apr 2019.  Approval expected by Nov 2019)
+* <nowiki>[RC3]</nowiki> Fixed Volcanic Ash Advisory deficiencies ([https://github.com/wmo-im/iwxxm/issues/153 #153])
+* <nowiki>[RC3]</nowiki> Added schematron rules in all reports to contrain the use of 2 dimensional coordinate systems that are compatible with WGS84 in spatial objects ([https://github.com/wmo-im/iwxxm/issues/140 #140])
+* <nowiki>[RC3]</nowiki> Revised TAC-to-XML-Guidance.txt to improve readability
 * <nowiki>[RC2]</nowiki> Fixed representation of 'NO VA EXP', etc. in VAA and SIGMET ([https://github.com/wmo-im/iwxxm/issues/94 #94] and [https://github.com/wmo-im/iwxxm/issues/128 #128])
 * <nowiki>[RC2]</nowiki> Aligned element naming and ordering across different types of reports ([https://github.com/wmo-im/iwxxm/issues/121 #121] and [https://github.com/wmo-im/iwxxm/issues/127 #127]):
 ** TAF:
