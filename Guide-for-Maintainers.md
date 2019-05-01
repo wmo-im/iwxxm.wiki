@@ -17,3 +17,8 @@ The published content for IWXXM is maintained within this repository.
       * this is not the default, it must be selected
       * if you have permission to edit the main repository, you must ensure you do not save changes to the master branch (the default);  if you do, a repository maintainer will revert your changes.
     1. you can make further changes by browsing to your personal fork and selecting the branch linked to your pull request from the grey `Branch: ... ...` selection menu in the upper left area of the main view.
+* The person raising a Pull Request should not be the person who approves and merges the Pull Request.
+  * At least one review and a positive acceptance is required prior to merging.
+  * Any task team member has a mandate to review and approve or request changes to a Pull Request.
+  * Any task team member who has merge rights on the repository has the mandate to merge an approved Pull Request.
+  * No Pull Request with a request changes flag shall be merged.
