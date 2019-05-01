@@ -22,3 +22,4 @@ The published content for IWXXM is maintained within this repository.
   * Any task team member has a mandate to review and approve or request changes to a Pull Request.
   * Any task team member who has merge rights on the repository has the mandate to merge an approved Pull Request.
   * No Pull Request with a request changes flag shall be merged.
+  * If there are different commits for the functional changes and the corresponding test changes, it is preferable to 'create a merge commit' when completing the merge, to preserve this history.
