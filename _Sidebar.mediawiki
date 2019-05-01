@@ -1,4 +1,5 @@
 * [https://github.com/wmo-im/iwxxm/wiki Home]
+* [https://github.com/wmo-im/iwxxm/wiki/Guide-for-Maintainers Guide for Maintainers]
 * [https://github.com/wmo-im/iwxxm/wiki/Package-Compatibility Package Compatibility]
 * [https://github.com/wmo-im/iwxxm/wiki/Known-Issues Known Issues]
 * [https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap Development Roadmap]
