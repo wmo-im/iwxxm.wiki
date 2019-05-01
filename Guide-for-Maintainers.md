@@ -17,6 +17,14 @@ The published content for IWXXM is maintained within this repository.
       * this is not the default, it must be selected
       * if you have permission to edit the main repository, you must ensure you do not save changes to the master branch (the default);  if you do, a repository maintainer will revert your changes.
     1. you can make further changes by browsing to your personal fork and selecting the branch linked to your pull request from the grey `Branch: ... ...` selection menu in the upper left area of the main view.
+* It is good practice, where appropriate, to separate the functional changes from the changes to the examples, putting these into separate commits within the Pull Request.
+  * If the functional changes commit is pushed to the repository first, then this will run all the validation tests using the functional changes, without updating the examples.  
+    * This can demonstrate, on the ticket, that the previous examples would fail validation based on the new change.
+  * The changed examples to match the new validation can then be added as a second commit and uploaded to the Pull Request after the tests have run.
+    * This update action will trigger the test cases to re-run.
+    * The results can then demonstrate that the updated examples pass the validation tests, completing the Pull Request content.
+
+
 * The person raising a Pull Request should not be the person who approves and merges the Pull Request.
   * At least one review and a positive acceptance is required prior to merging.
   * Any task team member has a mandate to review and approve or request changes to a Pull Request.
