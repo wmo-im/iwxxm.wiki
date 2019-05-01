@@ -1,0 +1,19 @@
+# Github Repository
+
+The published content for IWXXM is maintained within this repository.
+
+* To make a code change, please use a fork of this repository and create a Pull Request from your fork.
+* Never commit changes directly to this repository, especially to the 'master' branch.
+* To ensure that commit history is clean and clear, please ensure that all new branches are rooted at the upstream/master.
+  * to achieve this with a local repository:
+    1. ensure that your local repository is up to date with the upstream master `git fetch upstream`
+    1. checkout a new branch, using upstream/master as the root `git checkout -b <theNameOfYourBranch> upstream/master`
+    1. push your changes to your branch `git push origin <theNameOfYourBranch>`
+    1. raise a Pull Request for you branch, targeting the master branch of https://github.com/wmo-im/iwxxm
+    * This Pull Request will automatically trigger a run of the validation tests, testing all the examples against the schemas, and provide a report within the Pull Request ticket.
+  * To achieve this using the github web interface:
+    1. make a set of edits to a file within the https://github.com/wmo-im/iwxxm project, using the github web interface
+    1. in the 'commit' pane at the bottom of the edit page, ensure that you have selected the radio button `Create a new branch for this commit and start a pull request.`
+      * this is not the default, it must be selected
+      * if you have permission to edit the main repository, you must ensure you do not save changes to the master branch (the default);  if you do, a repository maintainer will revert your changes.
+    1. you can make further changes by browsing to your personal fork and selecting the branch linked to your pull request from the grey `Branch: ... ...` selection menu in the upper left area of the main view.
