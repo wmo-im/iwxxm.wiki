@@ -14,7 +14,7 @@ The intention of this page is to record consolidated plans and activities with r
 * Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([https://github.com/wmo-im/iwxxm/issues/46 #46])
 
 === IWXXM 3.1 ===
-(The first Release Candidate is targeted to be released after the approval of the changes in Mar 2020.  Approval expected by Nov 2020)
+(The first Release Candidate is targeted to be published after the approval of the changes in Mar 2020.  Approval expected by Nov 2020)
 * Add Amendment 79 changes
 
 === IWXXM 3.0 ===
