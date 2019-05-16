@@ -1,12 +1,21 @@
+__NOTOC__
 The intention of this page is to record consolidated plans and activities with regard to development of IWXXM.  Readers should note that items on this page may change from time to time.  Furthermore, items and milestones indicated do not imply commitments by the development team.  Always refer to the release notes for detailed and more accurate description of features of individual version of IWXXM.
 
-=== IWXXM 3.1 ===
-(Publication is initially targeted to be in 2019)
-* Add SIGWX representations for WAFCs SIGWX products and otherwise ([https://github.com/wmo-im/iwxxm/issues/42 #42])
+=== New features (Group 2) ===
+(The first Release Candidate is targeted to be published in 2020/21, with a view to merge into the mainstream in late 2022)
 * Combine METAR and SPECI products to enable WFS dissemination ([https://github.com/wmo-im/iwxxm/issues/15 #15])
+* Add Regional Hazardous Weather Products
+
+=== New features (Group 1) ===
+(The first Release Candidate is targeted to be published in late 2019, with a view to merge into the mainstream in late 2020/2021)
+* Add a generalized representation for:
+** WAFCs SIGWX (high and mid levels) products ([https://github.com/wmo-im/iwxxm/issues/42 #42])
+** (Low level) area forecast products ([https://github.com/wmo-im/iwxxm/issues/83 #83])
 * Add optional report ids for referencing cancellable, correctable, amendable, etc report types ([https://github.com/wmo-im/iwxxm/issues/46 #46])
-* Adopt "Use of GML for Aviation Data" as an IWXXM convention ([https://github.com/wmo-im/iwxxm/issues/54 #54])
-* Develop a generalized representation for area forecast products ([https://github.com/wmo-im/iwxxm/issues/83 #83])
+
+=== IWXXM 3.1 ===
+(The first Release Candidate is targeted to be released after the approval of the changes in Mar 2020.  Approval expected by Nov 2020)
+* Add Amendment 79 changes
 
 === IWXXM 3.0 ===
 (Release Candidate 1 was published in July 2018.  Release Candidate 2 was published in Oct 2018.  Release Candidate 3 was published in Apr 2019.  Approval expected by Nov 2019)
