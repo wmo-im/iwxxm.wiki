@@ -3,6 +3,6 @@
 * [https://github.com/wmo-im/iwxxm/wiki/Package-Compatibility Package Compatibility]
 * [https://github.com/wmo-im/iwxxm/wiki/Known-Issues Known Issues]
 * [https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap Development Roadmap]
-* [https://github.com/wmo-im/iwxxm/wiki/Impact-analyses Impact Analyses]
+* [https://github.com/wmo-im/iwxxm/wiki/Impact-Analyses Impact Analyses]
 * [https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM Geospatial objects in IWXXM]
 * [https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models Common approaches across exchange models]
