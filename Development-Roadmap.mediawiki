@@ -7,7 +7,7 @@ The intention of this page is to record consolidated plans and activities with r
 * Add Regional Hazardous Weather Products
 
 === New features (Group 1) ===
-(The first Release Candidate is targeted to be published in late 2019, with a view to merge into the mainstream in late 2020/2021)
+(The first Release Candidate is targeted to be published in late 2019.  Depending on the progress, it will either merge into IWXXM 3.1RC1 in early 2020 for approval together with Amendment 79 changes by Nov 2020, or merge into mainstream as IWXXM 3.2RC1 in early 2021 for approval by Nov 2021)
 * Add a generalized representation for:
 ** WAFCs SIGWX (high and mid levels) products ([https://github.com/wmo-im/iwxxm/issues/42 #42])
 ** (Low level) area forecast products ([https://github.com/wmo-im/iwxxm/issues/83 #83])
