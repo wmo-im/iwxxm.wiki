@@ -27,9 +27,14 @@
     1. Further development of IWXXM
         1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features) 
         1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights
-    1. Documentation
+    1. Tutorials, documentation and training
+        1. Revision of information on WIS Wiki and the list of vendor providing services and/or products involving IWXXM
         1. Future of wiswiki
+1. Liaison with other groups
+    1. Participation/liaison with other groups, including working groups under ICAO METP and IMP, CCBs of AIXM, FIXM and AIRM, OGC Aviation DWG, etc.
 1. Sustainability of IWXXM
+
+
 
 # Meeting Requirements
 * Each team member to come with a development environment, including an Enterprise Architect license
