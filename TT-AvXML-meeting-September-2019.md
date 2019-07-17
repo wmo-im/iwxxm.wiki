@@ -24,6 +24,7 @@
         1. IWXXM versions, Code Registry (or associated code table) editions and compliance to ICAO requirements
         1. Streamlining the preparation of draft document of WMO No.306 Vol. I.3
         1. Impact analysis on proposed changes to IWXXM
+        1. Collect mnadates one and only one version for all members #162
     1. Further development of IWXXM
         1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features) 
         1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights
