@@ -13,3 +13,5 @@
 
 
 # Meeting Requirements
+* Each team member to come with a development environment, including an Enterprise Architect license
+* Internet shall be available in the meeting
