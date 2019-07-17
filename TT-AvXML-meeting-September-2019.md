@@ -13,14 +13,11 @@
 # Meeting Agenda
 
 1. Sustainability of IWXXM
-
 1. Requirements
-
-  1. Key outcomes of METP and its working groups (namely WG-MIE) and other groups
-
-    1. METP/4, Joint workshop of WG-MIE and WG-MRI, WG-MIE/5
-    1. IPET-DD
-    1. OGC Aviation DWG (as necessary)
+    1. Key outcomes of METP and its working groups (namely WG-MIE) and other groups
+        1. METP/4, Joint workshop of WG-MIE and WG-MRI, WG-MIE/5
+        1. IPET-DD
+        1. OGC Aviation DWG (as necessary)
 
 1. Technical Discussions
    1. Summary on activities regarding IWXXM 3
