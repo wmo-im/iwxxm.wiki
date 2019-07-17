@@ -33,6 +33,9 @@
 1. Liaison with other groups
     1. Participation/liaison with other groups, including working groups under ICAO METP and IMP, CCBs of AIXM, FIXM and AIRM, OGC Aviation DWG, etc.
 1. IWXXM Visualisation / Communication / Presentation Format
+    1. Input use cases from  members - if possible
+    1. Text representation is a key focus for this
+    1. Target a paper for MIE / MRI
 1. Sustainability of IWXXM
 
 
