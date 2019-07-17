@@ -1,5 +1,6 @@
 # Meeting Objectives
 * To study how we can improve the sustainability of IWXXM and ongoing maintenance of the standard.
+* Technical Discussions on the Model
 
 ## Meeting Outcome Targets
 
