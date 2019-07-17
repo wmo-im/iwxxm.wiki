@@ -27,6 +27,8 @@
     1. Further development of IWXXM
         1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features) 
         1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights
+    1. Documentation
+        1. Future of wiswiki
 
 
 # Meeting Requirements
