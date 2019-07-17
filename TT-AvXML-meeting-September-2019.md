@@ -18,17 +18,15 @@
         1. METP/4, Joint workshop of WG-MIE and WG-MRI, WG-MIE/5
         1. IPET-DD
         1. OGC Aviation DWG (as necessary)
-
 1. Technical Discussions
-   1. Summary on activities regarding IWXXM 3
-    1. Best practices in development and publishing with GitHub, schemas.wmo.int and the Codes Registry
-    1. IWXXM versions, Code Registry (or associated code table) editions and compliance to ICAO requirements
-    1. Streamlining the preparation of draft document of WMO No.306 Vol. I.3
-    1. Impact analysis on proposed changes to IWXXM
-
-  1. Further development of IWXXM
-    1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features) 
-    1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights
+    1. Summary on activities regarding IWXXM 3
+        1. Best practices in development and publishing with GitHub, schemas.wmo.int and the Codes Registry
+        1. IWXXM versions, Code Registry (or associated code table) editions and compliance to ICAO requirements
+        1. Streamlining the preparation of draft document of WMO No.306 Vol. I.3
+        1. Impact analysis on proposed changes to IWXXM
+    1. Further development of IWXXM
+        1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features) 
+        1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights
 
 
 # Meeting Requirements
