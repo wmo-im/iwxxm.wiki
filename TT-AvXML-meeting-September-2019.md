@@ -31,6 +31,8 @@
     1. Tutorials, documentation and training
         1. Revision of information on WIS Wiki and the list of vendor providing services and/or products involving IWXXM
         1. Future of wiswiki
+1. IWXXM version recommendations
+    1. A Paper to MIE is required.  Is IWXXM 3.x the only recommendation for states?
 1. Liaison with other groups
     1. Participation/liaison with other groups, including working groups under ICAO METP and IMP, CCBs of AIXM, FIXM and AIRM, OGC Aviation DWG, etc.
 1. IWXXM Visualisation / Communication / Presentation Format
