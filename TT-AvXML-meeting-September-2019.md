@@ -41,6 +41,9 @@
     1. Text representation is a key focus for this
     1. Target a paper for MIE / MRI
 1. Sustainability of IWXXM
+1. Papers to be authored from TT AvXML to target key groups:
+    1. Met Panel
+    1. OGC Aviation DWG
 
 
 
