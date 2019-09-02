@@ -24,6 +24,8 @@
     1. Summary on activities regarding IWXXM 3 (MarkH)
         1. Best practices in development and publishing with GitHub, schemas.wmo.int and the Codes Registry
         1. IWXXM versions, Code Registry (or associated code table) editions and compliance to ICAO requirements
+            1. def.wmo.int
+            1. maintaining content for def.wmo.int and codes.wmo.int as TT-AvXML owned resources
         1. Streamlining the preparation of draft document of WMO No.306 Vol. I.3
         1. Impact analysis on proposed changes to IWXXM (Choy)
         1. Remaining Issues for IWXXM 3.0:
