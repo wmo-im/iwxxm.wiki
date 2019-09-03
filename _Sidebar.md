@@ -8,4 +8,4 @@
 * [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
 * [Common approaches across exchange models](https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models)
 * TT-AvXML Meetings
-    * [Exeter, 16-18 Sep 2019](https://github.com/wmo-im/iwxxm/wiki/TT-AvXML-meeting-September-2019)
+    * [TT-AvXML-8, Sep 2019](https://github.com/wmo-im/iwxxm/wiki/TT-AvXML-meeting-September-2019)
