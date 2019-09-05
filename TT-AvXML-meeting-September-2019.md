@@ -48,6 +48,7 @@
 1. IWXXM Visualisation / Communication / Presentation Format (MarkH)
     1. Input use cases from  members - if possible
     1. Text representation is a key focus for this
+    1. https://ops.group/story/
     1. Target a paper for MIE / MRI
 1. Sustainability of IWXXM
     1. Resource and Expertise 
