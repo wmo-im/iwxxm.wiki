@@ -14,12 +14,12 @@
 
 1. Requirements
     1. Key outcomes of METP and its working groups (namely WG-MIE) and other groups
-        1. METP/4, Joint workshop of WG-MIE and WG-MRI, WG-MIE/5 (Choy)
+        1. METP/4, Joint workshop of WG-MIE and WG-MRI, WG-MIE/5 (Choy) &#9745;
         1. IPET-DD (MarkH)
         1. OGC Aviation DWG (as necessary) (MarkH)
 1. Technical Discussions
     1. Developers workshop, looking at the development process and tools.
-        1. Writing extensions for IWXXM. (MarkO)
+        1. Writing extensions for IWXXM. (MarkO) &#9745;
         1. Documenting the process: from tutorials to formal guidance (MarkH)
     1. Summary on activities regarding IWXXM 3 (MarkH)
         1. Best practices in development and publishing with GitHub, schemas.wmo.int and the Codes Registry
