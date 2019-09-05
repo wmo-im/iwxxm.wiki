@@ -35,8 +35,9 @@
     1. Further development of IWXXM (Choy)
         1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features)
         1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights
-        1. SchemaLocation #167 and sub-schemas
-        1. Relaxing the maximum limit of certain features #168
+        1. Other issues
+            1. SchemaLocation #167 and sub-schemas
+            1. Relaxing the maximum limit of certain features #168
     1. Tutorials, documentation and training (MarkH)
         1. Revision of information on WIS Wiki and the list of vendor providing services and/or products involving IWXXM
         1. Future of wiswiki
