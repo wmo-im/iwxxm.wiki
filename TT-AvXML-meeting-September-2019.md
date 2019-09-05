@@ -28,14 +28,15 @@
             1. maintaining content for def.wmo.int and codes.wmo.int as TT-AvXML owned resources
         1. Streamlining the preparation of draft document of WMO No.306 Vol. I.3
         1. Impact analysis on proposed changes to IWXXM (Choy)
-        1. Remaining Issues for IWXXM 3.0:
+        1. Remaining Issues for IWXXM 3.0: (Choy)
             1. Collect mandates one and only one version for all members #162
             1. Missing temperatures #165
             1. ICAO TCA issues #166
-    1. Further development of IWXXM
-        1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features) (Choy)
-        1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights (Choy)
-        1. SchemaLocation #167 and sub-schemas (Choy) 
+    1. Further development of IWXXM (Choy)
+        1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features)
+        1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights
+        1. SchemaLocation #167 and sub-schemas
+        1. Relaxing the maximum limit of certain features #168
     1. Tutorials, documentation and training (MarkH)
         1. Revision of information on WIS Wiki and the list of vendor providing services and/or products involving IWXXM
         1. Future of wiswiki
