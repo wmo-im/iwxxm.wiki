@@ -27,7 +27,7 @@
             1. def.wmo.int
             1. maintaining content for def.wmo.int and codes.wmo.int as TT-AvXML owned resources
         1. Streamlining the preparation of draft document of WMO No.306 Vol. I.3
-        1. Impact analysis on proposed changes to IWXXM (Choy)
+        1. Impact analysis on proposed changes to IWXXM (Choy) &#9745;
         1. Remaining Issues for IWXXM 3.0: (Choy) &#9745;
             1. Collect mandates one and only one version for all members #162
             1. Missing temperatures #165
