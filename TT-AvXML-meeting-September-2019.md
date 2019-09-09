@@ -20,6 +20,7 @@
 1. Technical Discussions
     1. Developers workshop, looking at the development process and tools.
         1. Writing extensions for IWXXM. (MarkO) &#9745;
+        1. Managing the UML models (information in the schema and model repositories)
         1. Documenting the process: from tutorials to formal guidance (MarkH)
     1. Summary on activities regarding IWXXM 3 (MarkH)
         1. Best practices in development and publishing with GitHub, schemas.wmo.int and the Codes Registry
