@@ -45,6 +45,7 @@
         1. WMO Publications
 1. IWXXM version recommendations
     1. A Paper to MIE is required.  Is IWXXM 3.x the only recommendation for states?
+        * It is TT-AvxML's responsibility to state which IWXXM version is compliant with which ICAO Annex3 amendment.  This needs to be included, and maintained into the future.
 1. Liaison with other groups
     1. Participation/liaison with other groups, including working groups under ICAO METP and IMP, CCBs of AIXM, FIXM and AIRM, OGC Aviation DWG, etc.
 1. IWXXM Visualisation / Communication / Presentation Format (MarkH)
