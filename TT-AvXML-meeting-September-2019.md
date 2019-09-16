@@ -6,7 +6,7 @@
 
 ## Meeting Outcome Targets
 
-* The team aim to write a circular letter to WMO Members to give their contribution to the team if the roles are not sufficiently covered.
+* The team aim to write a circular letter to WMO Members to give their contribution to the team if the roles are not sufficiently covered. - perhaps establish initial team first - target this activity for next year
 * Review actions and agenda for October MIE Meeting.
 * New contributors guide.
 
