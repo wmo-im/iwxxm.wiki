@@ -41,6 +41,8 @@
         1. Other issues &#9745;
             1. SchemaLocation #167 and sub-schemas
             1. Relaxing the maximum limit of certain features #168
+        1. IWXXM SIGMET and AIRMET:
+            1. Can a common schema be used for SIGMET and AIRMET? (MIE/5-06)
     1. Tutorials, documentation and training (MarkH)
         1. Revision of information on WIS Wiki and the list of vendor providing services and/or products involving IWXXM
         1. Future of wiswiki
