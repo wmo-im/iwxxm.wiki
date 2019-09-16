@@ -43,6 +43,10 @@
             1. Relaxing the maximum limit of certain features #168
         1. IWXXM SIGMET and AIRMET:
             1. Can a common schema be used for SIGMET and AIRMET? (MIE/5-06)
+    1. National extensions:
+        1. Publication of National Extensions
+            1. Summarising schema locations
+        1. Skipping local validation 
     1. Tutorials, documentation and training (MarkH)
         1. Revision of information on WIS Wiki and the list of vendor providing services and/or products involving IWXXM
         1. Future of wiswiki
