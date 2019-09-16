@@ -13,6 +13,7 @@
 # Meeting Agenda
 
 1. Requirements
+    1. Relationships and Responsibilities, inter-relationships  (Choy)
     1. Key outcomes of METP and its working groups (namely WG-MIE) and other groups
         1. METP/4, Joint workshop of WG-MIE and WG-MRI, WG-MIE/5 (Choy) &#9745;
         1. IPET-DD (MarkH)
