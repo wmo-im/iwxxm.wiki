@@ -1,8 +1,8 @@
 # Meeting Objectives
 * To study how we can improve the sustainability of IWXXM and ongoing maintenance of the standard.
 * Review the IWXXM ongoing requirements from MIE Met Panel
-* Technical Discussions on the Model
-  * Enable more team members to contribute to the modelling activity
+* Technical Discussions on the Model and the Standard
+  * Enable more team members to contribute to the modelling and standard development activity
 
 ## Meeting Outcome Targets
 
