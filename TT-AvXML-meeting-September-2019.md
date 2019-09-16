@@ -22,7 +22,7 @@
     1. Developers workshop, looking at the development process and tools.
         1. Writing extensions for IWXXM. (MarkO) &#9745;
         1. Managing the UML models and the schema and model repositories on GitHub
-        1. Documenting the process: from tutorials to formal guidance (MarkH)
+        1. Documenting the process: from tutorials to formal guidance and regulations (MarkH)
     1. Summary on activities regarding IWXXM 3 (MarkH)
         1. Best practices in development and publishing with GitHub, schemas.wmo.int and the Codes Registry
         1. IWXXM versions, Code Registry (or associated code table) editions and compliance to ICAO requirements (Choy) &#9745;
