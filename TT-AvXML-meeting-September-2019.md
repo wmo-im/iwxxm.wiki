@@ -35,6 +35,7 @@
             1. Missing temperatures #165
             1. ICAO TCA issues #166
             1. Example TAC #170
+        1. Geo-referencing and Projections
     1. Further development of IWXXM (Choy)
         1. Alignment with AIRM (on semantic correspondence) and other XMs (on common features)
         1. Technical aspect on the way forward – Introduction of SIGWX features for WAFC SIGWX charts and (graphical) forecasts for low level flights
