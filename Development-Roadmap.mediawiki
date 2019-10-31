@@ -19,6 +19,9 @@ The intention of this page is to record consolidated plans and activities with r
 
 === IWXXM 3.0 ===
 (Release Candidate 1 was published in July 2018.  Release Candidate 2 was published in Oct 2018.  Release Candidate 3 was published in Apr 2019.  Approval of the finalised version expected by Nov 2019)
+* <nowiki>[RC4]</nowiki> Fixed WMO Code Registry mistakes, enabled schematron rules for checking nilReason codes, and revised examples failing validation ([https://github.com/wmo-im/iwxxm/issues/155 #155] and [https://github.com/wmo-im/iwxxm/issues/175 #175])
+* <nowiki>[RC4]</nowiki> Revised TAC-to-XML-Guidance.txt to introduce addtional guidances ([https://github.com/wmo-im/iwxxm/issues/183 #183])
+* <nowiki>[RC4]</nowiki> Extracted TACs from examples and put them into separate files to reduce the likelihood that real messages will include TAC in a comment, or include wrong TAC as a result of following examples published by WMO ([https://github.com/wmo-im/iwxxm/issues/170 #170])
 * <nowiki>[RC3]</nowiki> Fixed Volcanic Ash Advisory deficiencies ([https://github.com/wmo-im/iwxxm/issues/153 #153])
 * <nowiki>[RC3]</nowiki> Added schematron rules in all reports to contrain the use of 2 dimensional coordinate systems that are compatible with WGS84 in spatial objects ([https://github.com/wmo-im/iwxxm/issues/140 #140])
 * <nowiki>[RC3]</nowiki> Revised TAC-to-XML-Guidance.txt to improve readability
