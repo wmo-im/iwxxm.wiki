@@ -2,6 +2,7 @@ This page is created to document all confirmed issues which may affect operation
 
 === IWXXM 3.0.0 ===
 * Rule COLLECT.MB1 in iwxxm.sch is overly restrictive ([https://github.com/wmo-im/iwxxm/issues/162 #162])
+* Schematron rule Common.Report-4 is counting the length of extension across different reports in a bulletin ([https://github.com/wmo-im/iwxxm/issues/197 #197])
 * The representation of R/SNOCLO in METAR/SPECI contradicts with Schematron rule IWXXM.nilReasonCheck ([https://github.com/wmo-im/iwxxm/issues/203 #203])
 
 === IWXXM 2.1.1 ===
