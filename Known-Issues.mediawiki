@@ -5,7 +5,7 @@ This page is created to document all confirmed issues which may affect operation
 * Schematron rule Common.Report-4 is counting the length of extension across different reports in a bulletin ([https://github.com/wmo-im/iwxxm/issues/197 #197])
 * The representation of R/SNOCLO in METAR/SPECI contradicts with Schematron rule IWXXM.nilReasonCheck ([https://github.com/wmo-im/iwxxm/issues/203 #203])
 * AIRMET is unable to represent ABV in phenomenon [BKN|OVC] CLD ([https://github.com/wmo-im/iwxxm/issues/206 #206])
-* Rules SIGMET.SIGMET-5 and AIRMET.AIRMET-5 incorrectly mandate the phenomenonTime of observed phenomena to be the same as the start of validTime ([https://github.com/wmo-im/iwxxm/issues/208 #208])
+* Rules SIGMET.SIGMET-5 and AIRMET.AIRMET-5 incorrectly mandate the phenomenonTime of observed phenomena to be the same as the start of validTime ([https://github.com/wmo-im/iwxxm/issues/208 #208]).  SIGMET.SIGMET-6 is using an incorrect comparator (https://github.com/wmo-im/iwxxm/issues/212 #212).
 * Schematron rules are not able to handle namespace prefixes which are not "iwxxm" ([https://github.com/wmo-im/iwxxm/issues/210 #210])
 
 === IWXXM 2.1.1 ===
