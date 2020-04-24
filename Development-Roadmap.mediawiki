@@ -6,11 +6,11 @@ The intention of this page is to record consolidated plans and activities with r
 * Regional Hazardous Weather products
 
 === IWXXM 3.1 ===
-(Expected to be operational by May 2021)
+(Expected to become operational by May 2021)
 * Apply Amendment 79 changes to be effective by Nov 2020 and 2021.  See [https://github.com/wmo-im/iwxxm/wiki/IA-2019_01 this page] for an impact analysis of the changes on the previous version
 
 === IWXXM 3.0.1 ===
-(Expected to be operational by Nov 2020)
+(Expected to become operational by Nov 2020)
 * Fix bugs and introduce enhancements
 
 === IWXXM 3.0 ===
