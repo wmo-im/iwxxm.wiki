@@ -8,7 +8,7 @@ This page is created to document all confirmed issues which may affect operation
 * Rules SIGMET.SIGMET-5 and AIRMET.AIRMET-5 incorrectly mandate the phenomenonTime of observed phenomena to be the same as the start of validTime ([https://github.com/wmo-im/iwxxm/issues/208 #208]).  SIGMET.SIGMET-6 is using an incorrect comparator ([https://github.com/wmo-im/iwxxm/issues/212 #212]).
 * Schematron rules are not able to handle namespace prefixes which are not "iwxxm" ([https://github.com/wmo-im/iwxxm/issues/210 #210])
 * Schematron rule VolcanicAshSIGMET.VolcanicAshSIGMET-6 cannot handle double volcanoes ([https://github.com/wmo-im/iwxxm/issues/213 #213])
-* SChematron rules erroneously mandate the structure of NON-OPERATIONAL (especially TEST) reports ([https://github.com/wmo-im/iwxxm/issues/220 #220])
+* Schematron rules erroneously mandate the structure of NON-OPERATIONAL (especially TEST) reports ([https://github.com/wmo-im/iwxxm/issues/220 #220])
 
 === IWXXM 2.1.1 ===
 * Incorrect example va-advisory-A2-1.xml ([https://github.com/wmo-im/iwxxm/issues/94#issuecomment-429740960 #94])
