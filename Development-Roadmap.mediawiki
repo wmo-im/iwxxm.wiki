@@ -9,8 +9,8 @@ The intention of this page is to record consolidated plans and activities with r
 (Expected to become operational by May 2021)
 * Apply Amendment 79 changes to be effective by Nov 2020 and 2021.  See [https://github.com/wmo-im/iwxxm/wiki/IA-2019_01 this page] for an impact analysis of the changes on the previous version
 
-=== IWXXM 3.0.1 ===
-(Expected time to become operational to be determined)
+=== IWXXM 3.0-dev ===
+(Not published)
 * <nowiki>[RC1]</nowiki> Aligned Space Weather Advisory examples A2-3, A2-4 and A2-5 with those in Amendment 78 to ICAO Annex 3 ([https://github.com/wmo-im/iwxxm/issues/227 #227])
 * <nowiki>[RC1]</nowiki> Fixed METAR_SPECI.MeteorologicalAerodromeObservationReport-5, 6, 7 and 8 which cannot handle nilReason(s) in multiple cloud layers ([https://github.com/wmo-im/iwxxm/issues/226 #226])
 * <nowiki>[RC1]</nowiki> Fixed schematron rules in all sub-packages on integrity check of OPERATIONAL and NON-OPERATIONAL reports ([https://github.com/wmo-im/iwxxm/issues/220 #220])
