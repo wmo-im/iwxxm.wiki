@@ -7,7 +7,21 @@ The intention of this page is to record consolidated plans and activities with r
 
 === IWXXM 3.1 ===
 (Expected to become operational by May 2021)
-* Apply Amendment 79 changes to be effective by Nov 2020 and 2021.  See [https://github.com/wmo-im/iwxxm/wiki/IA-2019_01 this page] for an impact analysis of the changes on the previous version
+* Changes involving Amendments 79 and 80 to ICAO Annex 3
+** Volvanic Ash Advisory:
+*** Modified iwxxm:summitElevation to allow reporting of SFC
+** Tropical Cyclone Advisory
+*** Added iwxxm:intensityChange to indicate changes of maximum surface wind speed at the time of observation
+** SIGMET and AIRMET
+*** Revised the representation of phenomena in SIGMET and AIRMET (also from [https://github.com/wmo-im/iwxxm/issues/209 #209])
+*** Modified iwxxm:ReportType to preparation for the introduction of WAFS SIGWX Forecasts 
+*** Updated the content of TAC-to-XML-Guidance.txt (also from [https://github.com/wmo-im/iwxxm/issues/107 #107])
+* Made iwxxm:tropicalCyclonePosition and iwxxm:maximumSurfaceWindSpeed in the forecast part of the Tropical Cyclone Advisory nillable ([https://github.com/wmo-im/iwxxm/issues/166 #166])
+* Fixed the issue regarding the recommended nilReason for SNOCLO cannot pass Schematron validation ([https://github.com/wmo-im/iwxxm/issues/203 #203])
+* Fixed the issue regarding AIRMET is unable to represent phenomenon CLD nnn/[ABV][n]nnnM ([https://github.com/wmo-im/iwxxm/issues/206 #206])
+* Made attribute cloudAndVisibilityOK in MeteorologicalAerodromeForecast in TAF optional ([https://github.com/wmo-im/iwxxm/issues/233 #233])
+* Allowed the use of xsi:nil="true" of some elements for a consistent representation of nil information ([https://github.com/wmo-im/iwxxm/issues/241 #241])
+* Updated the code lists of iwxxm:AerodromePresentOrForecastWeather and iwxxm:SpaceWeatherLocation
 
 === IWXXM 3.0-dev ===
 (Not published)
