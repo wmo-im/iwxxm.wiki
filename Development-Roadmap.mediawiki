@@ -5,7 +5,7 @@ The intention of this page is to record consolidated plans and activities with r
 * Area Forecasts for Low Level Flights ([https://github.com/wmo-im/iwxxm/issues/83 #83])
 * Regional Hazardous Weather products
 
-=== IWXXM 3.1 ===
+=== IWXXM 3.1-dev ===
 (Expected to become operational by May 2021)
 * Changes involving Amendments 79 and 80 to ICAO Annex 3
 ** Volvanic Ash Advisory:
