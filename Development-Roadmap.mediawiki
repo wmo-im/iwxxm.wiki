@@ -6,7 +6,6 @@ The intention of this page is to record consolidated plans and activities with r
 * Regional Hazardous Weather products
 
 === IWXXM 3.1-dev ===
-(Expected to become operational by May 2021)
 * Changes involving Amendments 79 and 80 to ICAO Annex 3
 ** Volvanic Ash Advisory:
 *** Modified iwxxm:summitElevation to allow reporting of SFC
