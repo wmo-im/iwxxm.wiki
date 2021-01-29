@@ -1,3 +1,3 @@
 ### Welcome to the IWXXM wiki on GitHub!
 
-This wiki is dedicated to the development of IWXXM and information shown may change with time.  For published information on IWXXM please make reference to the [World Meteorological Organisation (WMO) Information System (WIS) Wiki](https://wiswiki.wmo.int/tiki-index.php?page=TT-AvXML&structure=WIS+up).
+This wiki is dedicated to the development of IWXXM and information shown may change with time.  For published information on IWXXM please make reference to the [Task Team on Aviation Data (TT-AvData)](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-officers/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/expert-team-data-standards) page on the World Meteorological Organisation (WMO) Community Platform.
