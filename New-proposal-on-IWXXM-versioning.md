@@ -26,7 +26,7 @@ _"IWXXM 2032-2 (containing packages METAR/SPECI v3.1, TAF v3.1, SIGMET v4.0, AIR
 
 Note that we still need the compatibility table, but in this case each package will only have a single version for each ICAO Annex 3 amendment:
 
-<h4>Existing Compatibility Table</h4>
+<h4>Compatibility table in existing versioning approach</h4>
 
 ICAO Annex 3|METAR/SPECI|TAF|SIGMET|AIRMET|Tropical Cyclone Advisory|Volcanic Ash Advisory|Space Weather Advisory|WAFS SIGWX Forecast
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
@@ -39,7 +39,7 @@ Amendment 82 (IWXXM 3.3)|3.1/3.2/3.3|3.1/3.2/3.3|3.3|3.2/3.3|3.2/3.3|3.2/3.3|3.0
 Amendment 83 (IWXXM 4.0)|3.1/3.2/3.3/4.0|3.1/3.2/3.3/4.0|4.0|4.0|4.0|4.0|3.0/3.1/3.2/3.3/4.0|3.1/3.2/3.3/4.0
 Amendment 84 (IWXXM 4.1)|3.1/3.2/3.3/4.0/4.1|3.1/3.2/3.3/4.0/4.1|4.1|4.1|4.0/4.1|4.0/4.1|3.0/3.1/3.2/3.3/4.0/4.1|3.1/3.2/3.3/4.0/4.1
 
-<h4>New Compatibility Table</h4>
+<h4>Compatibility table in new versioning approach</h4>
 
 ICAO Annex 3|METAR/SPECI|TAF|SIGMET|AIRMET|Tropical Cyclone Advisory|Volcanic Ash Advisory|Space Weather Advisory|WAFS SIGWX Forecast
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
