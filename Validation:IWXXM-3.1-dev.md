@@ -9,15 +9,23 @@
 
 ## METAR/SPECI
 
-1. When a meteorological element is temporarily missing, or its value considered temporarily as incorrect, it is replaced by "/" for each digit of the abbreviation of the text message and indicated as missing for its IWXXM version.
+1. TAC template elements "Surface wind", "Visibility", "Runway visual range", "Air and dew-point temperatures", "Pressure values", "Recent weather" and "Sea-surface temperature ad state of the sea or significant wave height" and Note 12: _When a meteorological element is temporarily missing, or its value considered temporarily as incorrect, it is replaced by "/" for each digit of the abbreviation of the text message and indicated as missing for its IWXXM version._  
 
+**Implementation:** All of the respective IWXXM elements are already capable to have nil values and nilReasons.  No change to the information model is required.
 
+2. TAC template element "Trend forecast" and Note 17: _Number of change indicators to be kept to a minimum in accordance with Appendix 4, 2.2.1, normally not exceeding three groups._
+
+**Implementation:** Currently iwxxm:MeteorologicalAerodromeObservationReport/trendForecast has a multiplicity of [0..3] which may be too restrictive that what is being required.  It is proposed to relax the multiplicity to [0..*].
 
 # UML diagrams and schemas/schematron rules
 
 # Examples for validation
 
-{This should include a description of the background for change, the implementation and test samples used to demonstrate compliance to the requirements)
+## METAR/SPECI
+
+1. (Test instance to be provided)
+
+2. (Test instance to be provided)
 
 # Proposed release notes
 
@@ -26,6 +34,8 @@
 3.1-dev - TBA
 =========================================
 * Changes involving Amendments 79 and 80 to ICAO Annex 3
+  * METAR/SPECI:
+    * Modified the multiplicity of iwxxm:trendForecast to [0..*]
   * Volvanic Ash Advisory:
     * Modified iwxxm:summitElevation to allow reporting of SFC
   * Tropical Cyclone Advisory
