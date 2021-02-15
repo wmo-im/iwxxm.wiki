@@ -15,19 +15,21 @@
 
 2. **Amendment 79 and 80:** TAC template element "State of the runway" removed in Amendment 79 but delayed to Nov 2021 in Amendment 80.
 
-   **Implementation:** iwxxm:AerodromeRunwayState is optional so even though it has been delayed not to be reported until Nov 2021 there is no urgency to remove it by then; it is targeted to be removed in a subsequent IWXXM update after Nov 2021.
+   **Implementation:** iwxxm:AerodromeRunwayState is optional so even though it has been delayed not to be reported until Nov 2021 there is no urgency to remove it by then; it is proposed to be removed in a subsequent IWXXM update after Nov 2021.
 
 3. **Amendment 79:** TAC template element "Trend forecast" and _Note 17: Number of change indicators to be kept to a minimum in accordance with Appendix 4, 2.2.1, normally not exceeding three groups._
 
    **Implementation:** Currently iwxxm:MeteorologicalAerodromeObservationReport/trendForecast has a multiplicity of [0..3] which may be too restrictive that what is being required.  It is proposed to relax the multiplicity to [0..*].
 
-4. **[#203](https://github.com/wmo-im/iwxxm/issues/203):** Guidance on R/SNOCLO appears to be incompatible with IWXXM.nilReasonCheck
+4. **Issue [#203](https://github.com/wmo-im/iwxxm/issues/203):** Guidance on R/SNOCLO appears to be incompatible with IWXXM.nilReasonCheck.
 
-   **Implementation:** Indicate in the TAC-to-XML Guidance that iwxxm:runwayState shall be NIL with nilReason 'http://codes.wmo.int/common/nil/inapplicable' for SNOCLO. There will be no change to the schema, just the documentations.
+   **Implementation:** It is proposed to indicate in the TAC-to-XML Guidance that iwxxm:runwayState shall be NIL with nilReason 'http://codes.wmo.int/common/nil/inapplicable' for SNOCLO. There will be no change to the schema, just the documentations.
 
 ## TAF
 
-   No change is required.
+1. **Issue [#233](https://github.com/wmo-im/iwxxm/issues/233):** Attribute cloudAndVisibilityForecast in MeteorologicalAerodromeForecast in TAF should be optional.
+
+   **Implementation:** It is proposed to make attribute cloudAndVisibilityOK in MeteorologicalAerodromeForecast in TAF optional.
 
 # UML diagrams and schemas/schematron rules
 
@@ -42,6 +44,10 @@
 3. (Test instance to be provided)
 
 4. (Documentation changes to be provided)
+
+## TAF
+
+1. (Test instance to be provided)
 
 # Proposed release notes
 
