@@ -6,7 +6,7 @@ The [Package Compatibility Table](https://github.com/wmo-im/iwxxm/wiki/Package-C
 
 <h3>Issues involved with the current approach</h3>
 
-Currently the version number of individual package is inherited from IWXXM.  So even though some packages have not been changes in an update they will receive a new version number.  This is also the reason why we need a Package Compatibility Table.  There are a few identified issues with this approach:
+Currently the version number of individual package is inherited from IWXXM.  So even though some packages have not been changed in an update they will receive a new version number.  This is also the reason why we need a Package Compatibility Table.  There are a few identified issues with this approach:
 
 1. Strictly speaking the adopted Version Policy does not apply at package level.
 2. More mature packages rarely need changes, but as it is anticipated there will be a lot of new developments in IWXXM to support operation in future SWIM environment, their version numbers will advance frequently, so do the list of compatible versions of these packages in the Package Compatibility Table.
