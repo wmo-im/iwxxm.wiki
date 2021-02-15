@@ -1,4 +1,4 @@
-# Summary
+# Summary of reasons/requirements for having the new release
 
 This documents the changes made for team members to validate, which covers:
 
@@ -6,10 +6,14 @@ This documents the changes made for team members to validate, which covers:
 
 2. Amendments 79 and 80 to ICAO Annex 3
 
-# Changes and test samples (as necessary)
+# Mind maps of the proposed changes
+
+# UML diagrams and schemas/schematron rules
+
+# Examples for validation
 
 {This should include a description of the background for change, the implementation and test samples used to demonstrate compliance to the requirements)
 
-# Release note for IWXXM 3.1-dev
+# Proposed release notes
 
 (This should include a draft release note for consideration by the team)
