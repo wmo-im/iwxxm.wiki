@@ -9,17 +9,25 @@
 
 ## METAR/SPECI
 
-1. TAC template elements "Surface wind", "Visibility", "Runway visual range", "Air and dew-point temperatures", "Pressure values", "Recent weather" and "Sea-surface temperature ad state of the sea or significant wave height" and _Note 12: When a meteorological element is temporarily missing, or its value considered temporarily as incorrect, it is replaced by "/" for each digit of the abbreviation of the text message and indicated as missing for its IWXXM version._  
+1. **Amendment 79:** TAC template elements "Surface wind", "Visibility", "Runway visual range", "Air and dew-point temperatures", "Pressure values", "Recent weather" and "Sea-surface temperature ad state of the sea or significant wave height" and _Note 12: When a meteorological element is temporarily missing, or its value considered temporarily as incorrect, it is replaced by "/" for each digit of the abbreviation of the text message and indicated as missing for its IWXXM version._  
 
    **Implementation:** All of the respective IWXXM elements are already capable to have nil values and nilReasons.  No change to the information model is required.
 
-2. TAC template element "State of the runway" removed in Amendment 79 but delayed to Nov 2021 in Amendment 80.
+2. **Amendment 79 and 80:** TAC template element "State of the runway" removed in Amendment 79 but delayed to Nov 2021 in Amendment 80.
 
    **Implementation:** iwxxm:AerodromeRunwayState is optional so even though it has been delayed not to be reported until Nov 2021 there is no urgency to remove it by then; it is targeted to be removed in a subsequent IWXXM update after Nov 2021.
 
-3. TAC template element "Trend forecast" and _Note 17: Number of change indicators to be kept to a minimum in accordance with Appendix 4, 2.2.1, normally not exceeding three groups._
+3. **Amendment 79:** TAC template element "Trend forecast" and _Note 17: Number of change indicators to be kept to a minimum in accordance with Appendix 4, 2.2.1, normally not exceeding three groups._
 
    **Implementation:** Currently iwxxm:MeteorologicalAerodromeObservationReport/trendForecast has a multiplicity of [0..3] which may be too restrictive that what is being required.  It is proposed to relax the multiplicity to [0..*].
+
+4. **[#203](https://github.com/wmo-im/iwxxm/issues/203):** Guidance on R/SNOCLO appears to be incompatible with IWXXM.nilReasonCheck
+
+   **Implementation:** Indicate in the TAC-to-XML Guidance that iwxxm:runwayState shall be NIL with nilReason 'http://codes.wmo.int/common/nil/inapplicable' for SNOCLO. There will be no change to the schema, just the documentations.
+
+## TAF
+
+   No change is required.
 
 # UML diagrams and schemas/schematron rules
 
@@ -32,6 +40,8 @@
 2. No test instance is required.
 
 3. (Test instance to be provided)
+
+4. (Documentation changes to be provided)
 
 # Proposed release notes
 
