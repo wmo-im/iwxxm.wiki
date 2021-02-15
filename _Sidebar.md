@@ -1,6 +1,7 @@
 * [Home](https://github.com/wmo-im/iwxxm/wiki)
 * [Guide for Maintainers](https://github.com/wmo-im/iwxxm/wiki/Guide-for-Maintainers)
 * [Package Compatibility](https://github.com/wmo-im/iwxxm/wiki/Package-Compatibility)
+    * [New proposal on IWXXM versioning](https://github.com/wmo-im/iwxxm/wiki/New-proposal-on-IWXXM-versioning)
 * [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues)
 * [Development Roadmap](https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap)
 * [Impact Analyses](https://github.com/wmo-im/iwxxm/wiki/Impact-Analyses)
