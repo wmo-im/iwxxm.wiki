@@ -18,7 +18,7 @@ A slight modification to the existing approach is proposed as follow:
 
 1. Individual IWXXM package will have its own version number independent from other packages and IWXXM as a whole.
 2. Individual IWXXM package will be changed, and hence has its version number advanced in accordance to the Version Policy, as necessary.
-3. IWXXM now regarded as a collection of package will have it own versioning methodology: In order to discriminate from the version numbers of its packages, and to tie in more closely with the ICAO Annex 3 amendment and WMO approval cycles, it is proposed to name an IWXXM version with the WMO Fast Track approval occasion (e.g. 2021-2 for the second Fast Track approval occasion in 2021).
+3. IWXXM now regarded as a collection of packages will have it own versioning methodology: In order to discriminate from the version numbers of its packages, and to tie in more closely with the ICAO Annex 3 amendment and WMO approval cycles, it is proposed to name an IWXXM version with the WMO Fast Track approval occasion (e.g. 2021-2 for the second Fast Track approval occasion in 2021).
 
 The following is a fictitious example on the relationship of ICAO Annex 3 amendments, WMO approval occasion, IWXXM version and individual packages' version:
 
