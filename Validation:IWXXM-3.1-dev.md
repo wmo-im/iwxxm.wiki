@@ -31,6 +31,18 @@
 
    **Implementation:** It is proposed to make attribute cloudAndVisibilityOK in MeteorologicalAerodromeForecast in TAF optional.
 
+## SIGMET
+
+## AIRMET
+
+## Tropical Cyclone Advisory
+
+## Volcanic Ash Advisory
+
+## Space Weather Advisory
+
+## WAFS SIGWX Forecast
+
 # UML diagrams and schemas/schematron rules
 
 # Examples for validation
@@ -48,6 +60,18 @@
 ## TAF
 
 1. (Test instance to be provided)
+
+## SIGMET
+
+## AIRMET
+
+## Tropical Cyclone Advisory
+
+## Volcanic Ash Advisory
+
+## Space Weather Advisory
+
+## WAFS SIGWX Forecast
 
 # Proposed release notes
 
