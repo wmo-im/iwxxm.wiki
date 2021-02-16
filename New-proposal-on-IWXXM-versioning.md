@@ -52,6 +52,12 @@ Amendment 82 (IWXXM 2026-1)|3.1|3.1|3.3|3.2|3.2|3.2|3.0|1.0
 Amendment 83 (IWXXM 2029-2)|3.1|3.1|4.0|4.0|4.0|4.0|3.0|1.0
 Amendment 84 (IWXXM 2032-2)|3.1|3.1|4.1|4.1|4.0|4.0|3.0|1.0
 
+<h3>Possible issues with the new approach</h3>
+
+We may need to take care of the following:
+
+1. Currently, users are discouraged to use the packages in a standalone way; one should first import iwxxm.xsd which will then import the rest of the packages.  If we allow users to use selected packages only, then we will have to make sure that during each import of a package's XSD it will subsequently import all necessary packages.  There will inevitably be multiple loading of the same schemas when more than one package is being used, but because packages are identified by their namespaces that should not be a significant issues for well implemented XML engines.
+
 <h3>Conclusion</h3>
 
 The benefit of using the proposed versioning is obvious: When you are operating a system with IWXXM WAFS SIGWX Forecast v1.0 implemented you are good from Amendment 79/80 up to Amendment 84.  Of course when your system implements all IWXXM packages you will only need to mention IWXXM 2032-2 to demonstrate compliance to Amendment 84.
