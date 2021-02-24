@@ -37,9 +37,45 @@
 
 ## Tropical Cyclone Advisory
 
+1. **Amendment 79:** TAC template element "Observed CB cloud" can be nil.
+
+   **Implementation:** The respective IWXXM element is already capable to have nil values and nilReasons.  No change to the information model is required.  It is proposed to update the TAC-to-XML Guidance to include appropriate use of nilReason 'http://codes.wmo.int/common/nil/inapplicable' for iwxxm:cumulonimbusCloudLocation.
+
+2. **Amendment 79:** TAC template element "Changes in intensity" was introduced to indicate changes of maximum surface wind speed at time of observation.
+
+   **Implementation:** It is proposed to add a new XML element iwxxm:intensityChange of simple type with enumeration values "INTSF", "WKN" and "NC" to indicate the change.
+
 ## Volcanic Ash Advisory
 
+1. **Amendment 79:** TAC template elements "State or region" and "Summit elevation" can be "UNKNOWN".
+
+   **Implementation:** To represent "UNKNOWN" for "State or region" it is proposed to enter text "UNKNOWN" directly into iwxxm:stateOrRegion.  For "Summit elevation", as it corresponding XML element iwxxm:summitElevation has a type of iwxxm:LengthWithNilReason, it is proposed to represent "UNKNOWN" by making the XML element nil with nilReason 'http://codes.wmo.int/common/nil/unknown".  In either cases the TAC-to-XML Guidance should be revised accordingly.
+
+2. **Amendment 79:** TAC template element "Summit elevation" can report a text string "SFC".
+
+   **Implementation:** WITHHELD and pending further directive from the ICAO METP WG-MOG IAVW Work Stream Lead, as team indicated they had not made such a proposal and believe the re-introduction of "SFC" in Amendment 79 could be a mistake.
+
+3. **Amendment 80:** Examples to TAC template elements "Name of volcano", "Information source", "Eruption details" and "Remarks" have new text.
+
+   **Implementation:** No change is required as all of the respective XML elements are of type iwxxm:StringWithNilReason and it doesn't matter the exact text string to be included.
+
 ## Space Weather Advisory
+
+1. **Amendment 79:** TAC template element "Space weather effect and intensity" can have multiple effect and intensity of the space weather phenomena.
+
+   **Implementation:** No change is required.  The respective XML element iwxxm:phenomenon has multiplicity [0..*] which is already able to accommodate multiple combinations of phenomena, effect and intensity.
+
+2. **Amendment 79:** TAC template element "Observed or expected space weather phenomenon" can have multiple latitude bands.
+
+   **Implementation:** No change is required.  The respective XML element iwxxm:region has multiplicity [1..*] which is already able to accommodate multiple latitude bands.
+
+3. **Amendment 79:** TAC template element "Forecast of the phenomenon" can have multiple latitude bands.
+
+   **Implementation:** No change is required.  The respective XML element iwxxm:region has multiplicity [1..*] which is already able to accommodate multiple latitude bands.
+
+4. **Amendment 79:** TAC template element "Next advisory" should be able to indicate "will be issued by [time instance]".
+
+   **Implementation:** No change is required.  The respective XML element iwxxm:nextAdvisoryTime is of type gml:TimeInstant which is able to present temporal concept at or before the indicated time instance with 
 
 ## WAFS SIGWX Forecast
 
@@ -82,8 +118,6 @@
 * Changes involving Amendments 79 and 80 to ICAO Annex 3
   * METAR/SPECI:
     * Modified the multiplicity of iwxxm:trendForecast to [0..*]
-  * Volvanic Ash Advisory:
-    * Modified iwxxm:summitElevation to allow reporting of SFC
   * Tropical Cyclone Advisory
     + Added iwxxm:intensityChange to indicate changes of maximum surface wind speed at the time of observation
   * Modified iwxxm:ReportType to preparation for the introduction of WAFS SIGWX Forecasts 
