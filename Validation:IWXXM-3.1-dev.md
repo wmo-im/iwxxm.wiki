@@ -75,7 +75,16 @@
 
 4. **Amendment 79:** TAC template element "Next advisory" should be able to indicate "will be issued by [time instance]".
 
-   **Implementation:** No change is required.  The respective XML element iwxxm:nextAdvisoryTime is of type gml:TimeInstant which is able to present temporal concept at or before the indicated time instance with 
+   **Implementation:** No change is required.  The respective XML element iwxxm:nextAdvisoryTime is of type gml:TimeInstant which is able to present temporal concept at or before the indicated time instance with GML attribute "indeterminatePosition" as below:
+
+```
+    <iwxxm:nextAdvisoryTime>
+        <gml:TimeInstant gml:id="uuid.ff02e4b5-e54c-4ec3-b34c-842229274727">
+            <gml:timePosition indeterminatePosition="before">2016-11-08T07:00:00Z</gml:timePosition>
+        </gml:TimeInstant>
+    </iwxxm:nextAdvisoryTime>
+```
+   Note: GML is unable to represent the concept "on or before" a certain time instance.
 
 ## WAFS SIGWX Forecast
 
