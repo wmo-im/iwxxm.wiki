@@ -35,6 +35,10 @@
 
 ## AIRMET
 
+1. **Issue [#206](https://github.com/wmo-im/iwxxm/issues/206):** AIRMET is unable to represent "ABV" for TAC template element "Phenomenon".
+
+   **Implementation:** .
+
 ## Tropical Cyclone Advisory
 
 1. **Amendment 79:** TAC template element "Observed CB cloud" can be nil.
@@ -44,6 +48,10 @@
 2. **Amendment 79:** TAC template element "Changes in intensity" was introduced to indicate changes of maximum surface wind speed at time of observation.
 
    **Implementation:** It is proposed to add a new XML element iwxxm:intensityChange of simple type with enumeration values "INTSF", "WKN" and "NC" to indicate the change.
+
+3. **Issue [#166](https://github.com/wmo-im/iwxxm/issues/166):** The TAC elements "Forecast of centre" and "Forecast of maximum surface wind" could be nil under certain situations.
+
+   **Implementation:** It is proposed to make iwxxm:tropicalCyclonePosition and iwxxm:maximumSurfaceWindSpeed in the forecast part of the Tropical Cyclone Advisory nillable and when nil with a nilReason of 'http://codes.wmo.int/common/nil/inapplicable'.  The TAC-to-XML Guidance should be revised accordingly.
 
 ## Volcanic Ash Advisory
 
@@ -75,7 +83,7 @@
 
 4. **Amendment 79:** TAC template element "Next advisory" should be able to indicate "will be issued by [time instant]".
 
-   **Implementation:** No change is required.  The respective XML element iwxxm:nextAdvisoryTime is of type gml:TimeInstant which is able to present temporal concept either at or before the indicated time instant with GML attribute "indeterminatePosition" as below.  The TAC-to-XML Guidance should also be revised accordingly:
+   **Implementation:** No change is required.  The respective XML element iwxxm:nextAdvisoryTime is of type gml:TimeInstant which is able to present temporal concept either at or before the indicated time instant with GML attribute "indeterminatePosition" as below.  It is proposed to update the TAC-to-XML Guidance to reflect this representation:
 
 ```
     <iwxxm:nextAdvisoryTime>
