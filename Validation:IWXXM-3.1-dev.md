@@ -73,9 +73,9 @@
 
    **Implementation:** No change is required.  The respective XML element iwxxm:region has multiplicity [1..*] which is already able to accommodate multiple latitude bands.
 
-4. **Amendment 79:** TAC template element "Next advisory" should be able to indicate "will be issued by [time instance]".
+4. **Amendment 79:** TAC template element "Next advisory" should be able to indicate "will be issued by [time instant]".
 
-   **Implementation:** No change is required.  The respective XML element iwxxm:nextAdvisoryTime is of type gml:TimeInstant which is able to present temporal concept at or before the indicated time instance with GML attribute "indeterminatePosition" as below:
+   **Implementation:** No change is required.  The respective XML element iwxxm:nextAdvisoryTime is of type gml:TimeInstant which is able to present temporal concept either at or before the indicated time instant with GML attribute "indeterminatePosition" as below.  The TAC-to-XML Guidance should also be revised accordingly:
 
 ```
     <iwxxm:nextAdvisoryTime>
@@ -84,7 +84,7 @@
         </gml:TimeInstant>
     </iwxxm:nextAdvisoryTime>
 ```
-   Note: GML is unable to represent the concept "on or before" a certain time instance.
+   Note: GML is unable to represent the concept "on or before" a certain time instant.
 
 ## WAFS SIGWX Forecast
 
