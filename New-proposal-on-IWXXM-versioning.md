@@ -1,4 +1,4 @@
---- Draft (First created on 15 Feb 2021).  To be reviewed by TT-AvData members ---
+--- Draft (First created on 15 Feb 2021.  Revised on 10 Mar 2021).  To be reviewed by TT-AvData members ---
 
 <h3>Introduction</h3>
 
@@ -57,6 +57,20 @@ Amendment 84 (IWXXM 2032-2)|3.1|3.1|4.1|4.1|4.0|4.0|3.0|1.0
 We may need to take care of the following:
 
 1. Currently, users are discouraged to use the packages in a standalone way; one should first import iwxxm.xsd which will then import the rest of the packages.  If we allow users to use selected packages only, then we will have to make sure that during each import of a package's XSD it will subsequently import all necessary packages.  There will inevitably be multiple loading of the same schemas when more than one package is being used, but because packages are identified by their namespaces that should not be a significant issues for well implemented XML engines.
+
+2. At the WG-MIE/7 meeting, a question was raised asking whether there could be cases that a new IWXXM version will be published without new (regulatory) requirements.  The answer is yes; even though we will try to introduce planned model changes together with a change in requirements which happened to occur in every Annex 3 amendments, we cannot rule out the occurrence of external changes (e.g. on the packages IWXXM is dependent on like GML, AIXM, etc.) or urgent bug fixes that has to be done prior to the implementation of next group of requirements.  A slightly revised table in the new versioning approach to better describe these cases (see the last line) may look like the following:
+
+IWXXM Version|Compliance|Reason for Release|METAR/SPECI|TAF|SIGMET|AIRMET|Tropical Cyclone Advisory|Volcanic Ash Advisory|Space Weather Advisory|WAFS SIGWX Forecast
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+1.1|Amendment 76|New Requirement|1.1|1.1|1.1|N/A|N/A|N/A|N/A|N/A
+2.1|Amendment 77|New Requirement|2.1|2.1|2.1|2.1|2.1|2.1|N/A|N/A
+3.0|Amendment 78|New Requirement|3.0|3.0|3.0|3.0|3.0|3.0|3.0|N/A
+2021-2|Amendment 79/80|New Requirement|3.1|3.1|3.1|3.1|3.1|3.1|3.0|1.0
+2023-1|Amendment 81|New Requirement|3.1|3.1|3.2|3.2|3.2|3.2|3.0|1.0
+2026-1|Amendment 82|New Requirement|3.1|3.1|3.3|3.2|3.2|3.2|3.0|1.0
+2029-1|Amendment 83|New Requirement|3.1|3.1|4.0|4.0|4.0|4.0|3.0|1.0
+2032-2|Amendment 84|New Requirement|3.1|3.1|4.1|4.1|4.0|4.0|3.0|1.0
+2033-1|Amendment 84|Urgent bug fix|3.1|3.1|4.2|4.2|4.0|4.0|3.0|1.0
 
 <h3>Conclusion</h3>
 
