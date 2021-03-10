@@ -70,7 +70,7 @@ IWXXM Version|Compliance|Reason for Release|METAR/SPECI|TAF|SIGMET|AIRMET|Tropic
 2026-1|Amendment 82|New Requirement|3.1|3.1|3.3|3.2|3.2|3.2|3.0|1.0
 2029-1|Amendment 83|New Requirement|3.1|3.1|4.0|4.0|4.0|4.0|3.0|1.0
 2032-2|Amendment 84|New Requirement|3.1|3.1|4.1|4.1|4.0|4.0|3.0|1.0
-**2033-1**|Amendment 84|**Urgent bug fix**|3.1|3.1|**4.2**|**4.2**|4.0|4.0|3.0|1.0
+2033-1|Amendment 84|Urgent bug fix|3.1|3.1|4.2|4.2|4.0|4.0|3.0|1.0
 
 <h3>Conclusion</h3>
 
