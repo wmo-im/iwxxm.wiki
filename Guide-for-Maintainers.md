@@ -1,5 +1,3 @@
-# Github Repository
-
 The published content for IWXXM is maintained within this repository.
 
 * To make a code change, please use a fork of this repository and create a Pull Request from your fork.
