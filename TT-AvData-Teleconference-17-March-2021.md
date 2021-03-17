@@ -31,8 +31,9 @@
    1. Map projection
    1. New design incorporating existing information requirements contained in METAR/SPECI, Local Routine/Special Reports and any new requirements from stakeholders
    1. New MET information requirements (VONA and QVA) for Amendment 81
-1. IWXXM code list repository on GitHub (Choy, Anna, and Jan)
-1. IWXXM 3.1-dev
+### IWXXM code list repository on GitHub (Choy, Anna, and Jan)
+    * (Choy) Jan is working on adding CSVs, Mark Hedley will create scripts to create ttl and upload to Codes Registry. These will go through a FT process. The cloned BUFR tables will stay as-is for now. Jan should have the CSVs ready within this week. 
+### IWXXM 3.1-dev
    1. Applicable date (Enrico)
    1. Granularity of the validation page on wiki (All)
    1. Weather Objects and WAFS SIGWX Forecast (All)
@@ -40,9 +41,10 @@
 1. CoB
 
 ### Decisions 
- *(almost): Codelists will be a column in the version table. The IWXXM version changes when a code table changes, even when none of the schemas change. Team still needs to consider other use cases (e.g. user wants to use an older version of a code with a newer version of the schema)
+ *(almost): Codelists will be a column in the version table. The IWXXM version changes when a code table changes, even when none of the schemas change. The team still needs to consider other use cases (e.g. user wants to use an older version of a code with a newer version of the schema)
 
 ### Actions
+* Jan: complete the CSVs for IWXXMCodeLists repo
 
 ## Attendees
 * BL Choy
