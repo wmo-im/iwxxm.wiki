@@ -12,8 +12,8 @@
 
 ## Minutes (draft) 
 1. Review previous actions ([Previous Minutes](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EY0hVazAYaFLhRI3orvxhnIBAs9kaZnNnFPefDBSA692xQ?e=4M6Kfa))
-   1. Ask Enrico: can we release/make applicable/operational on 4November (same as the applicable date mentioned in Annex 3) instead? (not critical, but nice to have) 
-   1. All: review the content https://github.com/wmo-im/iwxxm/wiki/Validation:IWXXM-3.1-devand provide comments in the team'sdiscussionboard https://github.com/orgs/wmo-im/teams/tt-avdata/discussions/3
+   1. Ask Enrico: can we release/make applicable/operational on 4 November (same as the applicable date mentioned in Annex 3) instead? (not critical, but nice to have) - ongoing
+   1. All: review the content https://github.com/wmo-im/iwxxm/wiki/Validation:IWXXM-3.1-dev and provide comments in the team's discussion board https://github.com/orgs/wmo-im/teams/tt-avdata/discussions/3 - 
    1. All: take a look at the weather objects and comment as necessary
 1. Outcomes of ICAO WG-MIE/7 meeting worth mentioning (Choy)
    1. Versioning of IWXXM
@@ -41,9 +41,8 @@
 ## Attendees
 * BL Choy
 * Dirk Zinkhan
-* Dmitry Moryakov
 * Mark Oberfield 
-* Yann Genin
-* Jan Korosi
+* Yann Génin
+* Ján Korösi
 * Enrico Fucile
 * Anna Milan
