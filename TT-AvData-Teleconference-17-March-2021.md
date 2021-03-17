@@ -4,7 +4,7 @@
 
 ## Agenda 
 
-1. Review previous actions (to be discussed separately below)
+1. Review previous actions
 1. Outcomes of ICAO WG-MIE/7 meeting worth mentioning (Choy)
    1. Versioning of IWXXM
    1.IWXXM Extensions
