@@ -29,15 +29,16 @@
    1. MET-SWIM architecture and service requirements 
    1. Relaxation of TAC Constraints in IWXXM: Community is starting to cautiously divorce the two.
    1. Map projection
-   1. New design incorporating existing information requirements contained in METAR/SPECI, Local Routine/Special Reports and any new requirements from stakeholders
+   1. New design incorporating existing information requirements contained in METAR/SPECI, Local Routine/Special Reports, and any new requirements from stakeholders
    1. New MET information requirements (VONA and QVA) for Amendment 81
 ### IWXXM code list repository on GitHub (Choy, Anna, and Jan)
-    * (Choy) Jan is working on adding CSVs, Mark Hedley will create scripts to create ttl and upload to Codes Registry. These will go through a FT process. The cloned BUFR tables will stay as-is for now. Jan should have the CSVs ready within this week. 
-### IWXXM 3.1-dev
-   1. Applicable date (Enrico)
-   1. Granularity of the validation page on wiki (All)
-   1. Weather Objects and WAFS SIGWX Forecast (All)
-1. Schedule next meeting
+   (Choy) Jan is working on adding CSVs, Mark Hedley will create scripts to create TTL and upload them to Codes Registry. These will go through an FT process. The cloned BUFR tables will stay as-is for now. Jan should have the CSVs ready within this week. 
+### IWXXM 3.1-dev: 
+   1. Weather Objects and WAFS SIGWX Forecast: Is this needed for the upcoming 2021-2 release? 
+   1. Applicable date (Enrico) - no discussion
+   1. Granularity of the validation page on the wiki (All) - no for discussion
+1. Schedule next meeting: 31 March, same time
+1. (Choy) Would anyone like an overview of the Schema generation with Enterprise Architect? yes, there is interest. Choy will send out an invitation to the team. 
 1. CoB
 
 ### Decisions 
@@ -45,6 +46,7 @@
 
 ### Actions
 * Jan: complete the CSVs for IWXXMCodeLists repo
+* All: Review requirements for Weather Objects and WAFS SIGWX Forecast <<add link>>
 
 ## Attendees
 * BL Choy
