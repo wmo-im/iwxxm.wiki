@@ -22,10 +22,11 @@
       * There was a discussion about also versioning the code table, how this versioning relates to the IWXXM versioning and how it should be presented in the Code URL (see Issue /wmo-im/IWXXMCodeLists/issues/11). **DECISIONS (almost)**: Codelists will be a column in the version table. The IWXXM version changes when a code table changes, even when none of the schemas change. 
       * Can we implement this new versioning method now? (EF) yes, but we need to consider what goes in the MoC and how to include it in the schemas. **ACTION**: Enrico and Anna research options for representing the version table in the MoC and consider how we can simplify what is in the MoCs. e.g. the WaterML just has a link to the schemas. 
    1. IWXXM Extensions
-   1. Metadata for meteorological information
-      1. MET over SWIM
-      1. WIS 2.0 and MET-SWIM
-      1. MET-SWIM architecture and service requirements
+      * There was an agreement to request a portal to hold state extensions, but no one knows who is going to be responsible for this. WMO can host, be WMO cannot be responsible for the content. The MIE team is thinking of this and it will probably not affect this team. 
+   1. Metadata for meteorological information: (EF) What is the purpose of this metadata? Discovery? (Choy) The metadata is going to describe the physical properties of the data parameters, how it's measured, etc. (EF) you need a framework first. 
+   1. MET over SWIM
+   1. WIS 2.0 and MET-SWIM: (EF) They don't communicate because they use different messaging protocols. SWIM will not be a part of WIS, but they will interact somehow
+   1. MET-SWIM architecture and service requirements
    1. Relaxation of TAC Constraints in IWXXM
    1. Map projection
    1. New design incorporating existing information requirements contained in METAR/SPECI, Local Routine/Special Reports and any new requirements from stakeholders
@@ -39,6 +40,7 @@
 1. CoB
 
 ### Decisions 
+ *(almost): Codelists will be a column in the version table. The IWXXM version changes when a code table changes, even when none of the schemas change. Team still needs to consider other use cases (e.g. user wants to use an older version of a code with a newer version of the schema)
 
 ### Actions
 
