@@ -11,12 +11,16 @@
 1. CoB
 
 ## Minutes (draft) 
-1. Review previous actions ([Previous Minutes](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EY0hVazAYaFLhRI3orvxhnIBAs9kaZnNnFPefDBSA692xQ?e=4M6Kfa))
-   1. Ask Enrico: can we release/make applicable/operational on 4 November (same as the applicable date mentioned in Annex 3) instead? (not critical, but nice to have) - ongoing
-   1. All: review the content https://github.com/wmo-im/iwxxm/wiki/Validation:IWXXM-3.1-dev and provide comments in the team's discussion board https://github.com/orgs/wmo-im/teams/tt-avdata/discussions/3 - 
+### Review previous actions 
+([Previous Minutes](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EY0hVazAYaFLhRI3orvxhnIBAs9kaZnNnFPefDBSA692xQ?e=4M6Kfa))
+   1. Ask Enrico: can we release/make applicable/operational on 4 November (same as the applicable date mentioned in Annex 3) instead? (not critical, but nice to have): It may be resolved if FT process ends sooner than Nov 16. 
+   1. All: review the content https://github.com/wmo-im/iwxxm/wiki/Validation:IWXXM-3.1-dev and provide comments in the team's discussion board https://github.com/orgs/wmo-im/teams/tt-avdata/discussions/3: No comments on the discussion board. **Mark** would like more information about what kind of tests you are looking for. 
    1. All: take a look at the weather objects and comment as necessary
-1. Outcomes of ICAO WG-MIE/7 meeting worth mentioning (Choy)
-   1. Versioning of IWXXM
+### Outcomes of ICAO WG-MIE/7 meeting worth mentioning (Choy)
+   1. Versioning of IWXXM: 
+      * During the ICAO meeting there was no objection to using the new way (see /wmo-im/iwxxm/wiki/New-proposal-on-IWXXM-versioning). 
+      * There was a discussion about also versioning the code table, how this versioning relates to the IWXXM versioning and how it should be presented in the Code URL (see Issue /wmo-im/IWXXMCodeLists/issues/11). **ALMOST DECISIONS**: Codelists will be a column in the version table. The IWXXM version changes when a code table changes, even when none of the schemas change. 
+      * Can we implement this new versioning method now? 
    1. IWXXM Extensions
    1. Metadata for meteorological information
       1. MET over SWIM
@@ -44,5 +48,7 @@
 * Mark Oberfield 
 * Yann Génin
 * Ján Korösi
-* Enrico Fucile
 * Anna Milan
+* Xiaoxia Chen
+* Apologies
+** Enrico
