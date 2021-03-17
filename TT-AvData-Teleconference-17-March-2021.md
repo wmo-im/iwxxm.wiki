@@ -1,9 +1,28 @@
+## Details
+
+2020-March-17, 13:30-15:00 UTC, Microsoft Teams
+
 ## Agenda 
 
-1.  Review previous actions
-2.  Outcomes of ICAO WG-MIE/7 meeting worth mentioning
-3.  Next meeting
-4.  AOB
+1. Review previous actions (to be discussed separately below)
+1. Outcomes of ICAO WG-MIE/7 meeting worth mentioning (Choy)
+   1. Versioning of IWXXM
+   1.IWXXM Extensions
+   1. Metadata for meteorological information
+      1. MET over SWIM
+      1. WIS 2.0 and MET-SWIM
+      1.MET-SWIM architecture and service requirements
+   1. Relaxation of TAC Constraints in IWXXM
+   1.Map projection
+   1.New design incorporating existing information requirements contained in METAR/SPECI, Local Routine/Special Reports and any new requirements from stakeholders
+   1.New MET information requirements (VONA and QVA) for Amendment 81
+1. IWXXM code list repository on GitHub (Choy, Anna and Jan)
+1. IWXXM 3.1-dev:
+   1.Applicable date (Enrico)
+   1.Granularity of the validation page on wiki (All)
+   1.Weather Objects and WAFS SIGWX Forecast (All)
+1. Schedule next meeting
+1. CoB
 
 ## Minutes (draft) 
 
