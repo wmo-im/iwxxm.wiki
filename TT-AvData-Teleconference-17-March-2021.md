@@ -24,14 +24,14 @@
    1. IWXXM Extensions
       * There was an agreement to request a portal to hold state extensions, but no one knows who is going to be responsible for this. WMO can host, be WMO cannot be responsible for the content. The MIE team is thinking of this and it will probably not affect this team. 
    1. Metadata for meteorological information: (EF) What is the purpose of this metadata? Discovery? (Choy) The metadata is going to describe the physical properties of the data parameters, how it's measured, etc. (EF) you need a framework first. 
-   1. MET over SWIM
+   1. MET over SWIM: still unclear how to exchange MET services with SWIM
    1. WIS 2.0 and MET-SWIM: (EF) They don't communicate because they use different messaging protocols. SWIM will not be a part of WIS, but they will interact somehow
-   1. MET-SWIM architecture and service requirements
-   1. Relaxation of TAC Constraints in IWXXM
+   1. MET-SWIM architecture and service requirements 
+   1. Relaxation of TAC Constraints in IWXXM: Community is starting to cautiously divorce the two.
    1. Map projection
    1. New design incorporating existing information requirements contained in METAR/SPECI, Local Routine/Special Reports and any new requirements from stakeholders
    1. New MET information requirements (VONA and QVA) for Amendment 81
-1. IWXXM code list repository on GitHub (Choy, Anna and Jan)
+1. IWXXM code list repository on GitHub (Choy, Anna, and Jan)
 1. IWXXM 3.1-dev
    1. Applicable date (Enrico)
    1. Granularity of the validation page on wiki (All)
