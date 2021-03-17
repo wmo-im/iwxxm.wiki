@@ -19,8 +19,8 @@
 ### Outcomes of ICAO WG-MIE/7 meeting worth mentioning (Choy)
    1. Versioning of IWXXM: 
       * During the ICAO meeting there was no objection to using the new way (see /wmo-im/iwxxm/wiki/New-proposal-on-IWXXM-versioning). 
-      * There was a discussion about also versioning the code table, how this versioning relates to the IWXXM versioning and how it should be presented in the Code URL (see Issue /wmo-im/IWXXMCodeLists/issues/11). **ALMOST DECISIONS**: Codelists will be a column in the version table. The IWXXM version changes when a code table changes, even when none of the schemas change. 
-      * Can we implement this new versioning method now? 
+      * There was a discussion about also versioning the code table, how this versioning relates to the IWXXM versioning and how it should be presented in the Code URL (see Issue /wmo-im/IWXXMCodeLists/issues/11). **DECISIONS (almost)**: Codelists will be a column in the version table. The IWXXM version changes when a code table changes, even when none of the schemas change. 
+      * Can we implement this new versioning method now? (EF) yes, but we need to consider what goes in the MoC and how to include it in the schemas. **ACTION**: Enrico and Anna research options for representing the version table in the MoC and consider how we can simplify what is in the MoCs. e.g. the WaterML just has a link to the schemas. 
    1. IWXXM Extensions
    1. Metadata for meteorological information
       1. MET over SWIM
@@ -50,5 +50,4 @@
 * Ján Korösi
 * Anna Milan
 * Xiaoxia Chen
-* Apologies
-** Enrico
+* Enrico Fucile
