@@ -6,8 +6,6 @@
 *   [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues)
 *   [Development Roadmap](https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap)
 *   [Impact Analyses](https://github.com/wmo-im/iwxxm/wiki/Impact-Analyses)
-    *   [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01)
-    *   [SWxA](https://github.com/wmo-im/iwxxm/wiki/IA-2020_01)
 *   [Validation](https://github.com/wmo-im/iwxxm/wiki/Validation)
     *   [IWXXM 3.1-dev](https://github.com/wmo-im/iwxxm/wiki/Validation:IWXXM-3.1-dev)
 *   [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
