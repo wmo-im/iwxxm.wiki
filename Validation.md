@@ -12,4 +12,4 @@ While the team has no strong views with regard to exposing the details of develo
 
 # Submissions for team members to validate
 
-* [IWXXM 2021-2RC1](https://github.com/wmo-im/iwxxm/wiki/Validation:-IWXXM-2021_2RC1)
+* [IWXXM 2021-2RC1](https://github.com/wmo-im/iwxxm/wiki/Validation:-IWXXM-2021_2RC1) (Open)
