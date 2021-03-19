@@ -7,6 +7,5 @@
 *   [Development Roadmap](https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap)
 *   [Impact Analyses](https://github.com/wmo-im/iwxxm/wiki/Impact-Analyses)
 *   [Validation](https://github.com/wmo-im/iwxxm/wiki/Validation)
-    *   [IWXXM 3.1-dev](https://github.com/wmo-im/iwxxm/wiki/Validation:IWXXM-3.1-dev)
 *   [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
 *   [Common approaches across exchange models](https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models)
