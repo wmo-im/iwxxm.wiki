@@ -1,10 +1,8 @@
-# Introduction
-
 During the joint ICAO METP WG-MIE and WG-MRI workshop in Brussels in Nov 2019, a discussion was made with regard to the change management procedures of IWXXM which include inviting TT-AvXML to take a look at the possible impact to IWXXM of the proposed changes and advise the expected time for revision, taking also into account planned changes to be implemented in future, before considering whether and when to adopt the proposed changes by METP.  This page documents impact analysss of these requests to promote discussion on the new/revised representation, and in some cases the requests themselves, with a view to streamline the design and development processes of IWXXM.
 
 Readers are reminded that the requests indicated on this page may be incomplete or immature and should not be taken as final unless otherwise stated in the text.
 
-# Impact analyses
+### Impact analyses
 
 * [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01) (First created on 20 May 2019)
 * [SWxA](https://github.com/wmo-im/iwxxm/wiki/IA-2020_01) (First created on 20 Apr 2020)
