@@ -11,5 +11,6 @@
 * Development:
    * [Impact Analyses](https://github.com/wmo-im/iwxxm/wiki/Impact-Analyses)
    * [Validation](https://github.com/wmo-im/iwxxm/wiki/Validation)
+   * [New Initiatives](https://github.com/wmo-im/iwxxm/wiki/New-initiatives)
 * Guidance:
    * [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
