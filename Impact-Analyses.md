@@ -2,7 +2,7 @@ During the joint ICAO METP WG-MIE and WG-MRI workshop in Brussels in Nov 2019, a
 
 Readers are reminded that the requests indicated on this page may be incomplete or immature and should not be taken as final unless otherwise stated in the text.
 
-## Cases Studied
+## Studied Cases
 
 * [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01) (First created on 20 May 2019)
 * [SWxA](https://github.com/wmo-im/iwxxm/wiki/IA-2020_01) (First created on 20 Apr 2020)
