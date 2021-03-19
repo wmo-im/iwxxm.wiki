@@ -6,5 +6,5 @@ Readers are reminded that the requests indicated on this page may be incomplete 
 
 # Impact analyses
 
-* [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01) (First created on 20 May 2019.  Last updated on 10 Dec 2020)
-* [SWxA](https://github.com/wmo-im/iwxxm/wiki/IA-2020_01) (First created on 20 Apr 2020. Updated on 21 Apr 2020)
+* [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01) (First created on 20 May 2019)
+* [SWxA](https://github.com/wmo-im/iwxxm/wiki/IA-2020_01) (First created on 20 Apr 2020)
