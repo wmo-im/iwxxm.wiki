@@ -11,7 +11,7 @@
 ##  Minutes (draft)   
 ### Review previous actions 
 * Jan: complete the CSVs for IWXXMCodeLists repo  
-* All: Review requirements for Weather Objects and WAFS SIGWX Forecast \<\<add link>>
+* All: Review requirements for Weather Objects and WAFS SIGWX Forecast at https://github.com/blchoy/iwxxm-testbedOne/wiki/DN-2019_01-P2
 ###  Status of IWXXM 3.1-dev draft      
 ### Update on IWXXM code list repository organization   
 ### AOB
