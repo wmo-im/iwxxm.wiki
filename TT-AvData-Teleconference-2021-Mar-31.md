@@ -5,7 +5,7 @@
 1. Review previous actions  
 1. IWXXM 3.1-dev  
 1. Update on IWXXM code list repository organization
-1. Discuss the representation of versions in MoC vI.3   
+1. Finalize version table for MoC vI.3   
 1. Schedule next meeting  
 1. AOB
 
