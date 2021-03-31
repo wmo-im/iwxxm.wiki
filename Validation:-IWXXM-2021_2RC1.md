@@ -47,7 +47,7 @@
 
 2. **Amendment 79:** TAC template element "Changes in intensity" was introduced to indicate changes of maximum surface wind speed at time of observation.
 
-   **Implementation:** It is proposed to add a new XML element iwxxm:intensityChange of simple type with enumeration values "INTSF", "WKN" and "NC" to indicate the change.
+   **Implementation:** It is proposed to add a new XML element iwxxm:intensityChange of simple type with enumeration values "NO_CHANGE", "WEAKEN" and "INTENSIFY" to indicate the change.
 
 3. **Issue [#166](https://github.com/wmo-im/iwxxm/issues/166):** The TAC elements "Forecast of centre" and "Forecast of maximum surface wind" could be nil under certain situations.
 
