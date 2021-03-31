@@ -16,7 +16,6 @@
 * All: Review requirements for Weather Objects and WAFS SIGWX Forecast at https://github.com/blchoy/iwxxm-testbedOne/wiki/DN-2019_01-P2
 ###  Status of IWXXM 3.1-dev draft
 * Choy is continuing to update the Validation page and has made the change in most of the schemas, but they are not available on GitHub yet. Choy is still working on AirMET and SIGMET, but everything else is done. Deliverables: RC1 (of schemas) to "users" and wait for 4 weeks for comments and then RC2 is sent out to NFPs as part of FT-2021-2. 
-
 **timeline**: (exact dates are tba)
 1. end of April: send out RC1 to users for comment
 1. end of May: create RC2 based on user comments
@@ -24,9 +23,14 @@
 1. mid-July: sent out to NFPs for FT-2021-2
 
 * Discussion on improving the GitHub workflow, such that different individuals can work on different packages... 
-* 
-      
-### Update on IWXXM code list repository organization (see review of actions)
+
+* Choy went through summary on https://github.com/wmo-im/iwxxm/wiki/Validation:-IWXXM-2021_2RC1.  Choy will add details about backward compatibility of the change (to help assess if the revisions will be considered major or minor)
+. 
+
+
+   
+### Update on IWXXM code list repository organization 
+- (see review of actions)
 ### Finalize version table for MoC I.3
 |IWXXM Version|METAR/SPECI|TAF|SIGMET|AIRMET|Tropical Cyclone Advisory|Volcanic Ash Advisory|Space Weather Advisory|WAFS SIGWX Forecast|IWXXM Code Tables|
 |-|-|-|-|-|-|-|-|-|-|
