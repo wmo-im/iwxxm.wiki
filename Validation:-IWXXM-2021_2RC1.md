@@ -96,6 +96,23 @@
 
 ## WAFS SIGWX Forecast
 
+1. **Amendment 79:** As of 4 Nov 2021, the WAFS SIGWX forecasts should be disseminated in IWXXM form. There are some significant differences between WAFS SIGWX forecasts in IWXXM and existing BUFR forms:
+
+   * SIGWX will span a single range from FL100 to FL600(i.e. no separate medium and high level data sets).
+   * Tropopause height will be represented by contours.
+   * The combined in-cloud icing and turbulence field from the old limited area medium level SIGWX will be retired, and instead be replaced by an icing data set that covers the entire globe.
+   * Clear Air Turbulence will change to a single turbulence field which encompasses both Clear Air and Orographically influenced turbulence.
+   * Global  SIGWX  featuresfor  a  single  forecast  timestep  would  be  contained  within  a single IWXXM fileinstead of scattered across different BUFR files.
+   * More explicit description of SIGWX features.  In particular thegeospatial description of the feature will be in 2.5D1to align with other IWXXM and other exchange models (XMs).
+   * Soft-typing would be used to encode SIGWX features as far as possible.
+
+   **Implementation:** These include:
+
+   a. Create a new Class "BasicReport" which will be extended by existing Class "Report" in package "Common" to separate attributes in relation to translation of TAC so that they will only be included by legacy IWXXM reports (see [revised UML diagram](https://user-images.githubusercontent.com/30064374/113102900-31b60f80-9231-11eb-936b-090be46e8f1f.png)).
+   b. Create a new package "Meteorological Feature" to provide the building blocks for the creation of Weather Objects (WxObject) (see [UML diagram 1](https://user-images.githubusercontent.com/30064374/113104387-10562300-9233-11eb-9839-a7b16ec75e1f.png), [UML diagram 2](https://user-images.githubusercontent.com/30064374/113104417-1a782180-9233-11eb-823e-6d3d090efb24.png), and [UML diagram 3](https://user-images.githubusercontent.com/30064374/113104467-28c63d80-9233-11eb-84c7-c83ea2735847.png)).
+   c. Create another new package "WAFS Significant Weather Forecast" to build the actual container for the forecast with WxObject (see [UML diagram 1](https://user-images.githubusercontent.com/30064374/113104514-38458680-9233-11eb-8e9a-0412cb066047.png), [UML diagram 2](https://user-images.githubusercontent.com/30064374/113104553-41ceee80-9233-11eb-9a8f-20fca4fa62be.png), and [UML diagram 3](https://user-images.githubusercontent.com/30064374/113104574-4b585680-9233-11eb-98cf-0e9e4866314b.png)).
+   d. 
+
 # UML diagrams and schemas/schematron rules
 
 To be included.
