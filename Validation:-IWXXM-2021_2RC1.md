@@ -108,10 +108,11 @@
 
    **Implementation:** These include:
 
-   a. Create a new Class "BasicReport" which will be extended by existing Class "Report" in package "Common" to separate attributes in relation to translation of TAC so that they will only be included by legacy IWXXM reports (see [revised UML diagram](https://user-images.githubusercontent.com/30064374/113102900-31b60f80-9231-11eb-936b-090be46e8f1f.png)).
-   b. Create a new package "Meteorological Feature" to provide the building blocks for the creation of Weather Objects (WxObject) (see [UML diagram 1](https://user-images.githubusercontent.com/30064374/113104387-10562300-9233-11eb-9839-a7b16ec75e1f.png), [UML diagram 2](https://user-images.githubusercontent.com/30064374/113104417-1a782180-9233-11eb-823e-6d3d090efb24.png), and [UML diagram 3](https://user-images.githubusercontent.com/30064374/113104467-28c63d80-9233-11eb-84c7-c83ea2735847.png)).
-   c. Create another new package "WAFS Significant Weather Forecast" to build the actual container for the forecast with WxObject (see [UML diagram 1](https://user-images.githubusercontent.com/30064374/113104514-38458680-9233-11eb-8e9a-0412cb066047.png), [UML diagram 2](https://user-images.githubusercontent.com/30064374/113104553-41ceee80-9233-11eb-9a8f-20fca4fa62be.png), and [UML diagram 3](https://user-images.githubusercontent.com/30064374/113104574-4b585680-9233-11eb-98cf-0e9e4866314b.png)).
-   d. 
+   * Create a new Class "BasicReport" which will be extended by existing Class "Report" in package "Common" to separate attributes in relation to translation of TAC so that they will only be included by legacy IWXXM reports (see [revised UML diagram](https://user-images.githubusercontent.com/30064374/113102900-31b60f80-9231-11eb-936b-090be46e8f1f.png)).
+   * Create a new package "Meteorological Feature" to provide the building blocks for the creation of Weather Objects (WxObject) (see [UML diagram 1](https://user-images.githubusercontent.com/30064374/113104387-10562300-9233-11eb-9839-a7b16ec75e1f.png), [UML diagram 2](https://user-images.githubusercontent.com/30064374/113104417-1a782180-9233-11eb-823e-6d3d090efb24.png), and [UML diagram 3](https://user-images.githubusercontent.com/30064374/113104467-28c63d80-9233-11eb-84c7-c83ea2735847.png)).
+   * Create another new package "WAFS Significant Weather Forecast" to build the actual container for the forecast with WxObject (see [UML diagram 1](https://user-images.githubusercontent.com/30064374/113104514-38458680-9233-11eb-8e9a-0412cb066047.png), [UML diagram 2](https://user-images.githubusercontent.com/30064374/113104553-41ceee80-9233-11eb-9a8f-20fca4fa62be.png), and [UML diagram 3](https://user-images.githubusercontent.com/30064374/113104574-4b585680-9233-11eb-98cf-0e9e4866314b.png)).
+   * WxObject resembles [OM_Observation](https://user-images.githubusercontent.com/30064374/113105249-f79a3d00-9233-11eb-9c6c-4882caf8cbbb.png) but with a much larger degree of freedom, in particular without refraining the descriptors to be observation related and be mandatory.
+   * Each of the 
 
 # UML diagrams and schemas/schematron rules
 
