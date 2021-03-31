@@ -19,7 +19,7 @@
 
 3. **Amendment 79:** TAC template element "Trend forecast" and _Note 17: Number of change indicators to be kept to a minimum in accordance with Appendix 4, 2.2.1, normally not exceeding three groups._
 
-   **Implementation:** Currently iwxxm:MeteorologicalAerodromeObservationReport/trendForecast has a multiplicity of [0..3] which may be too restrictive that what is being required.  It is proposed to relax the multiplicity to [0..*].
+   **Implementation:** Currently iwxxm:MeteorologicalAerodromeObservationReport/trendForecast has a multiplicity of [0..3] which may be too restrictive that what is being required.  It is proposed to relax the multiplicity to [0..*] (See [revised UML diagram](https://user-images.githubusercontent.com/30064374/113086953-42f12300-9215-11eb-9fd0-b3ffe90f224b.png)).
 
 4. **Issue [#203](https://github.com/wmo-im/iwxxm/issues/203):** Guidance on R/SNOCLO appears to be incompatible with IWXXM.nilReasonCheck.
 
@@ -29,7 +29,7 @@
 
 1. **Issue [#233](https://github.com/wmo-im/iwxxm/issues/233):** Attribute cloudAndVisibilityForecast in MeteorologicalAerodromeForecast in TAF should be optional.
 
-   **Implementation:** It is proposed to make attribute cloudAndVisibilityOK in MeteorologicalAerodromeForecast in TAF optional.
+   **Implementation:** It is proposed to make attribute cloudAndVisibilityOK in MeteorologicalAerodromeForecast in TAF optional (See [revised UML diagram](https://user-images.githubusercontent.com/30064374/113087103-8350a100-9215-11eb-8211-f08982011fe9.png)).
 
 ## SIGMET
 
@@ -47,11 +47,11 @@
 
 2. **Amendment 79:** TAC template element "Changes in intensity" was introduced to indicate changes of maximum surface wind speed at time of observation.
 
-   **Implementation:** It is proposed to add a new XML element iwxxm:intensityChange of simple type with enumeration values "NO_CHANGE", "WEAKEN" and "INTENSIFY" to indicate the change.
+   **Implementation:** It is proposed to add a new XML element iwxxm:intensityChange of simple type with enumeration values "NO_CHANGE", "WEAKEN" and "INTENSIFY" to indicate the change (See [revised UML diagram](https://user-images.githubusercontent.com/30064374/113087248-d4609500-9215-11eb-841a-97a88370dea5.png)).
 
 3. **Issue [#166](https://github.com/wmo-im/iwxxm/issues/166):** The TAC elements "Forecast of centre" and "Forecast of maximum surface wind" could be nil under certain situations.
 
-   **Implementation:** It is proposed to make iwxxm:tropicalCyclonePosition and iwxxm:maximumSurfaceWindSpeed in the forecast part of the Tropical Cyclone Advisory nillable and when nil with a nilReason of 'http://codes.wmo.int/common/nil/inapplicable'.  The TAC-to-XML Guidance should be revised accordingly.
+   **Implementation:** It is proposed to make iwxxm:tropicalCyclonePosition and iwxxm:maximumSurfaceWindSpeed in the forecast part of the Tropical Cyclone Advisory nillable and when nil with a nilReason of 'http://codes.wmo.int/common/nil/inapplicable'.  The TAC-to-XML Guidance should be revised accordingly (See [Revised UML diagram](https://user-images.githubusercontent.com/30064374/113087404-1e497b00-9216-11eb-99a8-8f13e0ffc0d5.png)).
 
 ## Volcanic Ash Advisory
 
