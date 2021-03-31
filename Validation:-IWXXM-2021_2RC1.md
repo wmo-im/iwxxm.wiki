@@ -57,11 +57,11 @@
 
 1. **Amendment 79:** TAC template elements "State or region" and "Summit elevation" can be "UNKNOWN".
 
-   **Implementation:** To represent "UNKNOWN" for "State or region" it is proposed to enter text "UNKNOWN" directly into iwxxm:stateOrRegion.  For "Summit elevation", as it corresponding XML element iwxxm:summitElevation has a type of iwxxm:LengthWithNilReason, it is proposed to represent "UNKNOWN" by making the XML element nil with nilReason 'http://codes.wmo.int/common/nil/unknown".  In either cases the TAC-to-XML Guidance should be revised accordingly.
+   **Implementation:** To represent "UNKNOWN" for "State or region" it is proposed to enter text "UNKNOWN" directly into iwxxm:stateOrRegion.  For "Summit elevation", as it corresponding XML element iwxxm:summitElevation has a type of iwxxm:LengthWithNilReason, it is proposed to represent "UNKNOWN" by making the XML element nil with nilReason 'http://codes.wmo.int/common/nil/unknown".  In either cases the TAC-to-XML Guidance should be revised accordingly (See [revised UML diagram](https://user-images.githubusercontent.com/30064374/113087738-d9721400-9216-11eb-9ec3-b1595cdb841d.png)).
 
 2. **Amendment 79:** TAC template element "Summit elevation" can report a text string "SFC".
 
-   **Implementation:** WITHHELD and pending further directive from the ICAO METP WG-MOG IAVW Work Stream Lead, as team indicated they had not made such a proposal and believe the re-introduction of "SFC" in Amendment 79 could be a mistake.
+   **Implementation:** Change WITHHELD. ICAO METP WG-MOG IAVW Work Stream Lead had confirmed that it was ANC who made the last minute change to represent re-suspended ash with "SFC" instead of 0 m.  It is understood that VAACs will not use "SFC" for the time being.  The work stream will also submit an Annex 3 change request for the upcoming Amendment 81 to (i) remove the use of "SFC", (ii) extend this element to cover both elevation of summit or averaged height of re-suspended ash, and (iii) rename the element to "source elevation" to reflect a change of the information the element intends to carry.
 
 3. **Amendment 80:** Examples to TAC template elements "Name of volcano", "Information source", "Eruption details" and "Remarks" have new text.
 
@@ -98,33 +98,11 @@
 
 # UML diagrams and schemas/schematron rules
 
+To be included.
+
 # Examples for validation
 
-## METAR/SPECI
-
-1. (Test instance to be provided)
-
-2. No test instance is required.
-
-3. (Test instance to be provided)
-
-4. (Documentation changes to be provided)
-
-## TAF
-
-1. (Test instance to be provided)
-
-## SIGMET
-
-## AIRMET
-
-## Tropical Cyclone Advisory
-
-## Volcanic Ash Advisory
-
-## Space Weather Advisory
-
-## WAFS SIGWX Forecast
+To be included.
 
 # Proposed release notes
 
