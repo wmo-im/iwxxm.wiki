@@ -112,7 +112,11 @@
    * Create a new package "Meteorological Feature" to provide the building blocks for the creation of Weather Objects (WxObject) (see [UML diagram 1](https://user-images.githubusercontent.com/30064374/113104387-10562300-9233-11eb-9839-a7b16ec75e1f.png), [UML diagram 2](https://user-images.githubusercontent.com/30064374/113104417-1a782180-9233-11eb-823e-6d3d090efb24.png), and [UML diagram 3](https://user-images.githubusercontent.com/30064374/113104467-28c63d80-9233-11eb-84c7-c83ea2735847.png)).
    * Create another new package "WAFS Significant Weather Forecast" to build the actual container for the forecast with WxObject (see [UML diagram 1](https://user-images.githubusercontent.com/30064374/113104514-38458680-9233-11eb-8e9a-0412cb066047.png), [UML diagram 2](https://user-images.githubusercontent.com/30064374/113104553-41ceee80-9233-11eb-9a8f-20fca4fa62be.png), and [UML diagram 3](https://user-images.githubusercontent.com/30064374/113104574-4b585680-9233-11eb-98cf-0e9e4866314b.png)).
    * WxObject resembles [OM_Observation](https://user-images.githubusercontent.com/30064374/113105249-f79a3d00-9233-11eb-9c6c-4882caf8cbbb.png) but with a much larger degree of freedom, in particular without refraining the descriptors to be observation related and be mandatory.
-   * Each of the 
+   * Highlighted features include (see [sample instance](https://gist.github.com/blchoy/328e9e7f060b00f731077f1af61c39fd)):
+      * Each WxObject (or its extension) and collective has its unique identifier. If they are globally unique, they can be used as a handle for retrieval.
+      * A set of basic features (mostly on geometry) to standardize representation.
+      * Common but optional items in both WxObject and collective reduce replication of description within a collective, yet allow complete description when a WxObject is use alone.
+      * xlink can be used to make reference to another WxObject which opens up the opportunity for online applications.
 
 # UML diagrams and schemas/schematron rules
 
