@@ -36,9 +36,11 @@
 |1.1|1.1|1.1|1.1|n/a|n/a|n/a|n/a|n/a|?|
 |2.1|2.1|2.1|2.1|2.1|2.1|2.1|n/a|n/a|?|
 |3.0|3.0|3.0|3.0|3.0|3.0|3.0|3.0|n/a|?|
-|2021-2|3.1|-|-|-|-|-|-|-|-|
+|2021-2|3.1|3.0.1|-|-|-|-|-|1.0|2021-2|
 
 
+* Discussion on whether to include code tables in the version table. Codes registry cannot tag versions with domain specific version ids. 
+* DECISION: don't include IWXXM Code tables in version table 
 
 ### AOB
 
