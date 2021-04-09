@@ -1,5 +1,5 @@
 ## Details
-2020-April-12, 12:00-13:30 UTC, Microsoft Teams
+2020-April-12, 9:00-10:30 UTC, Microsoft Teams
 
 ## Agenda (draft)  
 1. Review previous actions  
