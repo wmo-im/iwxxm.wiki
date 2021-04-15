@@ -57,7 +57,7 @@
 
 1. **Amendment 79:** TAC template elements "State or region" and "Summit elevation" can be "UNKNOWN".
 
-   **Implementation:** To represent "UNKNOWN" for "State or region" it is proposed to enter text "UNKNOWN" directly into iwxxm:stateOrRegion.  For "Summit elevation", as it corresponding XML element iwxxm:summitElevation has a type of iwxxm:LengthWithNilReason, it is proposed to represent "UNKNOWN" by making the XML element nil with nilReason 'http://codes.wmo.int/common/nil/unknown".  In either cases the TAC-to-XML Guidance should be revised accordingly (See [revised UML diagram](https://user-images.githubusercontent.com/30064374/113087738-d9721400-9216-11eb-9ec3-b1595cdb841d.png)).
+   **Implementation:** To represent "UNKNOWN" for "State or region" it is proposed to enter text "UNKNOWN" directly into iwxxm:stateOrRegion.  For "Summit elevation", as its corresponding XML element iwxxm:summitElevation has a type of iwxxm:LengthWithNilReason, it is proposed to represent "UNKNOWN" by making the XML element nil with nilReason 'http://codes.wmo.int/common/nil/unknown".  In either cases the TAC-to-XML Guidance should be revised accordingly (See [revised UML diagram](https://user-images.githubusercontent.com/30064374/113087738-d9721400-9216-11eb-9ec3-b1595cdb841d.png)).
 
 2. **Amendment 79:** TAC template element "Summit elevation" can report a text string "SFC".
 
