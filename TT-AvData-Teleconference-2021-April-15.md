@@ -20,9 +20,13 @@
 ### Review revised workflow of managing changes 
   * https://github.com/wmo-im/iwxxm/wiki/Validation:-IWXXM-2021_2RC1
 * EF - this is good enough for the moment, but we need to focus on the deliverable, rather than the workflow. (Choy) first, we need to revise the code lists for weather forecasts. Yann and Mark are assigned (see issues in iwxxm-codelists repo).  
-*  
 
-
+### Preparation for public consultation
+* post RC schema to schemas.wmo.int/iwwxm, we don't need to do the codelists (don't need to provide updates to manual yet)
+* send email out to google group (need to get clarity on email group option) and request that comments be sent to wis@wmo.int and we can open (or add to) issues in GitHub as needed
+* ask greg reed and (?) to see if they have email lists to send out for public consultation
+* they will have one month to review and provide feedback
+ 
 
 ### AOB
 
