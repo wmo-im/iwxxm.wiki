@@ -12,7 +12,7 @@
 
 ### Review previous actions 
 * Jan: To move the content of the revised code list repository to a new branch of wmo-im/iwxxm-codelists
-* Choy: To demonstrate how to manage changes at package level, and adjust the validation page accordingly.
+* [done] Choy: To demonstrate how to manage changes at package level, and adjust the validation page accordingly.
   * Choy created new branches for each package type prefaced with FT2021-2, this will allow team members to validate, right now the XMIs are manually included 
 
 ###  IWXXM 2021-2-dev draft
@@ -35,11 +35,15 @@
  
 
 ### AOB
+* next meeting April 23 at 9am UTC, 11am CET
 
 ### Decisions   
 
 ### Actions
-* ALL: validate  
+* ALL: validate branches, Choy will ask/assign team members to validate branches when ready 
+* Anna: follow up on email options for public consultation
+* Anna: help organize GitHub issues alignment with FT branches
+
 
 ## Attendees  
 * BL Choy
