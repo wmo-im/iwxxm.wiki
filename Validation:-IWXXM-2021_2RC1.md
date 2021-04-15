@@ -148,13 +148,5 @@
       * Common but optional items in both WxObject and collective reduce replication of description within a collective, yet allow complete description when a WxObject is use alone.
       * xlink can be used to make reference to another WxObject which opens up the opportunity for online applications.
 
-   **UML diagram(s):**
-      [Context Diagram Report](https://user-images.githubusercontent.com/30064374/111466329-1e4d7380-875e-11eb-9fd2-44589c39b687.png), 
-      [Context Diagram Meteorological Feature and Collection](https://user-images.githubusercontent.com/30064374/78452787-f8030500-76bf-11ea-9c49-9d5811c3fa0a.png), 
-      [Context Diagram Significant Weather Forecast](https://user-images.githubusercontent.com/30064374/78467496-0db80f00-7740-11ea-86ec-ec7332b1c3d9.png), 
-      [Context Diagram Basic Types](https://user-images.githubusercontent.com/30064374/78453098-2aadfd00-76c2-11ea-9f30-af1ca3fa1dbf.png), 
-      [Context Diagram Code Tables](https://user-images.githubusercontent.com/30064374/78453113-42858100-76c2-11ea-9b38-aec1ea11cab2.png), and
-      [Context Diagram Meteorological Phenomenon Property](https://user-images.githubusercontent.com/30064374/78467504-245e6600-7740-11ea-8ab3-56716d66f63d.png)
-
    **Test instance(s):** [TestDataSet.zip](https://github.com/blchoy/iwxxm-testbedOne/files/4690874/TestDataSet.zip)
 
