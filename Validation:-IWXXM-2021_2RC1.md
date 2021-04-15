@@ -17,7 +17,7 @@
 
    **Implementation:** iwxxm:AerodromeRunwayState is optional so even though it has been delayed not to be reported until Nov 2021 there is no urgency to remove it by then; it is proposed to be removed in a subsequent IWXXM update after Nov 2021.
 
-3. **Amendment 79:** TAC template element "Trend forecast" and _Note 17: Number of change indicators to be kept to a minimum in accordance with Appendix 4, 2.2.1, normally not exceeding three groups._
+3. **Issue:** TAC template element "Trend forecast" and _Note 17: Number of change indicators to be kept to a minimum in accordance with Appendix 4, 2.2.1, normally not exceeding three groups._
 
    **Implementation:** Currently iwxxm:MeteorologicalAerodromeObservationReport/trendForecast has a multiplicity of [0..3] which may be too restrictive that what is being required.  It is proposed to relax the multiplicity to [0..*] (See [revised UML diagram](https://user-images.githubusercontent.com/30064374/113086953-42f12300-9215-11eb-9fd0-b3ffe90f224b.png)).
 
