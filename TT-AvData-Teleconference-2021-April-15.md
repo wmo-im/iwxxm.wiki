@@ -1,14 +1,14 @@
 ## Details
 2020-April-15, 9:00-10:30 UTC, Microsoft Teams
 
-## Agenda (draft)  
+## Agenda
 1. Review previous actions  
 1. IWXXM 2021-2-dev draft
 1. Review revised workflow of managing changes
 1. Schedule next meeting 
 1. AOB
 
-##  Minutes 
+##  Minutes (draft)   
 
 ### Review previous actions 
 * Jan: To move the content of the revised code list repository to a new branch of wmo-im/iwxxm-codelists
@@ -35,9 +35,6 @@
 * need to work with Mark Hedley on workflow for publishing code lists to codes.wmo.int 
  
 
-### AOB
-* next meeting April 23 at 9:00-11:30 UTC
-
 ### Decisions   
 
 ### Actions
@@ -45,6 +42,8 @@
 * Anna: follow up on email options for public consultation
 * Anna: help organize GitHub issues alignment with FT branches
 
+### AOB
+* next meeting April 23 at 9:00-11:30 UTC
 
 ## Attendees  
 * BL Choy
