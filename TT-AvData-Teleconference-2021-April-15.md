@@ -16,6 +16,7 @@
   * Choy created new branches for each package type prefaced with FT2021-2, this will allow team members to validate, right now the XMIs are manually included 
 
 ###  IWXXM 2021-2-dev draft
+* did not discuss
 
 ### Review revised workflow of managing changes 
   * https://github.com/wmo-im/iwxxm/wiki/Validation:-IWXXM-2021_2RC1
@@ -35,7 +36,7 @@
  
 
 ### AOB
-* next meeting April 23 at 9am UTC, 11am CET
+* next meeting April 23 at 9:00-11:30 UTC
 
 ### Decisions   
 
@@ -54,5 +55,4 @@
 * Anna Milan
 * Xiaoxia Chen
 * Enrico Fucile
-
-* Ján Körösi
+* Ján Körösi (absent)
