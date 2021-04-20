@@ -57,9 +57,9 @@
 
 1. **Issue [#206](https://github.com/wmo-im/iwxxm/issues/206):** AIRMET is unable to represent "ABV" for TAC template element "Phenomenon".
 
-   **Implementation:** .
+   **Implementation:** An optional element iwxxm:cloudTopAbove with type boolean is added to indicate whether the cloud top is above the mentioned height.
 
-   **Test instance(s):** .
+   **Test instance(s):** 
 
 2. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
 
