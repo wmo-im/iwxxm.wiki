@@ -1,5 +1,3 @@
---- Work in progress ---
-
 # Reasons and requirements for having the new release
 
 1. Known issues discovered since the publishing of IWXXM 3.0.0 (see the [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues) for details).
@@ -49,11 +47,25 @@
 
 ## SIGMET
 
+1. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
+
+   **Implementation:** Allow the use of xsi:nil="true" of some elements for a consistent representation of nil information.
+
+   **Test instance(s):** N/A
+
 ## AIRMET
 
 1. **Issue [#206](https://github.com/wmo-im/iwxxm/issues/206):** AIRMET is unable to represent "ABV" for TAC template element "Phenomenon".
 
    **Implementation:** .
+
+   **Test instance(s):** .
+
+2. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
+
+   **Implementation:** Allow the use of xsi:nil="true" of some elements for a consistent representation of nil information.
+
+   **Test instance(s):** N/A
 
 ## Tropical Cyclone Advisory (See committed changes in branch [FT2021-2_Tropical_Cyclone_Advisory](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Tropical_Cyclone_Advisory))
 
