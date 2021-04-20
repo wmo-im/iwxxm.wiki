@@ -160,7 +160,7 @@
 
    **Test instance(s):** N/A
 
-## WAFS SIGWX Forecast (See committed changes in branch [FT2021-2_WAFS_SIGWX_Forecast](https://github.com/wmo-im/iwxxm/tree/FT2021-2_WAFS_SIGWX_Forecast))
+## WAFS SIGWX Forecast (See committed changes in branches [FT2021-2_WAFS_SIGWX_Forecast](https://github.com/wmo-im/iwxxm/tree/FT2021-2_WAFS_SIGWX_Forecast), [FT2021-2_Meteorological_Feature](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Meteorological_Feature) and [FT2021-2_Common](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Common))
 
 1. **Amendment 79:** As of 4 Nov 2021, the WAFS SIGWX forecasts should be disseminated in IWXXM form. There are some significant differences between WAFS SIGWX forecasts in IWXXM and existing BUFR forms:
 
