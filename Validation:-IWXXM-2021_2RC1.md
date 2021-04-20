@@ -33,6 +33,12 @@
 
    **Test instance(s):** N/A
 
+5. **Issue [#2@wmo-im/iwxxm-codelists](https://github.com/wmo-im/iwxxm-codelists/issues/2):** Missing Entries in 49-2/AerodromePresentOrForecastWeather.
+
+   **Implementation:** Update the code list for iwxxm:AerodromePresentOrForecastWeather.
+
+   **Test instance(s):** N/A
+
 ## TAF (See committed changes in branch [FT2021-2_TAF](https://github.com/wmo-im/iwxxm/tree/FT2021-2_TAF))
 
 1. **Issue [#233](https://github.com/wmo-im/iwxxm/issues/233):** Attribute cloudAndVisibilityForecast in MeteorologicalAerodromeForecast in TAF should be optional.
@@ -69,6 +75,18 @@
 
    **Test instance(s):** N/A
 
+4. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
+
+   **Implementation:** Allow the use of xsi:nil="true" of some elements for a consistent representation of nil information.
+
+   **Test instance(s):** N/A
+
+5. **Issue [#244](https://github.com/wmo-im/iwxxm/issues/244):** Notes for movementDirection and movementSpeed in TCA is not correct.
+
+   **Implementation:** Revised the notes in the schema.
+
+   **Test instance(s):** N/A
+
 ## Volcanic Ash Advisory (See committed changes in branch [FT2021-2_Volcanic_Ash_Advisory](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Volcanic_Ash_Advisory))
 
 1. **Amendment 79:** TAC template elements "State or region" and "Summit elevation" can be "UNKNOWN".
@@ -86,6 +104,12 @@
 3. **Amendment 80:** Examples to TAC template elements "Name of volcano", "Information source", "Eruption details" and "Remarks" have new text.
 
    **Implementation:** No change is required as all of the respective XML elements are of type iwxxm:StringWithNilReason and it doesn't matter the exact text string to be included.
+
+   **Test instance(s):** N/A
+
+4. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
+
+   **Implementation:** Allow the use of xsi:nil="true" of some elements for a consistent representation of nil information.
 
    **Test instance(s):** N/A
 
@@ -121,6 +145,18 @@
     </iwxxm:nextAdvisoryTime>
 ```
    Note: GML is unable to represent the concept "on or before" a certain time instant.
+
+   **Test instance(s):** N/A
+
+5. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
+
+   **Implementation:** Allow the use of xsi:nil="true" of some elements for a consistent representation of nil information.
+
+   **Test instance(s):** N/A
+
+6. **Issue [#4@wmo-im/iwxxm-codelists](https://github.com/wmo-im/iwxxm-codelists/issues/4):** Code list for iwxxm:SpaceWeatherLocation should be revised to include the values of the latitude bands.
+
+   **Implementation:** Update the code list for iwxxm:SpaceWeatherLocation.
 
    **Test instance(s):** N/A
 
