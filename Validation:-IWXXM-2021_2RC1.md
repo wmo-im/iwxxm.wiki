@@ -47,19 +47,19 @@
 
 ## SIGMET (See committed changes in branch [FT2021-2_SIGMET](https://github.com/wmo-im/iwxxm/tree/FT2021-2_SIGMET))
 
-1. **Amendment 79:** Notes 25 and 33 of the SIGMET and AIRMET template mentioned how the geometry of radioactive cloud, and Note 34 on the movement or expected movement of the cloud, should be described.
+1. **Amendment 79:** Notes 25 and 33 of the SIGMET template mentioned how the geometry of radioactive cloud, and Note 34 on the movement or expected movement of the cloud, should be described.
 
    **Implementation:** N/A as the existing provision can adequate describe the geometry of a disc or cylinder and stationary movement.
 
    **Test instance(s):** N/A. 
 
-2. **Amendment 79:** Note 29 of the SIGMET and AIRMET template mentioned that more than one volcanic ash clouds or cumulonimbus clouds simultaneously affecting the FIR concerned can be provided through the repeating of those elements marked with Notes 20 and 21.  These repeatable elements, however, do not include volcano and tropical cyclone positions and tropical cyclone forecast positions.
+2. **Amendment 79:** Note 29 of the SIGMET template mentioned that more than one volcanic ash clouds or cumulonimbus clouds simultaneously affecting the FIR concerned can be provided through the repeating of those elements marked with Notes 20 and 21.  These repeatable elements, however, do not include volcano and tropical cyclone positions and tropical cyclone forecast positions.
 
    **Implementation:** Change the multiplicity of iwxxm:eruptingVolcano and iwxxm:tropicalCyclone from [0..2] to [0..1] and deprecate the use of @volcanoID and @tropicalCycloneId as ash cloud/volcano and CB/tropical cyclone relationship can no longer be ambiguous.
 
    **Test instance(s):** .
 
-3. **Issue [#209](https://github.com/wmo-im/iwxxm/issues/209):** For Tropical Cyclone SIGMET or AIRMET it is uncertain whether the movement or forecast position refers to the cumulonimbus cloud or the centre of the tropical cyclone.  ICAO Secretariat in a recent discussion indicated that the movement and intensity of TC SIGMET are definitely related to TC Centre and not to CB Clouds.
+3. **Issue [#209](https://github.com/wmo-im/iwxxm/issues/209):** For Tropical Cyclone SIGMET it is uncertain whether the movement or forecast position refers to the cumulonimbus cloud or the centre of the tropical cyclone.  ICAO Secretariat in a recent discussion indicated that the movement and intensity of TC SIGMET are definitely related to TC Centre and not to CB Clouds.
 
    **Implementation:**
 
@@ -73,31 +73,13 @@
 
 ## AIRMET (See committed changes in branch [FT2021-2_AIRMET](https://github.com/wmo-im/iwxxm/tree/FT2021-2_AIRMET))
 
-1. **Amendment 79:** Notes 25 and 33 of the SIGMET and AIRMET template mentioned how the geometry of radioactive cloud, and Note 34 on the movement or expected movement of the cloud, should be described.
-
-   **Implementation:** N/A as the existing provision can adequate describe the geometry of a disc or cylinder and stationary movement.
-
-   **Test instance(s):** N/A.
-
-2. **Amendment 79:** Note 29 of the SIGMET and AIRMET template mentioned that more than one volcanic ash clouds or cumulonimbus clouds simultaneously affecting the FIR concerned can be provided through the repeating of those elements marked with Notes 20 and 21.  These repeatable elements, however, do not include volcano and tropical cyclone positions and tropical cyclone forecast positions.
-
-   **Implementation:** Change the multiplicity of iwxxm:eruptingVolcano and iwxxm:tropicalCyclone from [0..2] to [0..1] and deprecate the use of @volcanoID and @tropicalCycloneId as ash cloud/volcano and CB/tropical cyclone relationship can no longer be ambiguous.
-
-   **Test instance(s):** .
-
-3. **Issue [#209](https://github.com/wmo-im/iwxxm/issues/209):** For Tropical Cyclone SIGMET or AIRMET it is uncertain whether the movement or forecast position refers to the cumulonimbus cloud or the centre of the tropical cyclone.  ICAO Secretariat in a recent discussion indicated that the movement and intensity of TC SIGMET are definitely related to TC Centre and not to CB Clouds.
-
-   **Implementation:**
-
-   **Test instance(s):**
-
-4. **Issue [#206](https://github.com/wmo-im/iwxxm/issues/206):** AIRMET is unable to represent "ABV" for TAC template element "Phenomenon".
+1. **Issue [#206](https://github.com/wmo-im/iwxxm/issues/206):** AIRMET is unable to represent "ABV" for TAC template element "Phenomenon".
 
    **Implementation:** An optional element iwxxm:cloudTopAbove with type boolean is added to indicate whether the cloud top is above the mentioned height.
 
    **Test instance(s):** 
 
-5. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
+2. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
 
    **Implementation:** Allow the use of xsi:nil="true" of some elements for a consistent representation of nil information.
 
