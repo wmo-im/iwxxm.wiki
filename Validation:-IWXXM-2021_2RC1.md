@@ -57,13 +57,13 @@
 
    **Implementation:** Change the multiplicity of iwxxm:eruptingVolcano and iwxxm:tropicalCyclone from [0..2] to [0..1] and deprecate the use of @volcanoId and @tropicalCycloneId as ash cloud/volcano and CB/tropical cyclone relationship can no longer be ambiguous.
 
-   **Test instance(s):** .
+   **Test instance(s):** [This instance](https://gist.github.com/blchoy/1c8d03f333f61d5984861860a496080f) containing 2 tropical cyclones and @tropicalCycloneId should fail schema validation.
 
 3. **Issue [#209](https://github.com/wmo-im/iwxxm/issues/209):** For Tropical Cyclone SIGMET it is uncertain whether the movement or forecast position refers to the cumulonimbus cloud or the centre of the tropical cyclone.  ICAO Secretariat in a recent discussion indicated that the movement and intensity of TC SIGMET are definitely related to TC Centre and not to CB Clouds.
 
    **Implementation:** iwxxm:directionOfMotion, iwxxm:speedOfMotion and @intensityChange are added to iwxxm:TropicalCycloneSIGMETEvolvingConditionCollection and a schematron rule TropicalCycloneSIGMET.TropicalCycloneSIGMETEvolvingConditionCollection-2 is added to suppress the occurrence of the three elements and attribute under iwxxm:SIGMETEvolvingCondition.
 
-   **Test instance(s):**
+   **Test instance(s):** [This instance](https://gist.github.com/blchoy/b37e2c93aa64825141378790e52fde63) should pass schema validation but fail schematron validation.
 
 4. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
 
@@ -77,7 +77,7 @@
 
    **Implementation:** An optional element iwxxm:cloudTopAbove with type boolean is added to indicate whether the cloud top is above the mentioned height.
 
-   **Test instance(s):** 
+   **Test instance(s):** N/A
 
 2. **Issue [#241](https://github.com/wmo-im/iwxxm/issues/241):** Some of the elements in the schema do not have the nillable attributes set. Without them, the elements cannot be made nillable with xsi:nil="true" which affects the consistency in setting an element nil.
 
