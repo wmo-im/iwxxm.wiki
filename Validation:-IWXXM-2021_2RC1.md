@@ -61,7 +61,7 @@
 
 3. **Issue [#209](https://github.com/wmo-im/iwxxm/issues/209):** For Tropical Cyclone SIGMET it is uncertain whether the movement or forecast position refers to the cumulonimbus cloud or the centre of the tropical cyclone.  ICAO Secretariat in a recent discussion indicated that the movement and intensity of TC SIGMET are definitely related to TC Centre and not to CB Clouds.
 
-   **Implementation:**
+   **Implementation:** iwxxm:directionOfMotion, iwxxm:speedOfMotion and @intensityChange are added to iwxxm:TropicalCycloneSIGMETEvolvingConditionCollection and a schematron rule TropicalCycloneSIGMET.TropicalCycloneSIGMETEvolvingConditionCollection-2 is added to suppress the occurrence of the three elements and attribute under iwxxm:SIGMETEvolvingCondition.
 
    **Test instance(s):**
 
