@@ -55,7 +55,7 @@
 
 2. **Amendment 79:** Note 29 of the SIGMET template mentioned that more than one volcanic ash clouds or cumulonimbus clouds simultaneously affecting the FIR concerned can be provided through the repeating of those elements marked with Notes 20 and 21.  These repeatable elements, however, do not include volcano and tropical cyclone positions and tropical cyclone forecast positions.
 
-   **Implementation:** Change the multiplicity of iwxxm:eruptingVolcano and iwxxm:tropicalCyclone from [0..2] to [0..1] and deprecate the use of @volcanoID and @tropicalCycloneId as ash cloud/volcano and CB/tropical cyclone relationship can no longer be ambiguous.
+   **Implementation:** Change the multiplicity of iwxxm:eruptingVolcano and iwxxm:tropicalCyclone from [0..2] to [0..1] and deprecate the use of @volcanoId and @tropicalCycloneId as ash cloud/volcano and CB/tropical cyclone relationship can no longer be ambiguous.
 
    **Test instance(s):** .
 
