@@ -49,7 +49,7 @@
 
 1. **Amendment 79:** Notes 25 and 33 of the SIGMET template mentioned how the geometry of radioactive cloud, and Note 34 on the movement or expected movement of the cloud, should be described.
 
-   **Implementation:** N/A as the existing provision can adequate describe the geometry of a disc or cylinder and stationary movement.
+   **Implementation:** N/A as the existing provision can adequately describe the geometry of a disc or cylinder and stationary movement.
 
    **Test instance(s):** N/A. 
 
