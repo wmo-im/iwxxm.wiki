@@ -2,6 +2,7 @@
 
 1. Known issues discovered since the publishing of IWXXM 3.0.0 (see the [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues) for details).
 2. Amendments 79 and 80 to ICAO Annex 3 (see the [Impact Analysis](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01) for details).
+3. To facilitate validation with schematron rules, a set of RDF files can be found [here](https://github.com/wmo-im/iwxxm/files/6362710/IWXXM2021-2-RDF.zip).
 
 # Mind maps of the proposed changes
 
