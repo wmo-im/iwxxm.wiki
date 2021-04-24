@@ -216,5 +216,5 @@
       * Common but optional items in both WxObject and collective reduce replication of description within a collective, yet allow complete description when a WxObject is use alone.
       * xlink can be used to make reference to another WxObject which opens up the opportunity for online applications.
 
-   **Test instance(s):** [This test instance](https://gist.github.com/blchoy/a29a03598435e6461d9989225919c95b) should fail validation as the BUFR code tables have yet to cover turbulence and tropopause.
+   **Test instance(s):** [This test instance](https://gist.github.com/blchoy/a29a03598435e6461d9989225919c95b) should fail validation as the BUFR code table 0-08-011 have yet to cover turbulence and tropopause.
 
