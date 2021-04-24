@@ -2,7 +2,8 @@
 
 1. Known issues discovered since the publishing of IWXXM 3.0.0 (see the [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues) for details).
 2. Amendments 79 and 80 to ICAO Annex 3 (see the [Impact Analysis](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01) for details).
-3. To facilitate validation with schematron rules, a set of RDF files can be found [here](https://github.com/wmo-im/iwxxm/files/6362710/IWXXM2021-2-RDF.zip).
+3. All schemas, schematron rules and related files are available in branch [FT2012-2-dev](https://github.com/wmo-im/iwxxm/tree/FT2021-2-dev). Branches for individual package is for visualizing difference from previous version only.
+4. To facilitate validation with schematron rules, a set of RDF files for current code tables can be found [here](https://github.com/wmo-im/iwxxm/files/6362710/IWXXM2021-2-RDF.zip). Some of them needs updating to meet the need of IWXXM 2021-2.
 
 # Mind maps of the proposed changes
 
@@ -215,5 +216,5 @@
       * Common but optional items in both WxObject and collective reduce replication of description within a collective, yet allow complete description when a WxObject is use alone.
       * xlink can be used to make reference to another WxObject which opens up the opportunity for online applications.
 
-   **Test instance(s):** [TestDataSet.zip](https://github.com/blchoy/iwxxm-testbedOne/files/4690874/TestDataSet.zip)
+   **Test instance(s):** [This test instance](https://gist.github.com/blchoy/a29a03598435e6461d9989225919c95b) should fail validation as the BUFR code tables have yet to cover turbulence and tropopause.
 
