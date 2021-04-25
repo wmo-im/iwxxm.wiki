@@ -2,7 +2,7 @@
 
 1. Known issues discovered since the publishing of IWXXM 3.0.0 (see the [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues) for details).
 2. Amendments 79 and 80 to ICAO Annex 3 (see the [Impact Analysis](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01) for details).
-3. All schemas, schematron rules and related files are available in branch [FT2012-2-dev](https://github.com/wmo-im/iwxxm/tree/FT2021-2-dev). Branches for individual package is for visualizing difference from previous version only. One can also find the model and supporting tools are in the [FT2021-2-dev](https://github.com/wmo-im/iwxxm-modelling/tree/FT2021-2-dev) branch of the wmo-im/iwxxm-modelling repository. 
+3. All schemas, schematron rules and related files are available in branch [FT2012-2-dev](https://github.com/wmo-im/iwxxm/tree/FT2021-2-dev). Branches for individual package is for visualizing difference from previous version only. One can also find the model and supporting tools in the [FT2021-2-dev](https://github.com/wmo-im/iwxxm-modelling/tree/FT2021-2-dev) branch of the wmo-im/iwxxm-modelling repository. 
 4. To facilitate validation with schematron rules, a set of RDF files for current code tables can be found [here](https://github.com/wmo-im/iwxxm/files/6362710/IWXXM2021-2-RDF.zip). Some of them needs updating to meet the need of IWXXM 2021-2.
 
 # Mind maps of the proposed changes
