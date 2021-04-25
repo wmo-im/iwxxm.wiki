@@ -35,6 +35,8 @@
  
 ### Decisions and Actions
 * ALL: Choose a branch to validate, self assign in issues and capture notes in issues in the last week of April in respective issues (https://github.com/wmo-im/iwxxm/issues?q=is%3Aissue+is%3Aopen+label%3ApublicConsultation). Hopefully we could make all necessary changes within the week and come to a conclusion that the distribution is fit-for-public consultation by 30 April.
+* Jan, Choy and interested: To finalize the issues involving WC and WV SIGMET within this week
+* Choy: To finalize changes with regard to the code lists and prepare the corresponding RDF files for evaluation
 
 ### AOB
 * next meeting: 0900-1030 UTC if necessary.
