@@ -61,7 +61,7 @@
 
    **Test instance(s):** [This instance](https://gist.github.com/blchoy/1c8d03f333f61d5984861860a496080f) containing 2 tropical cyclones and @tropicalCycloneId should fail schema validation.
 
-3. **Issue [#209](https://github.com/wmo-im/iwxxm/issues/209):** For Tropical Cyclone SIGMET it is uncertain whether the movement or forecast position refers to the cumulonimbus cloud or the centre of the tropical cyclone.  ICAO Secretariat in a recent discussion indicated that the movement and intensity of TC SIGMET are definitely related to TC Centre and not to CB Clouds.
+3. **Issue [#209](https://github.com/wmo-im/iwxxm/issues/209):** For Tropical Cyclone SIGMET it is uncertain whether the movement or forecast position refers to the cumulonimbus cloud or the centre of the tropical cyclone.  ICAO Secretariat in a recent discussion indicated that the movement and intensity of TC SIGMET are definitely related to TC Centre and not to CB Clouds (See [Revised UML diagram](https://user-images.githubusercontent.com/30064374/115650211-5a768400-a35b-11eb-93d6-eb8df0f2ac17.png)).
 
    **Implementation:** iwxxm:directionOfMotion, iwxxm:speedOfMotion and @intensityChange are added to iwxxm:TropicalCycloneSIGMETEvolvingConditionCollection and a schematron rule TropicalCycloneSIGMET.TropicalCycloneSIGMETEvolvingConditionCollection-2 is added to suppress the occurrence of the three elements and attribute under iwxxm:SIGMETEvolvingCondition.
 
