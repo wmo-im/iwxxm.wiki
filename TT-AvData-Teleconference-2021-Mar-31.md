@@ -28,7 +28,7 @@
 1. 24 June: finalize all RC2 changes to IWXXM 
 1. 15 July: sent out to NFPs for FT-2021-2
 
-* The team re-confirm the look of the finalize version table for MoC I.3:
+* The team re-confirm the look of the finalize version table for MoC I.3 (but without the code table column):
 
 |IWXXM Version|METAR/SPECI|TAF|SIGMET|AIRMET|Tropical Cyclone Advisory|Volcanic Ash Advisory|Space Weather Advisory|WAFS SIGWX Forecast|IWXXM Code Tables|
 |-|-|-|-|-|-|-|-|-|-|
