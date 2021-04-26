@@ -7,7 +7,7 @@
 
 # Mind maps of the proposed changes
 
-## METAR/SPECI (See committed changes in branch [FT2021-2_METAR/SPECI](https://github.com/wmo-im/iwxxm/tree/FT2021-2_METAR/SPECI))
+## METAR/SPECI (Follow up in [#248](https://github.com/wmo-im/iwxxm/issues/248))
 
 1. **Amendment 79:** TAC template elements "Surface wind", "Visibility", "Runway visual range", "Air and dew-point temperatures", "Pressure values", "Recent weather" and "Sea-surface temperature ad state of the sea or significant wave height" and _Note 12: When a meteorological element is temporarily missing, or its value considered temporarily as incorrect, it is replaced by "/" for each digit of the abbreviation of the text message and indicated as missing for its IWXXM version._  
 
@@ -39,7 +39,7 @@
 
    **Test instance(s):** N/A
 
-## TAF (See committed changes in branch [FT2021-2_TAF](https://github.com/wmo-im/iwxxm/tree/FT2021-2_TAF))
+## TAF (Follow up in [#249](https://github.com/wmo-im/iwxxm/issues/249))
 
 1. **Issue [#233](https://github.com/wmo-im/iwxxm/issues/233):** Attribute cloudAndVisibilityForecast in MeteorologicalAerodromeForecast in TAF should be optional.
 
@@ -47,7 +47,7 @@
 
    **Test instance(s):** N/A
 
-## SIGMET (See committed changes in branch [FT2021-2_SIGMET](https://github.com/wmo-im/iwxxm/tree/FT2021-2_SIGMET))
+## SIGMET (Follow up in[#250](https://github.com/wmo-im/iwxxm/issues/250))
 
 1. **Amendment 79:** Notes 25 and 33 of the SIGMET template mentioned how the geometry of radioactive cloud, and Note 34 on the movement or expected movement of the cloud, should be described.
 
@@ -73,7 +73,7 @@
 
    **Test instance(s):** N/A
 
-## AIRMET (See committed changes in branch [FT2021-2_AIRMET](https://github.com/wmo-im/iwxxm/tree/FT2021-2_AIRMET))
+## AIRMET (Follow up in [#251](https://github.com/wmo-im/iwxxm/issues/251))
 
 1. **Issue [#206](https://github.com/wmo-im/iwxxm/issues/206):** AIRMET is unable to represent "ABV" for TAC template element "Phenomenon".
 
@@ -87,7 +87,7 @@
 
    **Test instance(s):** N/A
 
-## Tropical Cyclone Advisory (See committed changes in branch [FT2021-2_Tropical_Cyclone_Advisory](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Tropical_Cyclone_Advisory))
+## Tropical Cyclone Advisory (Follow up in [#252](https://github.com/wmo-im/iwxxm/issues/252))
 
 1. **Amendment 79:** TAC template element "Observed CB cloud" can be nil.
 
@@ -119,7 +119,7 @@
 
    **Test instance(s):** N/A
 
-## Volcanic Ash Advisory (See committed changes in branch [FT2021-2_Volcanic_Ash_Advisory](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Volcanic_Ash_Advisory))
+## Volcanic Ash Advisory (Follow up in [#253](https://github.com/wmo-im/iwxxm/issues/253))
 
 1. **Amendment 79:** TAC template elements "State or region" and "Summit elevation" can be "UNKNOWN".
 
@@ -145,7 +145,7 @@
 
    **Test instance(s):** N/A
 
-## Space Weather Advisory (See committed changes in branch [FT2021-2_Space_Weather_Advisory](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Space_Weather_Advisory))
+## Space Weather Advisory (Follow up in [#254](https://github.com/wmo-im/iwxxm/issues/254))
 
 1. **Amendment 79:** TAC template element "Space weather effect and intensity" can have multiple effect and intensity of the space weather phenomena.
 
@@ -192,7 +192,7 @@
 
    **Test instance(s):** N/A
 
-## WAFS SIGWX Forecast (See committed changes in branches [FT2021-2_WAFS_SIGWX_Forecast](https://github.com/wmo-im/iwxxm/tree/FT2021-2_WAFS_SIGWX_Forecast), [FT2021-2_Meteorological_Feature](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Meteorological_Feature) and [FT2021-2_Common](https://github.com/wmo-im/iwxxm/tree/FT2021-2_Common))
+## WAFS SIGWX Forecast (Follow up in [#255](https://github.com/wmo-im/iwxxm/issues/255))
 
 1. **Amendment 79:** As of 4 Nov 2021, the WAFS SIGWX forecasts should be disseminated in IWXXM form. There are some significant differences between WAFS SIGWX forecasts in IWXXM and existing BUFR forms:
 
