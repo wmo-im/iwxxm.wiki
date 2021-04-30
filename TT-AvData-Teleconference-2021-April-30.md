@@ -35,7 +35,7 @@
    * Cross package
       * Outstanding items: Add extension to code list and enumeration
    * Code lists: OK/Not OK
-      * Outstanding items: Prepare RDF files incorporating the changes in CSV and also those involving WAFS SIGWX Forecast.
+      * Outstanding items: Tidy up RDF files incorporating the changes in CSV and also those involving WAFS SIGWX Forecast.
 * Prepare and publish IWXXM 2021-2RC1
 * Announce commencement of public consultation
    * Confirm recipient e-mail addresses and methodology of providing feedback (e.g. e-mail)
