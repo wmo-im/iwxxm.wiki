@@ -33,7 +33,7 @@
       * WAFS SIGWX Forecast: OK/OK with resolvable outstanding items/Not OK
          * Outstanding items: Implement changes with regard to the use of certain code lists
    * Cross package
-      * Outstanding items: Add extension to code list and enumeration
+      * Outstanding items: Add extension to code list and enumeration; code list checking schematron rules
    * Code lists: OK/OK with resolvable outstanding items/Not OK
       * Outstanding items: Tidy up RDF files incorporating the changes in CSV and also those involving WAFS SIGWX Forecast.
 * Prepare and publish IWXXM 2021-2RC1
