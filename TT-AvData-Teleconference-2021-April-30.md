@@ -19,22 +19,22 @@
 ###  IWXXM 2021-2-dev draft
 * Confirm the distribution is fit-for-public consultation and identify outstanding items
    * Individual package
-      * METAR/SPECI: OK/Not OK
+      * METAR/SPECI: OK/OK with a resolvable optional item/Not OK
          * Outstanding items: Improve descriptions in iwxxm:runwayState
-      * TAF: OK/Not OK
+      * TAF: OK/OK with a resolvable optional item/Not OK
          * Outstanding items: Re-version as 3.0.1
-      * SIGMET: OK/Not OK
+      * SIGMET: OK/OK with a resolvable optional item/Not OK
          * Outstanding items: Implement changes to schemas and examples to fix #209
-      * AIRMET: OK/Not OK
-      * TCA: OK/Not OK
+      * AIRMET: OK/OK with a resolvable optional item/Not OK
+      * TCA: OK/OK with a resolvable optional item/Not OK
          * Outstanding items: Improve descriptions in iwxxm:TropicalCycloneIntensityChange 
-      * VAA: OK/Not OK
-      * SWA: OK/Not OK
-      * WAFS SIGWX Forecast: OK/Not OK
+      * VAA: OK/OK with a resolvable optional item/Not OK
+      * SWA: OK/OK with a resolvable optional item/Not OK
+      * WAFS SIGWX Forecast: OK/OK with a resolvable optional item/Not OK
          * Outstanding items: Implement changes with regard to the use of certain code lists
    * Cross package
       * Outstanding items: Add extension to code list and enumeration
-   * Code lists: OK/Not OK
+   * Code lists: OK/OK with a resolvable optional item/Not OK
       * Outstanding items: Tidy up RDF files incorporating the changes in CSV and also those involving WAFS SIGWX Forecast.
 * Prepare and publish IWXXM 2021-2RC1
 * Announce commencement of public consultation
