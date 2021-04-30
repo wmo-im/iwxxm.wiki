@@ -42,6 +42,7 @@
    * Draft announcement message 
  
 ### Decisions and Actions
+* Anna: To prepare a workflow diagram for the team?
 
 ### AOB
 
