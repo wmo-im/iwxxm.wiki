@@ -20,17 +20,18 @@
 ###  IWXXM 2021-2-dev draft
 * Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
    * Individual package
-      * METAR/SPECI: **OK with resolvable outstanding items**
-         * Outstanding items: Improve descriptions in iwxxm:runwayState
-      * TAF: **OK with resolvable outstanding items**
-         * Outstanding items: Re-version as 3.0.1
+      * METAR/SPECI: **OK with resolvable outstanding item**
+         * Outstanding item: Improve descriptions in iwxxm:runwayState
+      * TAF: **OK with resolvable outstanding item**
+         * Outstanding item: Re-version as 3.0.1
+      * SIGMET: Not OK with regard to changes to schemas and examples to fix #209. Participants were of the view that while Note 19 did mention "Each location and forecast position is to be preceded by an observed or forecast time", it was not until the publication of examples in the ICAO APAC SIGMET guide that the first observation time could be different for tropical cyclone position + first CB cloud and the second CB cloud. This was beyond the normal understanding of providing "snapshots" in messages and will affect the information model of IWXXM SIGMET.  In the worst case we may need to separate WS, WA and WC SIGMETs into 3 different information models instead of sharing a single core part. The team agreed that we shall mark it as a known issue and bring our concern back to the respective ICAO team (which should be WG-MOG) for their attention.  See also Note 1 at the end for additional information on preparing information requirements.
 
 Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
 
 * Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
    * Individual package
       * SIGMET: OK/OK with resolvable outstanding items/Not OK
-         * Outstanding items: Implement changes to schemas and examples to fix #209
+         * Outstanding items: Improve descriptions on tropical cyclone movement
       * AIRMET: OK/OK with resolvable outstanding items/Not OK
       * TCA: OK/OK with a resolvable optional item/Not OK
          * Outstanding items: Improve descriptions in iwxxm:TropicalCycloneIntensityChange 
@@ -65,3 +66,5 @@ Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
 * Stephanie Wigniolle
 
 Apologies
+
+Note 1: 
