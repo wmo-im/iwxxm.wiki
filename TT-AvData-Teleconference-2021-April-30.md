@@ -11,13 +11,13 @@
 
 ### Review previous actions 
 * DONE - Anna: help organize GitHub issues alignment with FT branches
-* Anna: follow up on email options for public consultation
+* DONE: Anna: follow up on email options for public consultation
 * ALL: Choose a branch to validate, self assign in issues and capture notes in issues.
 * Jan, Choy and interested: To finalize the issues involving WC and WV SIGMET within this week
 * Choy: To finalize changes with regard to the code lists and prepare the corresponding RDF files for evaluation
 
 ###  IWXXM 2021-2-dev draft
-* Confirm the distribution is fit-for-public consultation and identify outstanding items
+* Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
    * Individual package
       * METAR/SPECI: OK/OK with resolvable outstanding items/Not OK
          * Outstanding items: Improve descriptions in iwxxm:runwayState
