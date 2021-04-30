@@ -8,7 +8,7 @@
 1. Schedule next meeting 
 1. AOB
 
-##  Minutes (draft)   
+##  Minutes
 
 ### Review previous actions 
 * Jan: To move the content of the revised code list repository to a new branch of wmo-im/iwxxm-codelists
