@@ -1,13 +1,13 @@
 ## Details
 2020-April-30, 9:00-10:30 UTC, Microsoft Teams
 
-## Agenda
+## Agenda (draft)
 1. Review previous actions  
 1. IWXXM 2021-2-dev draft
 1. Schedule next meeting 
 1. AOB
 
-##  Minutes (draft)   
+##  Minutes (predicted)   
 
 ### Review previous actions 
 * DONE - Anna: help organize GitHub issues alignment with FT branches
