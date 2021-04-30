@@ -20,10 +20,15 @@
 ###  IWXXM 2021-2-dev draft
 * Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
    * Individual package
-      * METAR/SPECI: OK/OK with resolvable outstanding items/Not OK
+      * METAR/SPECI: **OK with resolvable outstanding items**
          * Outstanding items: Improve descriptions in iwxxm:runwayState
-      * TAF: OK/OK with resolvable outstanding items/Not OK
+      * TAF: **OK with resolvable outstanding items**
          * Outstanding items: Re-version as 3.0.1
+
+Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
+
+* Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
+   * Individual package
       * SIGMET: OK/OK with resolvable outstanding items/Not OK
          * Outstanding items: Implement changes to schemas and examples to fix #209
       * AIRMET: OK/OK with resolvable outstanding items/Not OK
