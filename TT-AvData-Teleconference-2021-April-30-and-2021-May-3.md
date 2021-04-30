@@ -1,5 +1,6 @@
 ## Details
-2020-April-30, 9:00-10:30 UTC, Microsoft Teams
+2021-April-30, 9:00-10:00 UTC, Microsoft Teams
+2021-May-3, 10:00-11:00 UTC, Microsoft Teams
 
 ## Agenda (draft)
 1. Review previous actions  
@@ -11,10 +12,10 @@
 
 ### Review previous actions 
 * DONE - Anna: help organize GitHub issues alignment with FT branches
-* DONE: Anna: follow up on email options for public consultation
-* ALL: Choose a branch to validate, self assign in issues and capture notes in issues.
-* Jan, Choy and interested: To finalize the issues involving WC and WV SIGMET within this week
-* Choy: To finalize changes with regard to the code lists and prepare the corresponding RDF files for evaluation
+* DONE - Anna: follow up on email options for public consultation
+* IN PROGRESS - ALL: Choose a branch to validate, self assign in issues and capture notes in issues.
+* IN PROGRESS - Jan, Choy and interested: To finalize the issues involving WC and WV SIGMET within this week
+* IN PROGRESS - Choy: To finalize changes with regard to the code lists and prepare the corresponding RDF files for evaluation
 
 ###  IWXXM 2021-2-dev draft
 * Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
