@@ -81,4 +81,4 @@ Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
 * Prepare draft changes to IWXXM in association with the proposed changes to Annex 3 for consideration by ICAO WGs, METP and the Air Navigation Commission (ANC), especially after the cessation of TAC.
 
 **Note 3:** [SN/3108](https://github.com/wmo-im/iwxxm/files/6412703/MIE7-SN3108_Development_of_IWXXM.pdf)
- was brought up to raise the awareness on difficulties TT-AvData was facing when they attempted to develop the IWXXM information model based on inadequate description of requirements in Annex 3.
+ was brought up in MIE/7 in 2021 to raise the awareness on difficulties TT-AvData was facing when they attempted to develop the IWXXM information model based on inadequate description of requirements in Annex 3.
