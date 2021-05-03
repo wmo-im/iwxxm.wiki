@@ -30,9 +30,6 @@ Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
 
 * Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
    * Individual package
-      * SIGMET: OK/OK with resolvable outstanding items/Not OK
-         * Outstanding items: Improve descriptions on tropical cyclone movement
-      * AIRMET: OK/OK with resolvable outstanding items/Not OK
       * TCA: OK/OK with a resolvable optional item/Not OK
          * Outstanding items: Improve descriptions in iwxxm:TropicalCycloneIntensityChange 
       * VAA: OK/OK with resolvable outstanding items/Not OK
@@ -47,6 +44,11 @@ Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
 * Announce commencement of public consultation
    * Confirm recipient e-mail addresses and methodology of providing feedback (e.g. e-mail)
    * Draft announcement message 
+* Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
+   * Individual package
+      * SIGMET: OK/OK with resolvable outstanding items/Not OK
+         * Outstanding items: Improve descriptions on tropical cyclone movement
+      * AIRMET: OK/OK with resolvable outstanding items/Not OK
  
 ### Decisions and Actions
 * Anna: To prepare a workflow diagram for the team?
