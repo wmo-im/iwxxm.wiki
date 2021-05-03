@@ -24,7 +24,7 @@
          * Outstanding item: Improve descriptions in iwxxm:runwayState
       * TAF: **OK with resolvable outstanding item**
          * Outstanding item: Re-version as 3.0.1
-      * SIGMET: **Not OK** with regard to changes to schemas and examples to fix #209. Participants were of the view that while Note 19 did mention "Each location and forecast position is to be preceded by an observed or forecast time", it was not until the publication of examples in the ICAO APAC SIGMET guide that we realized the first observation time could be different for tropical cyclone position + first CB cloud and the second CB cloud. This was beyond the normal understanding of providing "snapshots" in messages and will affect the information model of IWXXM SIGMET.  In the worst case we may need to separate WS, WA and WC SIGMETs into 3 different information models instead of sharing a single core part. The team agreed that we shall mark it as a known issue and bring our concern back to the respective ICAO team (which should be WG-MOG) for their attention.  See also Note 1 at the end for additional information on our views with regard to information requirements.
+      * SIGMET: **Not OK** with regard to changes to schemas and examples to fix #209. Participants were of the view that while Note 19 did mention "Each location and forecast position is to be preceded by an observed or forecast time", it was not until the publication of examples in the ICAO APAC SIGMET guide that we realized the first observation time could be different for tropical cyclone position + first CB cloud and the second CB cloud. This was beyond the normal understanding of providing "snapshots" in messages and will affect the information model of IWXXM SIGMET.  In the worst case we may need to separate WS, WA and WC SIGMETs into 3 different information models instead of sharing a single core part. The team agreed that we shall mark it as a known issue and bring our concern back to the respective ICAO team (which should be WG-MOG) for their attention.  See also Notes 1-3 at the end for additional information on our views with regard to information requirements.
 
 Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
 
@@ -68,4 +68,18 @@ Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
 
 ### Apologies
 
-Note 1: 
+
+***
+**Note 1:** In 2016 METP/2 had formulate the following recommendation:
+
+**Recommendation 8/1 — Traditional Alphanumeric Code (TAC):** That the proposal by the Panel that no further changes to the traditional alphanumeric code (TAC) form for meteorological messages be allowed unless a strong safety case is presented and agreed be endorsed by the Air Navigation Commission.
+
+**Note 2:** The following ideas were discussed during MIE/5 in 2019 for the WMO team to have early consideration of Annex changes that will likely impact IWXXM schema, thereby allowing WMO to provide their feedback on the perceived impact of proposed changes:
+
+* Raise the possibility of changes to Annex 3 that requires an update to IWXXM as early as possible.
+* Invite the WMO TT-AvXML, as early as possible, to review the possible impact to IWXXM and advise the expected available time for the revised schemas, considering the frequency of IWXXM releases with breaking changes and complexity of the changes.
+* Encourage the TT-AvXML to file possible/expected/confirmed changes to IWXXM in a roadmap, in consultation with those who requested the changes and communicate electronically (i.e.via the web)to inform stakeholders.
+* Prepare draft changes to IWXXM in association with the proposed changes to Annex 3 for consideration by ICAO WGs, METP and the Air Navigation Commission (ANC), especially after the cessation of TAC.
+
+**Note 3:** [SN/3108](https://github.com/wmo-im/iwxxm/files/6412703/MIE7-SN3108_Development_of_IWXXM.pdf)
+ was brought up to raise the awareness on difficulties TT-AvData is facing when they attempted to develop the IWXXM information model based on inadequate description of requirements in Annex 3.
