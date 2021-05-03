@@ -1,6 +1,5 @@
 ## Details
-2021-April-30, 9:00-10:00 UTC, Microsoft Teams
-2021-May-3, 10:00-11:00 UTC, Microsoft Teams
+2021-April-30, 9:00-10:00 UTC, Microsoft Teams **and** 2021-May-3, 10:00-11:00 UTC, Microsoft Teams
 
 ## Agenda (draft)
 1. Review previous actions  
