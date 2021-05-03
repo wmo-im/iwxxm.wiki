@@ -67,7 +67,7 @@ Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
 * Stephanie Wigniolle
 
 ### Apologies
-
+* Dmitry Moryakov (3 May 2021)
 
 ***
 **Note 1:** In 2016 METP/2 had formulate the following recommendation:
