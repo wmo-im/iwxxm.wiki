@@ -34,7 +34,7 @@
       * WAFS SIGWX Forecast: **OK with resolvable outstanding items**
          * Outstanding items: Implement changes with regard to the use of certain code lists; implement code list checking schematron rules for codelist class; confirm with WAFCs on the examples and whether they will be included in the distribution.
    * Cross package; **Not OK**
-      * Changes to add extension to code list and enumeration: While participants had general consensus on how this could be achieved technically, WMO Secretariat had reservation as the change would induce a change in existing schemas which should be considered as a breaking change, even though the instances involved should be exactly the same before and after the change. A separate discussion would be raised to agree how to deal with such changes. 
+      * Changes to add extension to code list and enumeration: While participants had general consensus on how this could be achieved technically, WMO Secretariat had reservation as the change would induce a change in existing schemas which should be considered as a breaking change, even though the instances involved should be exactly the same before and after the change. A separate discussion would be raised to agree on how to deal with such changes. 
    * Code lists: **OK with resolvable outstanding items**
       * Outstanding items: Tidy up RDF files incorporating the changes in CSV and also those involving WAFS SIGWX Forecast.
 * Prepare and publish IWXXM 2021-2RC1: Choy would populate the branches with the agreed changes and also create a new branch 2021-2RC1 to host the final version for merging into the master branch and publication on schemas.wmo.int.
