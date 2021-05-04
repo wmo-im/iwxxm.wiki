@@ -23,35 +23,31 @@
          * Outstanding item: Improve descriptions in iwxxm:runwayState
       * TAF: **OK with resolvable outstanding item**
          * Outstanding item: Re-version as 3.0.1
-      * SIGMET: **Not OK** with regard to changes to schemas and examples to fix #209. Participants were of the view that while Note 19 did mention "Each location and forecast position is to be preceded by an observed or forecast time", it was not until the publication of examples in the ICAO APAC SIGMET guide that we realized the first observation time could be different for tropical cyclone position + first CB cloud and the second CB cloud. This was beyond the normal understanding of providing "snapshots" in messages and will affect the information model of IWXXM SIGMET.  In the worst case we may need to separate WS, WA and WC SIGMETs into 3 different information models instead of sharing a single core part. The team agreed that we shall mark it as a known issue and bring our concern back to the respective ICAO team (which should be WG-MOG) for their attention.  See also Notes 1-3 at the end for additional information on our views with regard to information requirements.
-
-Meeting ended at 2021-April-30 10:15UTC.  To be resumed at 2021-May-3 10:00UTC.
-
-* Confirm the distribution is fit-for-public consultation and identify outstanding items (https://github.com/wmo-im/iwxxm/labels/publicConsultation)
-   * Individual package
-      * TCA: OK/OK with a resolvable optional item/Not OK
+      * SIGMET: **Not OK** 
+         * Changes to schemas and examples to fix #209: Participants were of the view that while Note 19 did mention "Each location and forecast position is to be preceded by an observed or forecast time", it was not until the publication of examples in the ICAO APAC SIGMET guide that we realized the first observation time could be different for tropical cyclone position + first CB cloud and the second CB cloud. This was beyond the normal understanding of providing "snapshots" in messages and will affect the information model of IWXXM SIGMET.  In the worst case we may need to separate WS, WA and WC SIGMETs into 3 different information models instead of sharing a single core part. The team agreed that we shall mark it as a known issue and bring our concern back to the respective ICAO team (which should be WG-MOG) for their attention.  See also Notes 1-3 at the end for additional information on our views with regard to information requirements.
+         * Committed changes in the branch and outstanding changes on improving descriptions on tropical cyclone movement will not be implemented as they are related to the changes for #209.
+      * AIRMET: **OK**
+      * TCA: **OK with a resolvable optional item**
          * Outstanding items: Improve descriptions in iwxxm:TropicalCycloneIntensityChange 
-      * VAA: OK/OK with resolvable outstanding items/Not OK
-      * SWA: OK/OK with resolvable outstanding items/Not OK
-      * WAFS SIGWX Forecast: OK/OK with resolvable outstanding items/Not OK
-         * Outstanding items: Implement changes with regard to the use of certain code lists
-   * Cross package
-      * Outstanding items: Add extension to code list and enumeration; code list checking schematron rules
-   * Code lists: OK/OK with resolvable outstanding items/Not OK
+      * VAA: **OK**
+      * SWA: **OK**
+      * WAFS SIGWX Forecast: **OK with resolvable outstanding items**
+         * Outstanding items: Implement changes with regard to the use of certain code lists; implement code list checking schematron rules for codelist class; confirm with WAFCs on the examples and whether they will be included in the distribution.
+   * Cross package; **Not OK**
+      * Changes to add extension to code list and enumeration: While participants had general consensus on how this could be achieved technically, WMO Secretariat had reservation as the change would induce a change in existing schemas which should be considered as a breaking change, even though the instances involved should be exactly the same before and after the change. A separate discussion would be raised to agree how to deal with such changes. 
+   * Code lists: **OK with resolvable outstanding items**
       * Outstanding items: Tidy up RDF files incorporating the changes in CSV and also those involving WAFS SIGWX Forecast.
-   * Individual package (continue)
-      * SIGMET: OK/OK with resolvable outstanding items/Not OK
-         * Outstanding items: Improve descriptions on tropical cyclone movement
-      * AIRMET: OK/OK with resolvable outstanding items/Not OK
-* Prepare and publish IWXXM 2021-2RC1
+* Prepare and publish IWXXM 2021-2RC1: Choy would populate the branches with the agreed changes and also create a new branch 2021-2RC1 to host the final version for merging into the master branch and publication on schemas.wmo.int.
 * Announce commencement of public consultation
-   * Confirm recipient e-mail addresses and methodology of providing feedback (e.g. e-mail)
-   * Draft announcement message 
+   * Anna would help in preparing the e-mail announcement which could be based on previous ones in the Google group.
  
 ### Decisions and Actions
-* Anna: To prepare a workflow diagram for the team?
+* Choy: To finalize the changes and prepare the 2021-2RC1 branch for final checking and publication.
+* Anna: To prepare an e-mail to announce the public consultation.
 
 ### AOB
+* Choy: The team may need to bring to the attention of WG-MIE during its teleconference on 11 May 2021 the team's decision on changes to be implemented in FT2021-2. As Greg is expected to join the discussion too it would be nice if the secretariat could give him a hint beforehand.
+* Choy: Indicated that the team may need to have its own version of workflow diagram to showcase we have well defined working arrangements and procedures.
 
 ## Attendees  
 * BL Choy
