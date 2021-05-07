@@ -6,8 +6,8 @@
 # How to proceed with the validation
 
 1. Read through the proposed changes and validate the changes to make sure that they adequately address the requirements with no foreseeable flaws.
-2. All schemas, schematron rules and related files are available in branch [FT2012-2-dev](https://github.com/wmo-im/iwxxm/tree/FT2021-2-dev). Branches for individual package is for visualizing difference from previous version only. One can also find the model and supporting tools in the [FT2021-2-dev](https://github.com/wmo-im/iwxxm-modelling/tree/FT2021-2-dev) branch of the wmo-im/iwxxm-modelling repository. 
-3. To facilitate validation with schematron rules, a set of RDF files for current code tables can be found [here](https://github.com/wmo-im/iwxxm/files/6362710/IWXXM2021-2-RDF.zip). Some of them needs updating to meet the need of IWXXM 2021-2.
+2. All schemas, schematron rules and related files are available in branch [FT2012-2RC1](https://github.com/wmo-im/iwxxm/tree/FT2021-2RC1). Branches for individual package is for visualizing difference from previous version only. One can also find the model and supporting tools in the [FT2021-2RC1](https://github.com/wmo-im/iwxxm-modelling/tree/FT2021-2RC1) branch of the wmo-im/iwxxm-modelling repository. 
+3. To facilitate validation with schematron rules, a set of RDF files for current code tables can be found [here](https://github.com/wmo-im/iwxxm/files/6440801/IWXXM_2021-2RC1-RDF.zip). Some of them needs updating to meet the need of IWXXM 2021-2.
 4. Separate issues have been raised for each package to track the findings, including positive ones.
 
 # Mind maps of the proposed changes
