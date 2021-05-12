@@ -11,7 +11,6 @@
 *   Development:
     *   [Impact Analyses](https://github.com/wmo-im/iwxxm/wiki/Impact-Analyses)
     *   [Validation](https://github.com/wmo-im/iwxxm/wiki/Validation)
-        *   [IWXXM 2021-2RC1](https://github.com/wmo-im/iwxxm/wiki/Validation:-IWXXM-2021_2RC1)
     *   [Salient Features](https://github.com/wmo-im/iwxxm/wiki/Salient-features)
 *   Guidance:
     *   [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
