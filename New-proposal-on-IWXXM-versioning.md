@@ -1,4 +1,4 @@
---- Draft (First created on 15 Feb 2021.  Revised on 10 Mar 2021).  To be reviewed by TT-AvData members ---
+--- (First created on 15 Feb 2021.  Revised on 10 Mar 2021). Discussion has closed.  See [the minutes](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Mar-31) for details of the discussion and outcome ---
 
 <h3>Introduction</h3>
 
