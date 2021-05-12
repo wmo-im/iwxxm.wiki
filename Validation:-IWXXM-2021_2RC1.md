@@ -1,3 +1,5 @@
+--- Validation closed ---
+
 # Reasons and requirements for having the new release
 
 1. Known issues discovered since the publishing of IWXXM 3.0.0 (see the [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues) for details).
