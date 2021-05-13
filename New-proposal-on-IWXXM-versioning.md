@@ -2,7 +2,7 @@
 
 <h3>Introduction</h3>
 
-The [Package Compatibility Table](https://github.com/wmo-im/iwxxm/wiki/Package-Compatibility) shows the IWXXM versions of a report that can be used to demonstrate compliance to a specific amendment of ICAO Annex 3.  While the versioning of IWXXM follows [Version Policy](https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models), the fact that in each update not all packages will be changed is creating confusions to both information producers, consumers and software developers.  This page describes a slight change to the versioning of IWXXM and its packages with a view to reduce such confusion for all stakeholders.
+The previous Package Compatibility Table shows the IWXXM versions of a report that can be used to demonstrate compliance to a specific amendment of ICAO Annex 3.  While the versioning of IWXXM follows [Version Policy](https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models), the fact that in each update not all packages will be changed is creating confusions to both information producers, consumers and software developers.  This page describes a slight change to the versioning of IWXXM and its packages with a view to reduce such confusion for all stakeholders.
 
 <h3>Issues involved with the current approach</h3>
 
