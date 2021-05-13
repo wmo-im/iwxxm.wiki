@@ -5,7 +5,6 @@
     *   [Common approaches across exchange models](https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models)
 *   IWXXM:
     *   [Package Compatibility](https://github.com/wmo-im/iwxxm/wiki/Package-Compatibility)
-        *   [New proposal on IWXXM versioning](https://github.com/wmo-im/iwxxm/wiki/New-proposal-on-IWXXM-versioning)
     *   [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues)
     *   [Development Roadmap](https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap)
 *   Development:
