@@ -5,10 +5,10 @@
     *   [Common approaches across exchange models](https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models)
 *   IWXXM:
     *   [Package Compatibility](https://github.com/wmo-im/iwxxm/wiki/Package-Compatibility)
-    *   [Known Issues](https://github.com/wmo-im/iwxxm/wiki/Known-Issues)
+    *   [Confirmed Issues That May Affect Operational Version](https://github.com/wmo-im/iwxxm/wiki/Confirmed-Issues-That-May-Affect-Operational-Versions)
     *   [Development Roadmap](https://github.com/wmo-im/iwxxm/wiki/Development-Roadmap)
 *   Development:
     *   [Impact Analyses](https://github.com/wmo-im/iwxxm/wiki/Impact-Analyses)
-    *   [Validation](https://github.com/wmo-im/iwxxm/wiki/Validation)
+    *   [Validation Workflow](https://github.com/wmo-im/iwxxm/wiki/Validation-Workflow)
 *   Guidance:
     *   [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
