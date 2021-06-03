@@ -5,15 +5,18 @@
 ## Agenda
 
 1.  Secretariat Updates (Anna)
-    1.  there is a new email list: [tt-avdata@groups.wmo.int](mailto:tt-avdata@groups.wmo.int)
-    2.  publishing v2021-2 to the MoCs 
-    3.  ideas on improved workflow
-2.  Review [revised proposal for changes to SIGMET](https://github.com/wmo-im/iwxxm/discussions/267) and necessary follow up actions
+    *   new email list: [tt-avdata@groups.wmo.int](mailto:tt-avdata@groups.wmo.int) 
+    *   publishing v2021-2 to the MoCs
+    *   Ideas on improved workflow regarding branch management and future development of Amendment 81. 
 
 ## Minutes (draft)
+### Secretariat
+    *   There is a new email list: [tt-avdata@groups.wmo.int](mailto:tt-avdata@groups.wmo.int). It currently includes emails from old google group and you can view all conversations at: 
+      * ACTION: update the GitHub readme files
+    *   Version 2021-2 in the MoC will be simplified. It will only have 3 sections: scope, resources, versions. It will not longer list all of the schema packages. 
+    *   ideas on improved workflow
 
 ### Review revised proposal for changes to SIGMET
-
 *   TBI
 
 ## Attendees
@@ -22,12 +25,11 @@
 *   Mark Oberfield
 *   Anna Milan
 *   Xiaoxia Chen
-*   Enrico Fucile
 *   Ján Körösi
 *   Dmitry Moryakov
 *   Yann Génin
-*   Stephanie Wigniolle
 *   Dirk Zinkhan
 
 ### Apologies
-
+*   Enrico Fucile
+*   Stephanie Wigniolle
