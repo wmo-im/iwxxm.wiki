@@ -16,7 +16,7 @@
 *   ideas on improved workflow for branch management 
 
 ### Review revised proposal for changes to SIGMET
-*   the change is a little strange, but it will work... 
+*   Choy's proposal is "dirty", but it might work. Jan Korosi will provide some examples within one week. Mark will check with colleagues at NCAR. 
 
 ## Attendees
 
@@ -28,7 +28,7 @@
 *   Dmitry Moryakov
 *   Yann Génin
 *   Dirk Zinkhan
+*   Enrico Fucile
 
 ### Apologies
-*   Enrico Fucile
 *   Stephanie Wigniolle
