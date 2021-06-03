@@ -2,8 +2,8 @@
 2021-June-24, 11:00-12:30 UTC, Microsoft Teams
 
 ## Agenda
-1. Review outcome of the public consultation
-1. Action plan for Fast Track submission
+1. Review outcome of the public consultation and follow up actions, including the need for another release candidate before FT submission
+1. Action plan for FT submission
 
 ##  Minutes (draft)   
 
