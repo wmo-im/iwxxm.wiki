@@ -7,6 +7,7 @@
    *   new email list: [tt-avdata@groups.wmo.int](mailto:tt-avdata@groups.wmo.int) 
    *   publishing v2021-2 to the MoCs
    *   ideas on improved workflow regarding branch management and future development of Amendment 81. 
+2. Review revised proposal for changes to SIGMET and necessary follow up actions
 
 ## Minutes (draft)
 ### Secretariat
