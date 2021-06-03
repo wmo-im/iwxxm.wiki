@@ -2,7 +2,7 @@
 2021-June-3, 11:00-12:30 UTC, Microsoft Teams
 
 ## Agenda
-1. Review [revised proposal for changes to SIGMET](https://github.com/wmo-im/iwxxm/discussions/267)
+1. Review [revised proposal for changes to SIGMET](https://github.com/wmo-im/iwxxm/discussions/267) and necessary follow up actions
 
 ##  Minutes (draft)   
 
