@@ -16,7 +16,7 @@
 *   ideas on improved workflow for branch management 
 
 ### Review revised proposal for changes to SIGMET
-*   TBI
+*   the change is a little strange, but it will work... 
 
 ## Attendees
 
