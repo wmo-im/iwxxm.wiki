@@ -27,7 +27,7 @@
 *   Dmitry Moryakov
 *   Yann Génin
 *   Stephanie Wigniolle
+*   Dirk Zinkhan
 
 ### Apologies
 
-*   Dirk Zinkhan
