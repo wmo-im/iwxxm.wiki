@@ -17,7 +17,8 @@
 
 ### Review revised proposal for changes to SIGMET
 *   Choy's proposal is "dirty", but it might work. Jan Korosi will provide some examples within one week. Mark will check with colleagues at NCAR. 
-* Next meeting is scheduled for June 24 of June. Review outcome of PC and determine final activities for FT approval process.  
+### Other
+* Next meeting is scheduled for June 24 of June. Review outcome of PC and determine final activities for FT approval process.  (EF) if SIGMET is ready include it in the FT2021-2 release. 
 ## Attendees
 
 *   BL Choy
@@ -25,10 +26,11 @@
 *   Anna Milan
 *   Xiaoxia Chen
 *   Ján Körösi
-*   Dmitry Moryakov
 *   Yann Génin
 *   Dirk Zinkhan
 *   Enrico Fucile
 
 ### Apologies
 *   Stephanie Wigniolle
+*   Dmitry Moryakov
+*   Greg 
