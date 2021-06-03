@@ -19,6 +19,8 @@
 *   Choy's proposal is "dirty", but it might work. Jan Korosi will provide some examples within one week. Mark will check with colleagues at NCAR. 
 ### Other
 * Next meeting is scheduled for June 24 of June. Review outcome of PC and determine final activities for FT approval process.  (EF) if SIGMET is ready include it in the FT2021-2 release. 
+* Dirk wanted to know when Sig Weather charts need to be produced...?
+
 ## Attendees
 
 *   BL Choy
