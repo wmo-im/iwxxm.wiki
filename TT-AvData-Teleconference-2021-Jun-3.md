@@ -4,9 +4,9 @@
 
 ## Agenda
 1.  Secretariat Updates (Anna)
-   *   new email list: [tt-avdata@groups.wmo.int](mailto:tt-avdata@groups.wmo.int) 
-   *   publishing v2021-2 to the MoCs
-   *   ideas on improved workflow regarding branch management and future development of Amendment 81. 
+    *   new email list: [tt-avdata@groups.wmo.int](mailto:tt-avdata@groups.wmo.int) 
+    *   publishing v2021-2 to the MoCs
+    *   ideas on improved workflow regarding branch management and future development of Amendment 81. 
 2. Review revised proposal for changes to SIGMET and necessary follow up actions
 
 ## Minutes (draft)
@@ -17,7 +17,7 @@
 
 ### Review revised proposal for changes to SIGMET
 *   Choy's proposal is "dirty", but it might work. Jan Korosi will provide some examples within one week. Mark will check with colleagues at NCAR. 
-
+* Next meeting is scheduled for June 24 of June. Review outcome of PC and determine final activities for FT approval process.  
 ## Attendees
 
 *   BL Choy
