@@ -2,8 +2,10 @@
 2021-June-24, 11:00-12:30 UTC, Microsoft Teams
 
 ## Agenda
-1. Review outcome of the public consultation and follow up actions, including the need for another release candidate before FT submission
+1. Review outcome of the public consultation 
+1. Discuss follow up actions, including the possible need for another release candidate before FT submission
 1. Action plan for FT submission
+1. (If time permits) Discuss the refined workflow of the team and an overview of upcoming team activities after ICAO METP/5
 
 ##  Minutes (draft)   
 
