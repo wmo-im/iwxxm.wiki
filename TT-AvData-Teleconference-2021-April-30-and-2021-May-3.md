@@ -7,7 +7,7 @@
 1. Schedule next meeting 
 1. AOB
 
-##  Minutes (draft)   
+##  Minutes
 
 ### Review previous actions 
 * DONE - Anna: help organize GitHub issues alignment with FT branches
