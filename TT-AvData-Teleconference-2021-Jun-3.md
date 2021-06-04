@@ -17,8 +17,8 @@
 
 ### Review revised proposal for changes to SIGMET
 *   Choy's proposal is "dirty", but it might work.
-*   Jan Korosi will provide some examples to improve the representation within one week. 
-*   Mark will check with colleagues at NCAR. 
+*   **ACTION**: Jan Korosi will provide some examples to improve the representation within one week. 
+*   **ACTION**: Mark will check with colleagues at NCAR. 
 *   Enrico mentioned that he will be more comfortable with a minor change. 
 *   Choy reminded that a slight change in the TAC template could induce a significant change in the information model of IWXXM as what we are facing right now. The information model of the current version of SIGMET is not generic enough to stay away from such changes. We need to strike a balance between elegance of the model and conformance to the TAC template.
 ### Other
