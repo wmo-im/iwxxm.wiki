@@ -31,7 +31,7 @@
 *   It may not necessary to bring up, through an intervention to discussion in METP/5, our intention to start "development work" after METP's approval to recommended changes to Annex 3/PANS-MET. Greg may have a view on this.
 *   The "development work" may involve analyses and perhaps trial implementation in seeking views from the community.  Release candidates will only be published when the corresponding requirements in Annex 3 and/or "means of compliance" in PANS-MET is approved by ICAO, as new/changes to existing requirements are the basis for changes to IWXXM.  
 *   As ICAO approval usually happens in Q1/Q2 of the year and the amendment becomes effective by Nov of the same year, there is a chance that we can catch up with FT2 of the year or FT1 of the following year. In either case this is already a much enhanced workflow than previous arrangement.
-*   Anna is preparing a work calendar based on this approach.  Subject to the outcome of METP/5 we may want to discuss in the next TT-AvData meeting.
+*   Anna is preparing a work calendar based on this approach for Amendment 81.  Subject to the outcome of METP/5 we may want to discuss in the next TT-AvData meeting.
 
 ## Attendees
 
