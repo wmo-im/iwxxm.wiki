@@ -1,0 +1,36 @@
+## Details
+2021-July-XX, 11:00-12:30 UTC, Microsoft Teams
+
+## Agenda
+1. Review outcome of ICAO METP/5 involving TT-AvData
+1. Discuss follow up actions and determine an action plan
+
+##  Minutes (draft)   
+
+### Outcome of ICAO METP/5 involving TT-AvData
+* Proposed Amendment 81 to ICAO Annex 3
+   * Create the capacity, to enable States that wish to do so, to provide additional information in IWXXM form:
+      * METAR/SPECI: Remove the constraint to the number of runways when reporting RVR
+      * METAR/SPECI: Allow the inclusion of tenths of a degree in temperature and dew point temperature
+      * All reports: Clarify the limitation to the number of coordinates applies to TAC only
+   * Introduction of TAC and IWXXM forms of VONA (Volcano Observatory Notice to Aviation), requiring new WMO AHLs and new IWXXM schema
+   * Consequential changes to VAA with the introduction of VONA
+* WAFS' requirement for using alternative data formats, in addition to GRIB2, for the provision of gridded data on SWIM
+* A Class Diagram showing inter-relationships among entities (institutions, deliverables, activities, etc.) can be found [here](https://user-images.githubusercontent.com/30064374/122701655-4c23e600-d280-11eb-936a-440ed73808e2.png)
+
+### Action plan
+* TBI after discussion
+
+## Attendees  
+* BL Choy
+* Mark Oberfield
+* Dirk Zinkhan
+* Anna Milan
+* Xiaoxia Chen
+* Enrico Fucile
+* Ján Körösi
+* Dmitry Moryakov
+* Yann Génin
+* Stephanie Wigniolle
+
+### Apologies
