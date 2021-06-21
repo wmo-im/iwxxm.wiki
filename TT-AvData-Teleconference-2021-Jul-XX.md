@@ -12,7 +12,7 @@
    * Create the capacity, to enable States that wish to do so, to provide additional information in IWXXM form:
       * METAR/SPECI: Remove the constraint to the number of runways when reporting RVR
       * METAR/SPECI: Allow the inclusion of tenths of a degree in temperature and dew point temperature
-      * All reports: Clarify the limitation to the number of coordinates applies to TAC only
+      * All related reports: Clarify the limitation to the number of coordinates in a polygon applies to TAC only
    * Introduction of TAC and IWXXM forms of VONA (Volcano Observatory Notice to Aviation), requiring new WMO AHLs and new IWXXM schema
    * Consequential changes to VAA with the introduction of VONA
 * WAFS' requirement for using alternative data formats, in addition to GRIB2, for the provision of gridded data on SWIM
