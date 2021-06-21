@@ -16,7 +16,7 @@
    * Introduction of TAC and IWXXM forms of VONA (Volcano Observatory Notice to Aviation), requiring new WMO AHLs and new IWXXM schema
    * Consequential changes to VAA with the introduction of VONA
 * WAFS' requirement for using alternative data formats, in addition to GRIB2, for the provision of gridded data on SWIM
-* A Class Diagram showing inter-relationships among entities (institutions, deliverables, activities, etc.) can be found [here](https://user-images.githubusercontent.com/30064374/122701655-4c23e600-d280-11eb-936a-440ed73808e2.png)
+* A Class Diagram showing inter-relationships among entities (institutions, deliverables, activities, etc.) can be found [here](https://user-images.githubusercontent.com/30064374/122701655-4c23e600-d280-11eb-936a-440ed73808e2.png). It includes quite a bit of description on activities to develop the future information model for use with SWIM
 
 ### Action plan
 * TBI after discussion
