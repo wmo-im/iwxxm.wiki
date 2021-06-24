@@ -12,11 +12,16 @@
 * SIGMET issues - https://github.com/wmo-im/iwxxm/discussions/267
   * decisions are captured here: https://github.com/wmo-im/iwxxm/discussions/267#discussioncomment-908988
 
-###  Review outcome of the public consultation
-* TBI
-
 ### Action plan for Fast Track submission
-* TBI
+* July 2nd 
+  * complete draft of MoC vI.3
+  * finalize draft of schemas and resources
+* July 9 
+  * complete verification of schemas, XMI, codes, examples 
+  * publish 2021-2RC2 to schemas.wmo.int
+* July 15
+  * submit amendments to national focal points for 2 month review
+
 
 ## Attendees  
 * BL Choy
