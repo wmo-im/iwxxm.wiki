@@ -9,8 +9,8 @@
 
 ##  Minutes (draft)
 * Public consultation: There were no comments on the public consultation, except for one email to the old google email group and Mark responded. 
-* Sigment issue - https://github.com/wmo-im/iwxxm/discussions/267
-  * the decision is to pair the analysis and forecast, but it's not backwards compatible. Need to confirm with Enrico if this is ok for FT. 
+* SIGMET issues - https://github.com/wmo-im/iwxxm/discussions/267
+  * decisions are captured here: https://github.com/wmo-im/iwxxm/discussions/267#discussioncomment-908988
 
 ###  Review outcome of the public consultation
 * TBI
