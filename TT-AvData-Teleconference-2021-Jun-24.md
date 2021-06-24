@@ -25,9 +25,9 @@
 * Anna Milan
 * Dmitry Moryakov
 * Yann Génin
+* Ján Körösi
 
 ### Apologies
-* Ján Körösi
 * Xiaoxia Chen
 * Enrico Fucile
 * Stephanie Wigniolle
