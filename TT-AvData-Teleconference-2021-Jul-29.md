@@ -1,5 +1,5 @@
 ## Details
-2021-July-XX, 11:00-12:30 UTC, Microsoft Teams
+2021-July-29, 11:00-12:30 UTC, Microsoft Teams
 
 ## Agenda
 1. Review outcome of ICAO METP/5 involving TT-AvData
