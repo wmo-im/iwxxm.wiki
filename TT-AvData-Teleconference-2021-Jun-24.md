@@ -15,7 +15,7 @@
 ### Follow up actions
 * SIGMET issues - https://github.com/wmo-im/iwxxm/discussions/267:
   * Decisions are captured here: https://github.com/wmo-im/iwxxm/discussions/267#discussioncomment-908988
-* Issue [#216](https://github.com/wmo-im/iwxxm/issues/216) - Anna to bring this to the attention of WMO IT team.  Choy would be glad to have a direct discussion with them if necessary.
+* Issue [#216](https://github.com/wmo-im/iwxxm/issues/216) - Anna to bring this to the attention of WMO IT team. A direct discussion with them could be made if necessary.
 * Cessation of WMO No.49 vII - Anna to bring this to the attention of Greg to seek advise from SC-AVI on the possible need of a consistent approach in dealing with the removal of references to WMO No.49 vII from WMO documents.
 * Preparation for FT:
   * Choy to make necessary changes to the schemas and examples and prepare an RC2 for FT.
