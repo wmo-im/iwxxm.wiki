@@ -9,7 +9,7 @@
     *   ideas on improved workflow regarding branch management and future development of Amendment 81. 
 2. Review [revised proposal for changes to SIGMET](https://github.com/wmo-im/iwxxm/discussions/267) and necessary follow up actions
 
-## Minutes (draft)
+## Minutes
 
 ### Secretariat
 *   There is a new email list: [tt-avdata@groups.wmo.int](mailto:tt-avdata@groups.wmo.int). It currently includes emails from old google group and you can view all conversations at [https://groups.wmo.int/tt-avdata/](https://groups.wmo.int/tt-avdata/). You may need to login to see archive. **ACTION**: update the GitHub readme files.
