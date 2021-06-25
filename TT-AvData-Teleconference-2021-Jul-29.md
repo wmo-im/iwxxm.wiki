@@ -5,7 +5,7 @@
 1. Review outcome of ICAO METP/5 involving TT-AvData
 1. Discuss follow up actions and determine an action plan
 
-##  Minutes (draft)   
+##  Minutes (predicted)   
 
 ### Outcome of ICAO METP/5 involving TT-AvData
 * Proposed Amendment 81 to ICAO Annex 3
