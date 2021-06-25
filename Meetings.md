@@ -1,6 +1,6 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
 
-*   Meeting to be confirmed: [2021-Jul-29](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-29) (Draft agenda).
+*   [2021-Jul-29](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-29) (Draft agenda).
 *   [2021-Jun-24](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jun-24) (Draft minutes for comment)
 *   [2021-Jun-3](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jun-3) (Minutes finalized)
 *   [2021-Apr-30 and 2021-May-3](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-April-30-and-2021-May-3) (Minutes finalized)
