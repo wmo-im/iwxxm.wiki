@@ -5,6 +5,4 @@ IWXXM Version|METAR/SPECI|TAF|SIGMET|AIRMET|TCA|VAA|SWA|WAFS SIGWX F/C|Requireme
 1.1.0|1.1.0|1.1.0|1.1.0|N/A|N/A|N/A|N/A|N/A|Am76
 2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|N/A|N/A|Am77
 3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|N/A|Am78
-2021-2RC1|3.1.0RC1|3.0.1RC1|3.0.0<br>(Note 1)|3.1.0RC1|3.1.0RC1|3.1.0RC1|3.0.1RC1|1.0.0RC1|Am79 + Am80
-
-Note 1: TT-AvData opted in [a meeting](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-April-30-and-2021-May-3) to validate IWXXM changes that the proposed implementation in accordance to Amendment 79 to Annex 3 was not mature enough for publication.
+2021-2RC2|3.1.0RC2|3.0.1RC2|4.0.0RC2|3.1.0RC2|3.1.0RC2|3.1.0RC2|3.0.1RC2|1.0.0RC2|Am79 + Am80
