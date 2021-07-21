@@ -4,5 +4,5 @@ Readers are reminded that the requests indicated on this page may be incomplete 
 
 ## Studied Cases
 
-* [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/IA-2019_01) (First created on 20 May 2019)
-* [SWxA](https://github.com/wmo-im/iwxxm/wiki/IA-2020_01) (First created on 20 Apr 2020)
+* [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/RA-2019_01) (First created on 20 May 2019)
+* [SWxA](https://github.com/wmo-im/iwxxm/wiki/RA-2020_01) (First created on 20 Apr 2020)
