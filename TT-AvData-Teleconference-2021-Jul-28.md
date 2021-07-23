@@ -5,7 +5,7 @@
 1. Modelling of IWXXM:
    * Current (legacy/product-centric) and upcoming (object/data-centric) approaches
    * Importance in separating information and presentation/rendering requirements in regulatory documents
-2. Amendment 81 as approved in METP/5
+2. Proposed Amendment 81 to Annex 3 as approved in METP/5
    * Perceived (information) requirements by the team
       * Reference: [Requirement analysis for the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
    * Stakeholder/modeller's consensus on meeting the requirements with the object-based approach
