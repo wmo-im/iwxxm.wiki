@@ -1,7 +1,7 @@
 ## Details
 2021-July-28, 11:00-12:30 UTC, Webex
 
-## Topics of interest
+## Topic of interest
 1. Modelling of IWXXM:
    * Current (legacy/product-centric) and upcoming (object/data-centric) approaches
    * Importance in separating information and presentation/rendering requirements in regulatory documents
