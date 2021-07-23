@@ -10,6 +10,9 @@
       * [Requirement analysis for the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
    * Stakeholder/modeller's consensus on meeting the requirements with the object-based approach
       * A possible IWXXM model design for Am81
+3. Future collaboration
+   * Necessity to establish a need to come back for a design review and frequency
+   * Whether approval by METP is a good starting point for model development
 
 ## Highlights of the discussion
 
