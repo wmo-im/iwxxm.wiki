@@ -1,0 +1,21 @@
+## Details
+2021-July-28, 11:00-12:30 UTC, Webex
+
+## Topics of interest
+1. Modelling of IWXXM:
+   * Current (legacy/product-centric) and upcoming (object/data-centric) approaches
+   * Importance in separating information and presentation/rendering requirements in regulatory documents
+2. Amendment 81 as approved in METP/5
+   * Perceived (information) requirements by the team
+   * Enriching descriptions to phenomena in the object-based approach
+
+## Highlights of the discussion
+
+## Attendees  
+* Paula Acethorp
+* Karen Shelton
+* Bill Maynard
+* Karen Shorey
+* Larry Burch
+* Mark Oberfield
+* BL Choy
