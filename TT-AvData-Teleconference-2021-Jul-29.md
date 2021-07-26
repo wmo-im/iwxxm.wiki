@@ -19,7 +19,7 @@
 * A Class Diagram showing inter-relationships among entities (institutions, deliverables, activities, etc.) can be found [here](https://user-images.githubusercontent.com/30064374/122701655-4c23e600-d280-11eb-936a-440ed73808e2.png). It it interesting to note that the focus on the new generation of WG-MIE (and also other groups) activities has shifted to the development of the future information model for use with SWIM
 
 ### Outcome of the stakeholder discussion on 28 Jul 2021 ###
-* See https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-28#highlights-of-the-discussion
+* See summary [here](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-28#highlights-of-the-discussion)
 
 ### Action plan
 * TBI after discussion
