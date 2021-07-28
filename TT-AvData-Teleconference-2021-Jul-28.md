@@ -4,7 +4,7 @@
 2021-July-28, 11:00-12:30 UTC, Webex
 
 ## Topic of interest
-1. Modelling of IWXXM ([Presentation](https://github.com/blchoy/iwxxm-testbedOne/files/6876772/A.discussion.with.stakeholders.on.IWXXM.model.development.pptx)):
+1. Modelling of IWXXM ([Presentation (Revised)](https://github.com/wmo-im/iwxxm/files/6891416/A.discussion.with.stakeholders.on.IWXXM.model.development-rev.pptx)):
    * Current (legacy/product-centric) and upcoming (object/data-centric) approaches
    * Importance in separating information and presentation/rendering requirements in regulatory documents
 2. Proposed Amendment 81 to Annex 3 as approved in METP/5
