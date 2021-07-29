@@ -32,10 +32,15 @@ Timeline:
 ~ April 2023: ICAO approval
 ~ FT 2023-2: WMO approval
 
-(Mark) expressed concern about communication during the public consultation (from WMO) period. Who does an external partner reach out to? (Anna) the former members of the google group are included on the WMO email group: tt-avdata@groups.wmo.int and anyone can email it. The managers of the group will have to approve the email if they are not on the list yet. (Mark) I'd like to have an open forum, like we used to have with the Google group. (Choy) I created a Wiki page for IWXXM. 
+(Mark) expressed concern about communication during the public consultation (from WMO) period. Who does an external partner reach out to? (Anna) the former members of the google group are included on the WMO email group: tt-avdata@groups.wmo.int and anyone can email it or join. The managers of the group will have to approve the email if they are not on the list yet. (Mark) I'd like to have an open forum, like we used to have with the Google group. (Choy) I also created a Wikipedia page for IWXXM. (Jan) also update the wikipedia page. It's a first location for many people to go to. 
+
 
 ### Action plan
 * TBI after discussion
+
+
+### Next Meeting
+Oct 15, 2021 1pm CET
 
 ## Attendees  
 * BL Choy
