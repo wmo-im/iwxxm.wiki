@@ -2,7 +2,7 @@
 2021-July-29, 11:00-12:30 UTC, Microsoft Teams
 
 ## Agenda
-1. Review outcome of ICAO METP/5 involving TT-AvData
+1. Review outcome of ICAO METP/5 involving TT-AvData and stakeholder discussion
    * [Requirement analysis of the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
 1. Discuss follow up actions and determine an action plan
 
