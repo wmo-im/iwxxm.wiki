@@ -9,7 +9,7 @@
    * Importance in separating information and presentation/rendering requirements in regulatory documents
 2. Proposed Amendment 81 to Annex 3 as approved in METP/5
    * Perceived (information) requirements by the team
-      * [Requirement analysis for the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
+      * [Requirement analysis of the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
    * Stakeholder/modeller's consensus on meeting the requirements with the object-based approach
       * A possible IWXXM model design for Am81
 3. Future collaboration
