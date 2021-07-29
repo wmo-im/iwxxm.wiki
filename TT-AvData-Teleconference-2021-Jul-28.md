@@ -22,7 +22,6 @@
 
 ## Attendees  
 * Paula Acethorp
-* Karen Shelton
 * Bill Maynard
 * Karen Shorey
 * Larry Burch
