@@ -22,7 +22,6 @@
 ### Outcome of the stakeholder discussion on 28 Jul 2021 ###
 * See summary [here](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-28#highlights-of-the-discussion)
 - (Choy) tried to convince them to work with information model instead of TAC templates. There are 5 major changes introduced by ICAO Amd81. 
-- Choy provided an overview of the changes summarised here: https://github.com/wmo-im/iwxxm/wiki/RA-2021_01
 
 ### Development of Amd81
 Mark Oberfield will be working on this development. He will work in EA and post to GitHub for review for team. Choy can focus on code management and schema management (with collaboration with Mark). 
