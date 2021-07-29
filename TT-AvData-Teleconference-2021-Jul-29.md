@@ -3,7 +3,7 @@
 
 ## Agenda
 1. Review outcome of ICAO METP/5 involving TT-AvData
-   * [Requirement analysis for the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
+   * [Requirement analysis of the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
 1. Discuss follow up actions and determine an action plan
 
 ##  Minutes (predicted)   
