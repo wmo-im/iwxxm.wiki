@@ -17,6 +17,8 @@
    * Whether approval by METP is a good starting point for model development
 
 ## Highlights of the discussion
+1. Quantitative Volcanic Ash (QVA) is a new information requirement in Amendment 81 which is missing from the requirement analysis.  For this piece of new information it will only be distributed in IWXXM format.  Choy will add this back afterwards.
+2. To facilitate further understanding of the modelling process, TT-AvData will come back to Paula et al with a first draft of the information model on VONA.  The focus will be on (a) mapping of TAC elements into properties of the objects identified and also the collective, (b) need to unfold content in a TAC element into separate properties, and (c) a thought process on possible use of identified objects in other reports like VAA and VA SIGMET to test whether the objects are suitably described.
 
 ## Attendees  
 * Paula Acethorp
