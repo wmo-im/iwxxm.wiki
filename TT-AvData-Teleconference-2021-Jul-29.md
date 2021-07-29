@@ -30,11 +30,11 @@
 * Mark Oberfield
 * Dirk Zinkhan
 * Anna Milan
-* Xiaoxia Chen
-* Enrico Fucile
 * Ján Körösi
-* Dmitry Moryakov
-* Yann Génin
-* Stephanie Wigniolle
 
 ### Apologies
+* Xiaoxia Chen
+* Enrico Fucile
+* Yann Génin
+* Stephanie Wigniolle
+* Dmitry Moryakov
