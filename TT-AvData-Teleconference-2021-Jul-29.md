@@ -6,7 +6,7 @@
    * [Requirement analysis of the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
 1. Discuss follow up actions and determine an action plan
 
-##  Minutes (predicted)   
+##  Minutes (draft)   
 
 ### Outcome of ICAO METP/5 involving TT-AvData
 * Proposed Amendment 81 to ICAO Annex 3
@@ -21,25 +21,24 @@
 
 ### Outcome of the stakeholder discussion on 28 Jul 2021 ###
 * See summary [here](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-28#highlights-of-the-discussion)
-- (Choy) tried to convince them to work with information model instead of TAC templates. There are 5 major changes introduced by ICAO Amd81. 
+- (Choy) tried to convince them to make available new information inline with the object model instead of the flat structured TAC templates. As they are not quite familiar with the object model the team will present a first draft of the information model on VONA and QVA and engage a mutual learning interaction with them. 
 
 ### Development of Amd81
-Mark Oberfield will be working on this development. He will work in EA and post to GitHub for review for team. Choy can focus on code management and schema management (with collaboration with Mark). 
+Mark Oberfield will be leading on this development. He will work in EA and post to GitHub for review for team. Choy can focus on code management and schema management (with collaboration with Mark). 
 
 Timeline: 
-~ April 2022: State consultation / IWXXM Public Consultation
-~ April 2023: ICAO approval
-~ FT 2023-2: WMO approval
+   | Date/period | Milestone |
+   | --- | --- |
+   | April 2022 | ICAO Annex 3 State consultation / IWXXM Public Consultation |
+   | April 2023 | ICAO Annex 3 approval |
+   | June 2023 | Submission of FT 2023-2 |
+   | Nov 2023 | ICAO Annex 3 applicable. FT 2023-2 approval + effective |
 
-(Mark) expressed concern about communication during the public consultation (from WMO) period. Who does an external partner reach out to? (Anna) the former members of the google group are included on the WMO email group: tt-avdata@groups.wmo.int and anyone can email it or join. The managers of the group will have to approve the email if they are not on the list yet. (Mark) I'd like to have an open forum, like we used to have with the Google group. (Choy) I also created a Wikipedia page for IWXXM. (Jan) also update the wikipedia page. It's a first location for many people to go to. 
-
-
-### Action plan
-* TBI after discussion
-
+- (Anna) enquired whether there could be any need to approve/publish IWXXM in between now and FT 2023-2.  (Choy) mentioned that unless an emergency fix is needed there should not be any.  
+- (Mark) expressed concern about communication during the IWXXM public consultation period. Who does an external partner reach out to? (Anna) the former members of the google group are included on the WMO email group: tt-avdata@groups.wmo.int and anyone can email it or join. The managers of the group will have to approve the email if they are not on the list yet. There is an archive of the discussions but only those who have joined can access. (Mark) would like to have an open forum, like we used to have with the Google group. (Choy) is actively maintaining the Wikipedia page for IWXXM.  He agreed with Anna that and it is unreliable in the sense that it can be edited by anybody, and therefore cannot replace the team's page on WMO community website. (Jan) also update wikipedia pages. It's a first location for many people to go to. (Choy and Anna) will work on a simple page for the WMO community website so that it can be the official portal of the team and IWXXM.
 
 ### Next Meeting
-Oct 15, 2021 1pm CET
+Oct 15, 2021 11 UTC
 
 ## Attendees  
 * BL Choy
