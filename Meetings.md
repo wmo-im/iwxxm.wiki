@@ -2,7 +2,7 @@ This page contains draft agendas and notes of meetings for team members' comment
 
 *   [2021-Oct-15](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Oct-15) (Draft agenda)
 *   [2021-Jul-29](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-29) (Draft minutes for comment)
-*   [2021-Jul-28](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-28) A discussion with stakeholders on IWXXM model development.
+*   [2021-Jul-28](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-28) (A discussion with stakeholders on IWXXM model development)
 *   [2021-Jun-24](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jun-24) (Minutes finalized)
 *   [2021-Jun-3](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jun-3) (Minutes finalized)
 *   [2021-Apr-30 and 2021-May-3](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-April-30-and-2021-May-3) (Minutes finalized)
