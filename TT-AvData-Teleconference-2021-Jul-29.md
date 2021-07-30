@@ -27,7 +27,7 @@
 Mark Oberfield will be leading on this development. He will work in EA and post to GitHub for review for team. Choy can focus on code management and schema management (with collaboration with Mark). 
 
 Timeline: 
-   | Date/period | Milestone |
+   | Time | Milestone |
    | --- | --- |
    | April 2022 | ICAO Annex 3 State consultation / IWXXM Public Consultation |
    | April 2023 | ICAO Annex 3 approval |
