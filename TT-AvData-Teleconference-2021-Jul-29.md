@@ -17,6 +17,7 @@
    * Introduction of TAC and IWXXM forms of VONA (Volcano Observatory Notice to Aviation), requiring new WMO AHLs and new IWXXM schema. TAC will be developed first and they are expecting IWXXM to be developed from that.  
    * Consequential changes to VAA with the introduction of VONA
    * Introduction of QVA (Quantitative Volcanic Ash) forecast which is solely on IWXXM
+   * Refine the representation of SWA
 * WAFS' requirement for using alternative data formats, in addition to GRIB2, for the provision of gridded data on SWIM, perhaps NetCDF or GeoJSON. 
 * A Class Diagram showing inter-relationships among entities (institutions, deliverables, activities, etc.) can be found [here](https://user-images.githubusercontent.com/30064374/122701655-4c23e600-d280-11eb-936a-440ed73808e2.png). It it interesting to note that the focus on the new generation of WG-MIE (and also other groups) activities has shifted to the development of the future information model for use with SWIM, versus legacy version of IWXXM.
 
