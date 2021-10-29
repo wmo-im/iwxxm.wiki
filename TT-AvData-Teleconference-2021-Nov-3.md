@@ -1,5 +1,5 @@
 ## Details
-2021-November-3, 13:00-13:00 UTC, Microsoft Teams
+2021-November-3, 12:00-13:00 UTC, Microsoft Teams
 
 ## Agenda
 1. Review the outcome of FT 2021-2 and preparation for the publication of IWXXM 2021-2
