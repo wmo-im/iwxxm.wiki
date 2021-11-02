@@ -11,7 +11,7 @@
    * Creation of a team's webpage on WMO Community Website (Choy and Anna) ([#268](https://github.com/wmo-im/iwxxm/issues/268))
    * (When mature) Extensions to codelists and enumerations ([#245](https://github.com/wmo-im/iwxxm/issues/245) and [#256](https://github.com/wmo-im/iwxxm/issues/245))
 
-##  Minutes (Predicted)
+##  Minutes (Preview)
 ### Publication of IWXXM 2021-2
 1. IWXXM 2021-2 had been approved.  Anna will promulgate the decision through newsletter soon.
 2. Remaining works include:
