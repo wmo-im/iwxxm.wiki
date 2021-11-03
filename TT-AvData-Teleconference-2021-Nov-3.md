@@ -29,13 +29,14 @@
 ### Modified workflow for the development of IWXXM
 1. The advanced development of IWXXM based on consensus of proposed changes to Annex 3 in METP was welcomed by both ICAO (METP and WG-MIE) and WMO (SC-AVI).  The following is a general picture of IWXXM development.  (The possibility to delay applicability of Annex 3 so that there is ample time for operators to implement changes has yet to be discussed within ICAO.  This is, however, beyond the scope of TT-AvData):
 ![image](https://user-images.githubusercontent.com/30064374/139798069-9b228ed0-5652-4d72-a7c1-0704ef2a5d06.png)
-2. Secretariat and the team will document the workflow, together with sub-workflows like preparation for submission for approval, in due course to improve transparency of the development process.
+2. Secretariat and the team will document the workflow, together with sub-workflows like preparation for submission for approval, in due course to improve transparency of the development process. 
+
 ### Latest development of IWXXM for Amendment 81
 1. ICAO WG-MOG/WG-MISD is having a joint meeting (1-4 Nov 2021) and would be looking further into the QVA service after the discussion in METP/5.  An initial view of the service can be found [here](https://github.com/blchoy/iwxxm-testbedOne/files/7464832/METP.WG.MOG.16.IAVW.and.WG.MISD.VASD.8.PPT04.-.QVA.METP5.Annex.3.summary.pdf).
-2. [Mark's update]
+2. Mark is leveraging what Choy has done for SIGWeather for QVA advisory. Volc. Ash needs a new vocabulary. Figuring out the best approach for representing "Ash cloud", it is not in the codes registry 49-2/MeteorologicalFeature, can it be added...? 
 
 ## Next Meeting
-TBC
+8 December, 2021 12 UTC
 
 ## Attendees  
 * BL Choy
