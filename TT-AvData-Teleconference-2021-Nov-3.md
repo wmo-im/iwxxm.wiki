@@ -22,6 +22,9 @@
 
 ### Post IWXXM 2021-2 publication actions
 1. Volunteer(s) are sought to make possible separate management of IWXXM and packages.  It is targeted to make the solution available before implementation for changes associated with Amendment 81 by Mar 2022.
+  * https://github.com/wmo-im/iwxxm/issues/271
+
+
 ### Modified workflow for the development of IWXXM
 1. The advanced development of IWXXM based on consensus of proposed changes to Annex 3 in METP was welcomed by both ICAO (METP and WG-MIE) and WMO (SC-AVI).  The following is a general picture of IWXXM development.  (The possibility to delay applicability of Annex 3 so that there is ample time for operators to implement changes has yet to be discussed within ICAO.  This is, however, beyond the scope of TT-AvData):
 ![image](https://user-images.githubusercontent.com/30064374/139798069-9b228ed0-5652-4d72-a7c1-0704ef2a5d06.png)
