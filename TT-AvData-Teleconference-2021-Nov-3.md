@@ -11,9 +11,9 @@
    * Creation of a team's webpage on WMO Community Website (Choy and Anna) ([#268](https://github.com/wmo-im/iwxxm/issues/268))
    * (When mature) Extensions to codelists and enumerations ([#245](https://github.com/wmo-im/iwxxm/issues/245) and [#256](https://github.com/wmo-im/iwxxm/issues/245))
 
-##  Minutes (Preview)
+##  Minutes
 ### Publication of IWXXM 2021-2
-1. IWXXM 2021-2 had been approved.  Anna will promulgate the decision through newsletter soon.
+1. IWXXM 2021-2 had been approved.  Anna will announce the decision through newsletter soon. 
 2. Remaining works include:
    * Choy will remove "RC2" in both the model and schemas and submit to the FT2021-2 branch for final checking.  If everything goes fine Anna will merge this into the master branch and create a tag for the version.
    * Choy will work on a CI script to convert the CSV files of the code lists into either TTL or RDF files for posting onto the test registry before moving to the operational one.  He will confirm with Mark Hedley on the best output format of the script, taking into account other teams are creating TTLs while we need RDFs for publication of release candidates for testing.
