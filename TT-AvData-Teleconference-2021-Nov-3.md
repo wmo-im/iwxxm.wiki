@@ -36,10 +36,9 @@ TBC
 * BL Choy
 * Mark Oberfield
 * Dirk Zinkhan
-* Anna Milan
 * Ján Körösi
-* Xiaoxia Chen
-* Enrico Fucile
 * Yann Génin
-* Stephanie Wigniolle
 * Dmitry Moryakov
+* Anna Milan
+
+
