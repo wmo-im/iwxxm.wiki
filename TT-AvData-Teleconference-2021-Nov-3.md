@@ -16,7 +16,7 @@
 1. IWXXM 2021-2 had been approved.  Anna will announce the decision through newsletter soon. 
 2. Remaining works include:
    * Choy will remove "RC2" in both the model and schemas and submit to the FT2021-2 branch for final checking.  If everything goes fine Anna will merge this into the master branch and create a tag for the version.
-   * Choy will work on a CI script to convert the CSV files of the code lists into either TTL or RDF files for posting onto the test registry before moving to the operational one.  He will confirm with Mark Hedley on the best output format of the script, taking into account other teams are creating TTLs while we need RDFs for publication of release candidates for testing.
+   * Choy will work on a CI script to convert the CSV files of the code lists into either TTL or RDF files for posting onto the test registry before moving to the operational one.  He will confirm with Mark Hedley on the best output format of the script, taking into account other teams are creating TTLs while we need RDFs for publication of release candidates for testing. RDF files contain the structure of the registry. Determined that we will generate the TTL files and then download the RDF files from the codes registry. 
    * The above has to be completed well before 15 Nov 2021.
    * Volunteer(s) are sought to update the examples under wmo-im/iwxxm-translation.
 ### Post IWXXM 2021-2 publication actions
