@@ -26,7 +26,8 @@
 ![image](https://user-images.githubusercontent.com/30064374/139798069-9b228ed0-5652-4d72-a7c1-0704ef2a5d06.png)
 2. Secretariat and the team will document the workflow, together with sub-workflows like preparation for submission for approval, in due course to improve transparency of the development process.
 ### Latest development of IWXXM for Amendment 81
-TBI
+1. ICAO WG-MOG/WG-MISD is having a joint meeting (1-4 Nov 2021) and would be looking further into the QVA service after the discussion in METP/5.  An initial view of the service can be found [here](https://github.com/blchoy/iwxxm-testbedOne/files/7464832/METP.WG.MOG.16.IAVW.and.WG.MISD.VASD.8.PPT04.-.QVA.METP5.Annex.3.summary.pdf).
+2. [Mark's update]
 
 ## Next Meeting
 TBC
