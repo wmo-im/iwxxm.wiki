@@ -20,8 +20,8 @@
    * The above has to be completed well before 15 Nov 2021.
    * Volunteer(s) are sought to update the examples under wmo-im/iwxxm-translation.
       * Note, that this is not necessary for publication by 15 Nov. 
-      * **Mark, Jan and Dmitry** can work on some examples. AirMet, SIGMET and some of the other recent changes are needed, including nil examples. Jan noted that they are really useful from a developer's perspective. 
-      * Choy recapped that one of the original intentions for having the repository was to create a test suite for developers to demonstrate conformance of their systems to the standard. 
+      * **Mark, Jan and Dmitry** can work on some examples. AirMet, SIGMET and some of the other recent changes are needed, including nil examples. 
+      * Jan noted that they are really useful from a developer's perspective. Choy recapped that one of the original intentions for having the repository was to create a test suite for developers to demonstrate conformance of their systems to the standard. 
       * Choy further indicated that it may suffice to just copy interesting real-life TAC and IWXXM reports without touching up to save time. Thinking along this line it may be sensible to reach out to **Greg and Stephanie** to invite contributors for such examples. 
 
 ### Post IWXXM 2021-2 publication actions
