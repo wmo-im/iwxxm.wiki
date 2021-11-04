@@ -6,7 +6,7 @@
    * [Requirement analysis of the proposed Am81 to Annex 3](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01)
 1. Discuss follow up actions and determine an action plan
 
-##  Minutes (draft)   
+##  Minutes 
 
 ### Outcome of ICAO METP/5 involving TT-AvData
 * Proposed Amendment 81 to ICAO Annex 3
