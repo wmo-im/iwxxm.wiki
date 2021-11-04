@@ -1,6 +1,9 @@
 __NOTOC__
 The intention of this page is to record consolidated plans and activities with regard to development of IWXXM.  Readers should note that items on this page may change from time to time.  Furthermore, items and milestones indicated do not imply commitments by the development team.  Always refer to the release notes for detailed and more accurate description of features of individual version of IWXXM.
 
+=== IWXXM 2021-2 ===
+(To be published on 15 Nov 2021)
+
 === IWXXM 2021-2RC2 ===
 (Published in Jul 2021)
 
