@@ -38,7 +38,7 @@
 1. ICAO WG-MOG/WG-MISD is having a joint meeting (1-4 Nov 2021) and would be looking further into the QVA service after the discussion in METP/5.  An initial view of the service can be found [here](https://github.com/blchoy/iwxxm-testbedOne/files/7464832/METP.WG.MOG.16.IAVW.and.WG.MISD.VASD.8.PPT04.-.QVA.METP5.Annex.3.summary.pdf).
 2. Mark showed his initial work based on WxObject on QVA.
    * Following the previously agreed workflow, **Mark** will create a new issue and post his design for further discussion.
-   * Apart from the design the code list [49-2/MeteorologicalFeature](https://github.com/wmo-im/iwxxm-codelists/blob/FT2021-2RC2/CSV/49-2/MeteorologicalFeature.csv) will also need to be revised to include new vocabularies for QVA and other features to be created for Amendment 81.  Choy indicated that while the change could be as simple as adding a new entry like "Ash cloud", as this code table will be used for the rest of the life of the WeObject concept we may want to see if there are any principles in making changes to this table.  We will continue this discussion under the issue.
+   * Apart from the design the code list [49-2/MeteorologicalFeature](https://github.com/wmo-im/iwxxm-codelists/blob/FT2021-2RC2/CSV/49-2/MeteorologicalFeature.csv) will also need to be revised to include new vocabularies for QVA and other features to be created for Amendment 81.  Choy indicated that while the change could be as simple as adding a new entry like "Ash cloud", as this code table will be used for the rest of the life of the WxObject concept we may want to see if there are any principles in making changes to this table.  We will continue this discussion under the issue.
 
 ## Next Meeting
 2021-December-8, 12:00-13:30 UTC, Microsoft Teams
