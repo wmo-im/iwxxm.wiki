@@ -11,7 +11,7 @@
    * Creation of a team's webpage on WMO Community Website (Choy and Anna) ([#268](https://github.com/wmo-im/iwxxm/issues/268))
    * (When mature) Extensions to codelists and enumerations ([#245](https://github.com/wmo-im/iwxxm/issues/245) and [#256](https://github.com/wmo-im/iwxxm/issues/245))
 
-##  Minutes
+##  Minutes (Draft)
 ### Publication of IWXXM 2021-2
 1. IWXXM 2021-2 had been approved.  Anna will announce the decision through newsletter soon. 
 2. Remaining works include:
@@ -37,8 +37,14 @@
 ### Latest development of IWXXM for Amendment 81
 1. ICAO WG-MOG/WG-MISD is having a joint meeting (1-4 Nov 2021) and would be looking further into the QVA service after the discussion in METP/5.  An initial view of the service can be found [here](https://github.com/blchoy/iwxxm-testbedOne/files/7464832/METP.WG.MOG.16.IAVW.and.WG.MISD.VASD.8.PPT04.-.QVA.METP5.Annex.3.summary.pdf).
 2. Mark showed his initial work based on WxObject on QVA.
-   * Following the previously agreed workflow, **Mark** will create a new issue and post his design for further discussion.
+   * Following the previously agreed workflow , **Mark** will create a new issue based on the template in [#269](https://github.com/wmo-im/iwxxm/issues/269) and post his design for further discussion.
    * Apart from the design the code list [49-2/MeteorologicalFeature](https://github.com/wmo-im/iwxxm-codelists/blob/FT2021-2RC2/CSV/49-2/MeteorologicalFeature.csv) will also need to be revised to include new vocabularies for QVA and other features to be created for Amendment 81.  Choy indicated that while the change could be as simple as adding a new entry like "Ash cloud", as this code table will be used for the rest of the life of the WxObject concept we may want to see if there are any principles in making changes to this table.  We will continue this discussion under the issue.
+
+### AOB
+1. Mark enquired if there will be a place to show links to State extensions.
+   * Anna indicated that at this point, there were no plans to publish the extensions through WMO.
+   * Choy mentioned that there were discussions in METP/5 on the possibility to set up a centralized repository for State extensions.  However, it is unlikely for it to happen in near terms.
+![image](https://user-images.githubusercontent.com/30064374/140248656-b2772c33-2aa9-40de-b421-157cf9872908.png)
 
 ## Next Meeting
 2021-December-8, 12:00-13:30 UTC, Microsoft Teams
