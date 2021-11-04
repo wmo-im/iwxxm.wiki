@@ -8,7 +8,7 @@
    * Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
    * Updating workflow of the team (Secretariat and team)
 
-##  Minutes (Draft)
+##  Minutes
 TBI
 
 ## Next Meeting
