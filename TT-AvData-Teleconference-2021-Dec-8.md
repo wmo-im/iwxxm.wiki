@@ -4,7 +4,8 @@
 ## Agenda
 1. XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
 2. Review the progress of IWXXM development for Amendment 81 (Mark)
-5. (Time permits) Review the progress of other activities:
+3. AIXM-IWXXM coordination meeting (9 Dec 2021)
+4. (Time permits) Review the progress of other activities:
    * Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
    * Updating workflow of the team (Secretariat and team)
 
