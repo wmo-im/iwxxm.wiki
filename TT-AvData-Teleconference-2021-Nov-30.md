@@ -1,5 +1,5 @@
 ## Details
-2021-November-30, 13:00-14:00 UTC, Microsoft Teams
+2021-November-30, 13:00-15:00 UTC, Microsoft Teams
 
 ## Agenda
 1. Welcome and tour de table
