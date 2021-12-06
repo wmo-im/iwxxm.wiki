@@ -2,8 +2,14 @@
 2021-December-9, 13:30-14:30 UTC, Microsoft Teams
 
 ## Agenda
-1. DPS guidance
+1. Preparation of Data Product Specifications for MET information
+   * Similar works in other aviation domains, including the draft AIS Manual Part IV - Digital Data Sets
+   * WG-MIE activity with similar context - Activity 2.11: Meta-data Requirements for Describing MET Information
+   * (Related WG-MIE activity - Activity 3.11: Information Requirements in ICAO Annex 3)
 2. IWXXM reference to AIXM
+   * AIXM WX profile namespace issue ([#199](https://github.com/wmo-im/iwxxm/issues/199))
+   * AIXM PropertyType issue ([#94](https://github.com/wmo-im/iwxxm/issues/94))
+   * Issues on referencing AIXM geometric features and types - to be or not to be ([#100](https://github.com/wmo-im/iwxxm/issues/100#issuecomment-410724528))
  
 ## Presentation
 TBI
@@ -15,4 +21,4 @@ TBI
 * Eduard Porosnicu
 * Brian Murphy
 * BL Choy
-* [Other TT-AvData members are welcomed]
+* [Other TT-AvData members are most welcomed]
