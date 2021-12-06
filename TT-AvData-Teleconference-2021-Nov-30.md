@@ -17,7 +17,7 @@
 
 ## Take away (TT-AvData)
 1. AIRM version 1.1.0 covering IWXXM 3.0 will be published in Q1 2022, and expected to be endorsed by IMP by Q3 2022.
-2. Change Request (CR) involving IWXXM 2021-2 will have to put onto the work plan by Q3 2022.  Tentatively be approved by the AIRM CCB before publishing by Q1 2023, and endorsed by IMP by Q3 2023.
+2. Change Request (CR) involving IWXXM 2021-2 will have to put onto the work plan by Q3 2022.  Tentatively be approved by the AIRM CCB before publishing by Q1 2023, and endorsed by IMP by Q3 2023.  This will be coordinated by Choy and Dirk in WG-MIE.
 3. The time taken from CR to IMP endorsement may tie in with the 12-18 months AIRAC cycles as mentioned in the [proposed revision to workflow](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Nov-3#modified-workflow-for-the-development-of-iwxxm) so that the related Annex 3/PANS-MET requirements and IWXXM schemas can become applicable together with the completion of AIRAC.  This will be raised for further discussion in WG-MIE.
 
 ## Attendees  
