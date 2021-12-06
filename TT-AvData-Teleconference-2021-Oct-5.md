@@ -22,6 +22,6 @@
 ## Attendees  
 * Sam van der Stricht, AIRM CCB Chairman
 * Yi Xiong, AIRM CCB Secretary
-* BL Choy
-* Dirk Zinkhan
+* BL Choy, ICAO METP WG-MIE representative
+* Dirk Zinkhan, ICAO METP WG-MIE representative
 
