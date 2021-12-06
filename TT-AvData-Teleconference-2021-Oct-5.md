@@ -11,7 +11,7 @@
 1. [AIRM Briefing to MET Community](https://github.com/wmo-im/iwxxm/files/7662024/2021-10-05.AIRM.Briefing.to.MET.Community.pptx), by representatives of AIRM CCB
 2. [AIRM-IWXXMCoordination Discussion](https://github.com/wmo-im/iwxxm/files/7661997/AIRM_Discussion_20211005-final.pptx), by representatives of ICAO METP WG-MIE
 
-## Take away
+## Take away (TT-AvData)
 1. AIRM is a place for promulgation of semantics of individual domain, instead of a tool for top-down enforcement of ATM semantics for other domains to follow.
 2. Alignment of semantics and conceptual and logical model designs with be conducted through AIRM CCB and institutional liaison.
 3. Changes to AIRM shall be made through Change Requests (CRs) for discussion and approval by the AIRM CCB before publishing.
