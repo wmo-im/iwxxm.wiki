@@ -9,7 +9,7 @@
 2. IWXXM reference to AIXM
    * AIXM WX profile namespace issue ([#199](https://github.com/wmo-im/iwxxm/issues/199))
    * AIXM PropertyType issue ([#94](https://github.com/wmo-im/iwxxm/issues/94))
-   * Issues on referencing AIXM geometric features and types - to be or not to be ([#100](https://github.com/wmo-im/iwxxm/issues/100#issuecomment-410724528))
+   * Issues on referencing AIXM geometric features and types ([#100](https://github.com/wmo-im/iwxxm/issues/100#issuecomment-410724528))
  
 ## Presentation
 TBI
