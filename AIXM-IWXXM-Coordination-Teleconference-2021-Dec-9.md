@@ -7,12 +7,12 @@
    * WG-MIE activity with similar context - Activity 2.11: Meta-data Requirements for Describing MET Information
    * (Related WG-MIE activity - Activity 3.11: Information Requirements in ICAO Annex 3)
 2. IWXXM reference to AIXM
-   * AIXM WX profile namespace issue ([#199](https://github.com/wmo-im/iwxxm/issues/199))
-   * AIXM PropertyType issue ([#94](https://github.com/wmo-im/iwxxm/issues/94))
    * Issues on referencing AIXM geometric features and types ([#100](https://github.com/wmo-im/iwxxm/issues/100#issuecomment-410724528))
+   * AIXM PropertyType issue ([#94](https://github.com/wmo-im/iwxxm/issues/94))
+   * AIXM WX profile namespace issue ([#199](https://github.com/wmo-im/iwxxm/issues/199))
  
 ## Presentation
-TBI
+[AIXM-IWXXM Coordination Teleconference](https://github.com/wmo-im/iwxxm/files/7671071/AIXM-IWXXM.Coordination.Teleconference.pptx)
 
 ## Take away (on Agenda Item 1) and follow up (on Agenda Item 2)
 TBI
