@@ -14,7 +14,7 @@
 ## Presentation
 TBI
 
-## Take away (TT-AvData)
+## Take away (on Agenda Item 1) and follow up (on Agenda Item 2)
 TBI
 
 ## Attendees  
