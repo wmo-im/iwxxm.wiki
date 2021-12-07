@@ -18,7 +18,7 @@ TBI
 TBI
 
 ## Attendees  
-* Eduard Porosnicu
-* Brian Murphy
+* Eduard Porosnicu, AIXM CCB Secretary
+* Brian Murphy, AIXM CCB Co-chair
 * BL Choy
 * [Other TT-AvData members are most welcomed]
