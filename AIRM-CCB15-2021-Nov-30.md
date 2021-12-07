@@ -13,7 +13,7 @@
 9. AOB
  
 ## Presentation
-1. [AIRM CCB#15](https://github.com/wmo-im/iwxxm/files/7662453/2021_11_30_AIRM.CCB.15.pptx), by AIRM CCB Secretariat
+1. [AIRM CCB#15](https://github.com/wmo-im/iwxxm/files/7662453/2021_11_30_AIRM.CCB.15.pptx), by AIRM CCB Secretary
 
 ## Take away (TT-AvData)
 1. AIRM version 1.1.0 covering IWXXM 3.0 will be published in Q1 2022, and expected to be endorsed by IMP by Q3 2022.
