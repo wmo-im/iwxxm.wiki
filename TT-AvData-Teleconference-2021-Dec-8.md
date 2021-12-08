@@ -13,22 +13,26 @@
 
 ## Minutes
 
-*   Choy notes that he posted minutes from AIRM meetings for team's awareness.
-*   Jan has not had time to focus on Issue #271
-*   Dirk noted that Amendment 81 may be delayed until Nov 2023.
-*   The team discussed options for Mark to show his progress with the team on the development for Amd81. He will proceed by posting examples/samples to the relevant GitHub issue.
-*   Choy invited team members to join the AIXM meeting on Dec 9, because the team will be discussing MET specification requirements and presented the powerpoint of the different issues that will be discussed.
-*   Dmitry would like to understand the https migration -- see issue for next steps. https://github.com/wmo-im/iwxxm/issues/216
+*   Choy mentioned that minutes of AIRM CCB meetings were made available for team's awareness.
+*   Jan had yet to work on Issue #271
+*   Dirk learnt that Amendment 81 could be delayed not only for one but two years; ongoing discussions could be the reason for not issuing an ICAO State Letter announcing the delay
+*   Mark indicated that he would be making available his work on QVA for discussion before end of this year
+*   The team discussed options for Mark to show his progress with the team. He would raise a GitHub issue and post whatever he want to elaborate his work
+*   Choy invited team members to join the meeting with AIM/AIXM folks on Dec 9
+    *   Dirk and Dmitry would like to join
+    *   The discussion would cover (1) Data Product Specifications for MET information and (2) Issues on IWXXM referencing AIXM
+        *   Dmitry would like to add [#216](https://github.com/wmo-im/iwxxm/issues/216)
+        *   Mark would like to raise the question for UoM not making reference to [UCUM](https://ucum.org/ucum.html)
 *   Development of new examples has not started yet.
 *   Workflow updates (Anna)
     *   General workflow for all teams: [https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance](https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance)
-    *   No development of a workflow more specific to iwxxm. Some fo this depends on the how the schema may be re-organized and some of this depends on the timeline for Amd81.
-*   There was a discussion about developing test examples before publication of the next schema. Noting that this is different from the final examples for demonstrating certain capabilities.
-*   Dirk mentioned that are missing codes for certain types of weather, e.g. there is nothing to describe "freezing rain with snow (?)"
+    *   No development of a workflow more specific to IWXXM. Some of this depends on the how the schema may be re-organized and some of this depends on the timeline for Amd81.
+*   There was a discussion about providing test samples to showcase changed and new features during publication of release candidates and finalized version to help developers confirm their implementation. Noting that this was different from the examples included with the schemas which was intended for portraying instances for different use cases.  Choy mentioned that the team may not have enough resources to provide such test suites but we could probably save the test instances used to validate schema changes during development for this purpose.  He invited Mark to try this during development of IWXXM for QVA
+*   Dirk mentioned that there were missing codes for certain combinations of weather phenomena like freezing rain with snow.  Choy mentioned that the code list http://codes.wmo.int/306/4678 contains a list of reasonable combinations of weather elements in WMO No.306 Vol 1 code table 4678 created by a group of MET experts back in the time of IWXXM version 1.  [Post meeting note: Choy found [an e-mail from Greg](https://github.com/wmo-im/iwxxm/files/7678037/RE_.FMI.s.IWXXM.problem.with.combined.precipitation.codes.pdf) indicating that an action should be taken by WMO Secretariat/TT-AvData to raise the issue at WG-MIE.]
 
 ## Next Meeting
 
-Feb 9, 2022 12h UTC
+Feb 9, 2022 12UTC
 
 ## Attendees
 
