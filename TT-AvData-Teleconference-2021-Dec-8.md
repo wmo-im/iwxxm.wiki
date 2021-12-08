@@ -23,12 +23,12 @@
 *   Workflow updates (Anna)
     *   General workflow for all teams: [https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance](https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance)
     *   No development of a workflow more specific to iwxxm. Some fo this depends on the how the schema may be re-organized and some of this depends on the timeline for Amd81.
-*   There was a discussion about developing test examples before publication of the next schema. Noting that this is different from the final examples for demonstrating certain capabilities. 
+*   There was a discussion about developing test examples before publication of the next schema. Noting that this is different from the final examples for demonstrating certain capabilities.
 *   Dirk mentioned that are missing codes for certain types of weather, e.g. there is nothing to describe "freezing rain with snow (?)"
 
 ## Next Meeting
 
-TBI
+Feb 9, 2022 12h UTC
 
 ## Attendees
 
@@ -39,3 +39,4 @@ TBI
 *   Yann Génin
 *   Dmitry Moryakov
 *   Anna Milan
+*   Dave Berry
