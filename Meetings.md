@@ -3,7 +3,7 @@ This page contains draft agendas and notes of meetings for team members' comment
 *   [2021-Dec-9](https://github.com/wmo-im/iwxxm/wiki/AIXM-IWXXM-Coordination-Teleconference-2021-Dec-9): AIXM-IWXXM coordination teleconference (Draft agenda)
 *   [2021-Dec-8](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Dec-8): TT-AvData teleconference (Draft agenda)
 *   [2021-Nov-30](https://github.com/wmo-im/iwxxm/wiki/AIRM-CCB15-2021-Nov-30): AIRM CCB15 teleconference (Meeting materials)
-*   [2021-Nov-3](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Nov-3): TT-AvData teleconference (Draft minutes for comment)
+*   [2021-Nov-3](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Nov-3): TT-AvData teleconference (Minutes finalized)
 *   [2021-Oct-5](https://github.com/wmo-im/iwxxm/wiki/AIRM-CCB-MET-Community-Coordination-Teleconference-2021-Oct-5): AIRM CCB - MET community coordination teleconference (Meeting materials)
 *   [2021-Jul-29](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Jul-29): TT-AvData teleconference (Minutes finalized)
 *   [2021-Jul-28](https://github.com/wmo-im/iwxxm/wiki/A-discussion-with-stakeholders-on-IWXXM-model-development-2021-Jul-28): A discussion with stakeholders on IWXXM model development (Minutes finalized)
