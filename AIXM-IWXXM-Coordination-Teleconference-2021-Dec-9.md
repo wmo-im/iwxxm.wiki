@@ -10,6 +10,8 @@
    * Issues on referencing AIXM geometric features and types ([#100](https://github.com/wmo-im/iwxxm/issues/100#issuecomment-410724528))
    * AIXM PropertyType issue ([#94](https://github.com/wmo-im/iwxxm/issues/94))
    * AIXM WX profile namespace issue ([#199](https://github.com/wmo-im/iwxxm/issues/199))
+   * Getting schemas via HTTPS ([#216](https://github.com/wmo-im/iwxxm/issues/216))
+   * AIXM way of specifying UoM instead of adopting [UCUM](https://ucum.org/ucum.html)
  
 ## Presentation
 [AIXM-IWXXM Coordination Teleconference](https://github.com/wmo-im/iwxxm/files/7671071/AIXM-IWXXM.Coordination.Teleconference.pptx)
