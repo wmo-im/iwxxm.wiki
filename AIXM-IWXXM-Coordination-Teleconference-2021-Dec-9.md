@@ -36,7 +36,7 @@
       * Partly historic and partly closer to downstream usage (e.g. charts, etc.) which reduces the need for translation
       * AIXM folks have checked their UoMs against UCUM and found that they are consistent with each other
       * For IWXXM as it is difficult to guess how the UoM is presented (e.g. Kt, Knot, etc.) the use of a standard representation may be more beneficial
-      * Since the AIXM part may have different UoM representation that the rest in an IWXXM instance, care should be taken in data consumption but that should not be a huge problem
+      * Since the AIXM part may have different UoM representation than the rest in an IWXXM instance, care should be taken in data consumption but that should not be a huge problem
    * Getting schemas via HTTPS
       * All shared the same view that local copies of schemas should be used for operational systems; online use of schemas should be discouraged
       * Having said that, it is still interested to know why a HTTP to HTTPS redirection in SAXON is causing trouble for online validation
