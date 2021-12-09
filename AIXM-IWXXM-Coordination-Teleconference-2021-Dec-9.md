@@ -10,8 +10,8 @@
    * Issues on referencing AIXM geometric features and types ([#100](https://github.com/wmo-im/iwxxm/issues/100#issuecomment-410724528))
    * AIXM PropertyType issue ([#94](https://github.com/wmo-im/iwxxm/issues/94))
    * AIXM WX profile namespace issue ([#199](https://github.com/wmo-im/iwxxm/issues/199))
-   * Getting schemas via HTTPS ([#216](https://github.com/wmo-im/iwxxm/issues/216))
    * AIXM way of specifying UoM instead of adopting [UCUM](https://ucum.org/ucum.html)
+   * Getting schemas via HTTPS ([#216](https://github.com/wmo-im/iwxxm/issues/216))
  
 ## Presentation
 [AIXM-IWXXM Coordination Teleconference](https://github.com/wmo-im/iwxxm/files/7671071/AIXM-IWXXM.Coordination.Teleconference.pptx)
@@ -32,14 +32,14 @@
    * AIXM WX profile namespace issue
       * This is a historical mistake made by IWXXM; the imported AIXM WX profile should not be assigned with the same namespace as the full AIXM schema in IWXXM.
       * Looking at the scarcity of AIXM features used in IWXXM there is still a value of re-introduction of AIXM WX profile in future versions of IWXXM
-   * Getting schemas via HTTPS
-      * All shared the same view that local copies of schemas should be used for operational systems; online use of schemas should be discouraged
-      * Having said that, it is still interested to know why a HTTP to HTTPS redirection in SAXON is causing trouble for online validation
    * AIXM way of specifying UoM instead of adopting UCUM
       * Partly historic and partly closer to downstream usage (e.g. charts, etc.) which reduces the need for translation
       * AIXM folks have checked their UoMs against UCUM and found that they are consistent with each other
       * For IWXXM as it is difficult to guess how the UoM is presented (e.g. Kt, Knot, etc.) the use of a standard representation may be more beneficial
       * Since the AIXM part may have different UoM representation that the rest in an IWXXM instance, care should be taken in data consumption but that should not be a huge problem
+   * Getting schemas via HTTPS
+      * All shared the same view that local copies of schemas should be used for operational systems; online use of schemas should be discouraged
+      * Having said that, it is still interested to know why a HTTP to HTTPS redirection in SAXON is causing trouble for online validation
 
 ## Attendees  
 * Eduard Porosnicu, AIXM CCB Secretary
