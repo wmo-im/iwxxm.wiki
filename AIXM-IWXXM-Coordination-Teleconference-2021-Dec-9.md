@@ -39,7 +39,7 @@
       * Since the AIXM part may have different UoM representation than the rest in an IWXXM instance, care should be taken in data consumption but that should not be a huge problem
    * Getting schemas via HTTPS
       * All shared the same view that local copies of schemas should be used for operational systems; online use of schemas should be discouraged
-      * Having said that, it is still interested to know why a HTTP to HTTPS redirection in SAXON is causing trouble for online validation
+      * Having said that, it is still interested to know why a HTTP to HTTPS redirection in SAXON is causing trouble for online validation and how to get around.
 
 ## Attendees  
 * Eduard Porosnicu, AIXM CCB Secretary
