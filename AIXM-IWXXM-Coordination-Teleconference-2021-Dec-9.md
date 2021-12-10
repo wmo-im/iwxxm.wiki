@@ -44,6 +44,7 @@
 ## Attendees  
 * Eduard Porosnicu, AIXM CCB Secretary
 * Brian Murphy, AIXM CCB Co-chair
+* Scott Wilson, ATM Information Modeller
 * Dirk Zinkhan
 * Dmitry Moryakov
 * BL Choy
