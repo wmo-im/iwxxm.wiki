@@ -1,7 +1,7 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
 
 *   [2022-Feb-9](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2022-Feb-9): TT-AvData teleconference (Draft agenda)
-*   [2022-Jan-26](https://github.com/wmo-im/iwxxm/wiki/QVA-Design-Review-Teleconference-2022-Jan-26): QVA design review teleconference (Draft agenda)
+*   [2022-Jan-26](https://github.com/wmo-im/iwxxm/wiki/QVA-Design-Review-Teleconference-2022-Jan-26): QVA design review teleconference (Draft minutes for comment)
 *   [2021-Dec-9](https://github.com/wmo-im/iwxxm/wiki/AIXM-IWXXM-Coordination-Teleconference-2021-Dec-9): AIXM-IWXXM coordination teleconference (Meeting materials)
 *   [2021-Dec-8](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2021-Dec-8): TT-AvData teleconference (Draft minutes for comment)
 *   [2021-Nov-30](https://github.com/wmo-im/iwxxm/wiki/AIRM-CCB15-2021-Nov-30): AIRM CCB15 teleconference (Meeting materials)
