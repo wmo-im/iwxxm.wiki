@@ -18,6 +18,7 @@
 6. The code list entries used to describe the thresholds shall be the numeric values of volcanic ash concentration instead of the verbose descriptions used in the sample instant. 
 7. Unique gml:identity (take WAFS SIGWX F/C as an example: `<gml:identifier codeSpace="http://wafs/sigwxfc">3ae2138f-12d8-4392-b4d7-7a2d2e2e55d8</gml:identifier>`) is used to identity individual QVA report and payloads it carries.  WG-MOG's advice is sought if they would also like to have similar categorization for QVA reports.
 8. It is understood that in the first phase of implementation an iso-surface would be described by a horizontal polygon representing the side wall and top and bottom elevations for the lids.  To prepare for the future WG-MOG's advice is sought whether the inclusion of additional polygons at intermediate elevations can improve the fidelity of the plume.
+9. [An issue](https://github.com/wmo-im/iwxxm-modelling/issues/20) has been raise to track the progress of development of the model.
 
 ### The milestones ###
 1. It is understood that the approval process of Amendment 81 to ICAO Annex 3 will be postponed for 1 year.
