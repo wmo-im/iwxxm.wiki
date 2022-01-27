@@ -22,7 +22,7 @@
 
 ### The milestones ###
 1. It is understood that the approval process of Amendment 81 to ICAO Annex 3 will be postponed for 1 year.
-2. That means IWXXM public consultation which is expected to carry out together with State consultation of proposed Amendment 81 can only be conducted in Apr 2024.
+2. That means IWXXM public consultation which is expected to carry out together with State consultation of proposed Amendment 81 can only be conducted in Apr 2023.
 3. Participants are of the view that there are values to expose the schemas during development, albeit it is also understood that software developers will not start their development work until both amendment to Annex 3 and new IWXXM version have been approved by ICAO and WMO respectively.
 4. To keep the momentum bi-monthly catch ups will be arranged.  The next catch up will be held in late Mar 2022.
 
