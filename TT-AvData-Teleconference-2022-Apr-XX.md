@@ -1,6 +1,6 @@
 ## Details
 
-2022-February-9, 12:00-13:30 UTC, Microsoft Teams
+2022-April-XX, 12:00-13:30 UTC, Microsoft Teams
 
 ## Agenda
 
