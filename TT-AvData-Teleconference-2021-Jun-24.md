@@ -7,7 +7,7 @@
 1. Action plan for FT submission
 1. ~~(If time permits) Discuss the refined workflow of the team and an overview of upcoming team activities after ICAO METP/5~~
 
-##  Minutes (draft)
+##  Minutes
 
 ### Outcome of the public consultation
 * There were no comments on the public consultation, except for one email to the old google email group and Mark responded.
