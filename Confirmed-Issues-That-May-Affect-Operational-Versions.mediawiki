@@ -1,7 +1,7 @@
 This page is created to document all confirmed issues which may affect operational use of <b>approved</b> versions of IWXXM.  We hope this will not only facilitate the management of the lifecycle of these issues but raised the awareness of IWXXM users with a view to minimize the impact of incidents that cannot be prevented.  One should note that these confirmed issues will only be addressed in subsequent versions of IWXXM, and for practical reasons we will not fix issues in superseded or going to be replaced versions.
 
 === IWXXM 2021-2 ===
-* SIGMET.SIGMETPosition-2 and SIGMET.SIGMETEvolvingCondition-5 in iwxxm.sch will be incorrectly triggered when a TC SIGMET is being encapsulated in a COLLECT construct ([https://github.com/wmo-im/iwxxm/issues/293 #293])
+* SIGMET.SIGMETPosition-2 and SIGMET.SIGMETEvolvingCondition-5 in iwxxm.sch will be incorrectly triggered when validating a TC SIGMET being encapsulated in a COLLECT construct ([https://github.com/wmo-im/iwxxm/issues/293 #293])
 * Representation of icing phenomenon is missing in the WAFS Significant Weather Forecast Package ([https://github.com/wmo-im/iwxxm/issues/294 #294])
 
 === IWXXM 3.0.0 ===
