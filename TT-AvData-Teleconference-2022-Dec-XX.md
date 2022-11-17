@@ -1,0 +1,45 @@
+## Details
+
+2022-Dec-XX, 12-14 or 14-16 UTC, Microsoft Teams
+
+## Agenda
+
+1.  Outcomes of WG-MIE/9
+    * Status of approval of Amendment 81
+    * Promulgation of news on IWXXM to ICAO stakeholders especially those of the PIRGs
+    * Proposed discontinuation on the use of COLLECT construct to aggregate METAR and TAF reports (but requires extension to the WMO Abbreviated Header to accommodate the exchange of individual reports over AFS)
+    * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (frozen with the Manual on GTS (WMO No.386))
+2.  Work plan for 2022 to 2024
+    * Submission for FT-2023-1 (Early Jan 2023)
+    * Public consultation on changes to IWXXM involving Amendment 81 (During State consultation of proposed changes in Amendment 81 between Jan and Jun 2023)
+    * Submission for FT-2024-1 on changes to IWXXM involving Amendment 81 (Early Jan 2024)
+3.  Discussion and approval to the submission for FT-2023-1
+    * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
+    * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
+4.  Discussion on the work involved in the preparation for public consultation
+    * Development of IWXXM reports for VONA and QVA
+    * Public consultation period
+5.  Outstanding work of previous meetings
+    * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
+    * Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
+6.  Date of next meeting
+    * Required to review changes to IWXXM involving Amendment 81 before public consultation
+
+## Minutes
+
+TBI
+
+## Next Meeting
+
+TBI
+
+## Attendees
+
+*   BL Choy
+*   Mark Oberfield
+*   Dirk Zinkhan
+*   Ján Körösi
+*   Yann Génin
+*   Dmitry Moryakov
+*   Anna Milan
+*   Dave Berry
