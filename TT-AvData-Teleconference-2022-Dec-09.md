@@ -1,6 +1,6 @@
 ## Details
 
-2022-Dec-XX, 12-14 or 14-16 UTC, Microsoft Teams
+2022-Dec-09, 12-14 or 14-16 UTC, Microsoft Teams
 
 ## Agenda
 
