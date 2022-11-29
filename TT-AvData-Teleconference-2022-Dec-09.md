@@ -4,6 +4,7 @@
 
 ## Agenda
 0. Welcome, review agenda, WMO secretariat updates
+    * Project boards: https://github.com/wmo-im/CCT/projects?type=classic
     * https://github.com/wmo-im/iwxxm/issues/268
 1.  Outcomes of WG-MIE/9
     * Status of approval of Amendment 81
