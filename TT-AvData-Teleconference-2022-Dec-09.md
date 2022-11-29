@@ -3,7 +3,7 @@
 2022-Dec-09, 12-14 or 14-16 UTC, Microsoft Teams
 
 ## Agenda
-0. Welcome, review agenda, secretariat updates
+0. Welcome, review agenda, WMO secretariat updates
     * https://github.com/wmo-im/iwxxm/issues/268
 1.  Outcomes of WG-MIE/9
     * Status of approval of Amendment 81
