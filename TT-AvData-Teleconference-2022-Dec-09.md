@@ -13,7 +13,7 @@
     * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (frozen with the Manual on GTS (WMO No.386))
 2.  Work plan for 2022 to 2024
     * Submission for FT-2023-1 (Early Jan 2023)
-    * Public consultation on changes to IWXXM involved in Amendment 81 (During State consultation of proposed changes in Amendment 81 between Jan and Jun 2023)
+    * Public consultation on changes to IWXXM involved in Amendment 81 (Probably in May, during State consultation of proposed changes in Amendment 81 between Jan and Jun 2023 and depending on status of FT2023-1)
     * Submission for FT-2024-1 on changes to IWXXM involved in Amendment 81 (Early Jan 2024)
 3.  Discussion and approval to the submission for FT-2023-1
     * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
