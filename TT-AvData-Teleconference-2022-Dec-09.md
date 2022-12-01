@@ -20,7 +20,8 @@
     * Status of approval of Amendment 81
     * Promulgation of news on IWXXM to ICAO stakeholders especially those of the PIRGs
     * Proposed discontinuation on the use of COLLECT construct to aggregate METAR and TAF reports (but requires extension to the WMO Abbreviated Header to accommodate the exchange of individual reports over AFS)
-    * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (frozen with the Manual on GTS (WMO No.386))
+    * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (after the the Manual on GTS (WMO-No. 386) is frozen in 2024)
+    * WIS2/SWIM interoperability study
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19)
     * Discussion on the work involved in the preparation for public consultation
       * Development of IWXXM reports for VONA and QVA
