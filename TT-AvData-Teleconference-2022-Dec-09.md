@@ -3,28 +3,32 @@
 2022-Dec-09, 12-14 or 14-16 UTC, Microsoft Teams
 
 ## Agenda
-0. Welcome, review agenda, WMO secretariat updates
+1. Welcome, 
+1. Review agenda
+1. WMO secretariat updates (Anna)
     * Project boards: https://github.com/wmo-im/CCT/projects?type=classic
+    * Issue templates
     * https://github.com/wmo-im/iwxxm/issues/268
+1.  Work plan for 2022 to 2024 (Choy)
+    * Submission for FT-2023-1 (Early Jan 2023)
+    * Public consultation on changes to IWXXM involved in Amendment 81 (Probably in May, during State consultation of proposed changes in Amendment 81 between Jan and Jun 2023 and depending on status of FT2023-1)
+    * Submission for FT-2024-1 on changes to IWXXM involved in Amendment 81 (Early Jan 2024)
+1.  Discussion and approval to the submission for FT-2023-1
+    * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
+    * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
 1.  Outcomes of WG-MIE/9
     * Status of approval of Amendment 81
     * Promulgation of news on IWXXM to ICAO stakeholders especially those of the PIRGs
     * Proposed discontinuation on the use of COLLECT construct to aggregate METAR and TAF reports (but requires extension to the WMO Abbreviated Header to accommodate the exchange of individual reports over AFS)
     * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (frozen with the Manual on GTS (WMO No.386))
-2.  Work plan for 2022 to 2024
-    * Submission for FT-2023-1 (Early Jan 2023)
-    * Public consultation on changes to IWXXM involved in Amendment 81 (Probably in May, during State consultation of proposed changes in Amendment 81 between Jan and Jun 2023 and depending on status of FT2023-1)
-    * Submission for FT-2024-1 on changes to IWXXM involved in Amendment 81 (Early Jan 2024)
-3.  Discussion and approval to the submission for FT-2023-1
-    * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
-    * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
-4.  Discussion on the work involved in the preparation for public consultation
-    * Development of IWXXM reports for VONA and QVA
-    * Public consultation period
-5.  Outstanding work of previous meetings
+1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19)
+    ** Discussion on the work involved in the preparation for public consultation
+      * Development of IWXXM reports for VONA and QVA
+      * Public consultation period
+1.  Outstanding work of previous meetings
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
-6.  Date of next meeting (and indication of forthcoming meetings)
+1.  Date of next meeting (and indication of forthcoming meetings)
     * Review and approve changes to IWXXM involved in Amendment 81 before public consultation (Jan/Feb 2023?)
     * (TBC) Welcome new team members, introduction of experimental IWXXM-SX to demonstrate the use of WxObject for other MET information (e.g. aerodrome observation) (Mar/Apr 2023?)
     * (TBC) Review of responses from public consultation (Jun/Jul 2023?)
