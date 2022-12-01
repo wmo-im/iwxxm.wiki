@@ -3,7 +3,7 @@
 2022-Dec-09, 12-14 or 14-16 UTC, Microsoft Teams
 
 ## Agenda
-1. Welcome, 
+1. Welcome
 1. Review agenda
 1. WMO secretariat updates (Anna)
     * Project boards: https://github.com/wmo-im/CCT/projects?type=classic
@@ -22,12 +22,14 @@
     * Proposed discontinuation on the use of COLLECT construct to aggregate METAR and TAF reports (but requires extension to the WMO Abbreviated Header to accommodate the exchange of individual reports over AFS)
     * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (frozen with the Manual on GTS (WMO No.386))
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19)
-    ** Discussion on the work involved in the preparation for public consultation
+    * Discussion on the work involved in the preparation for public consultation
       * Development of IWXXM reports for VONA and QVA
       * Public consultation period
 1.  Outstanding work of previous meetings
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
+1. Review outstanding issues with no milestones
+    * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 1.  Date of next meeting (and indication of forthcoming meetings)
     * Review and approve changes to IWXXM involved in Amendment 81 before public consultation (Jan/Feb 2023?)
     * (TBC) Welcome new team members, introduction of experimental IWXXM-SX to demonstrate the use of WxObject for other MET information (e.g. aerodrome observation) (Mar/Apr 2023?)
