@@ -25,6 +25,9 @@
     * SIGMET 4.0.1
     * add versioning for schematrons? No, because RDF files are not versioned either
     * add examples? - No, examples are included in directory with new releases
+1.  Date of next meeting 
+    * Start reviewing changes to IWXXM involved in Amendment 81 in January 2023.
+    * Will have a separate on-boarding meeting when new members are selected. 
 
 ## Not discussed
 1.  Outcomes of WG-MIE/9
