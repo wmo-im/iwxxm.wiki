@@ -11,7 +11,7 @@
     *   Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
     *   Updating workflow of the team (Secretariat and team)
 
-## Minutes (Draft)
+## Minutes
 
 *   Choy mentioned that minutes of AIRM CCB meetings were made available for team's awareness.
 *   Jan had yet to work on Issue #271
