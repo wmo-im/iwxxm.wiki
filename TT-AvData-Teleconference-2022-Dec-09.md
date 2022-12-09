@@ -14,7 +14,7 @@
     * Submission for FT-2023-1 (Early Jan 2023)
     * Public consultation on changes to IWXXM involved in Amendment 81 (Probably in May, during State consultation of proposed changes in Amendment 81 between Jan and Jun 2023 and depending on status of FT2023-1)
     * Submission for FT-2024-1 on changes to IWXXM involved in Amendment 81 (Early Jan 2024)
-1.  Discussion and approval to the submission for FT-2023-1
+1.  Discussion and approval to the submission for FT-2023-1.  See PRs for [schemas](https://github.com/wmo-im/iwxxm/issues/293) and [model](https://github.com/wmo-im/iwxxm/issues/293) for details
     * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
     * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
 1.  Outcomes of WG-MIE/9
