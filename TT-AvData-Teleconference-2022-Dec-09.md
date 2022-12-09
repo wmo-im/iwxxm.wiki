@@ -58,7 +58,7 @@
 1.  Date of next meeting (and indication of forthcoming meetings)
     * Review and approve changes to IWXXM involved in Amendment 81 before public consultation (May/June of 2023)
     * (TBC) Welcome new team members, introduction of experimental IWXXM-SX to demonstrate the use of WxObject for other MET information (e.g. aerodrome observation) (Mar/Apr 2023?)
-    * (TBC) Review of responses from public consultation (Jun/Jul 2023?)
+    * (TBC) Review of responses from public consultation (Oct/Nov 2023?)
     * (TBC) Review and approve changes to IWXXM involved in Amendment 81 for FT2024-1 (Dec 2023 the latest)
 
 ## Next Meeting
