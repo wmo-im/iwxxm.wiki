@@ -18,7 +18,9 @@
     * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
     * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
 1. Versioning of FT2023-1 release (Anna)
-   IWXXM 2023-1, 
+    * IWXXM 2023-1
+    * WAFS SIGWX F/C: 1.0.1
+    * add versioning for schemas and examples??
 1.  Outcomes of WG-MIE/9
     * Status of approval of Amendment 81
     * Promulgation of news on IWXXM to ICAO stakeholders especially those of the PIRGs
