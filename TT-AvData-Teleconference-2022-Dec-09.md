@@ -25,6 +25,8 @@
     * SIGMET 4.0.1
     * add versioning for schematrons? No, because RDF files are not versioned either
     * add examples? - No, examples are included in directory with new releases
+
+## Not discussed
 1.  Outcomes of WG-MIE/9
     * Status of approval of Amendment 81
     * Promulgation of news on IWXXM to ICAO stakeholders especially those of the PIRGs
@@ -46,13 +48,8 @@
     * (TBC) Review of responses from public consultation (Jun/Jul 2023?)
     * (TBC) Review and approve changes to IWXXM involved in Amendment 81 for FT2024-1 (Dec 2023 the latest)
 
-## Minutes
-
-TBI
-
 ## Next Meeting
-
-TBI
+* 30 January 2023 13-15h UTC
 
 ## Attendees
 
