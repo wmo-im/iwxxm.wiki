@@ -8,7 +8,7 @@
 1. WMO secretariat updates (Anna)
     * Circular letter for nominations of new team members open until 9 Jan 2024
     * New WMO Community page for IWXXM: https://github.com/wmo-im/iwxxm/issues/268
-    * Project boards: https://github.com/wmo-im/CCT/projects?type=classic
+    * Project boards: https://github.com/wmo-im/iwxxm/projects?type=classic
     * Issue templates
 1.  Work plan for 2022 to 2024 (Choy)
     * Submission for FT-2023-1 (Early Jan 2023)
