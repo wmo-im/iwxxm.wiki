@@ -12,7 +12,7 @@
     * Issue templates
 1.  Work plan for 2022 to 2024 (Choy)
     * Submission for FT2023-1 (Early Jan 2023)
-    * Public consultation on changes to IWXXM involved in Amendment 81 (Probably in May for one or two months, during State consultation of proposed changes in Amendment 81 between Jan and Jun 2023 and depending on status of FT2023-1)
+    * Public consultation on changes to IWXXM involved in Amendment 81 (Probably in May for at least two months, during State consultation of proposed changes in Amendment 81 between Jan and Jun 2023 and depending on status of FT2023-1)
     * Submission for FT2024-1 on changes to IWXXM involved in Amendment 81 (Early Jan 2024)
 1.  Discussion and approval to the submission for FT-2023-1.  See PRs for [schemas](https://github.com/wmo-im/iwxxm/issues/293) and [model](https://github.com/wmo-im/iwxxm/issues/293) for details
     * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
