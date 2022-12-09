@@ -2,7 +2,7 @@
 
 2022-Dec-09, 12-14 or 14-16 UTC, Microsoft Teams
 
-## Agenda/Minutes
+## Agenda/Minutes (Draft)
 1. Welcome
 1. Review agenda
 1. WMO secretariat updates (Anna)
