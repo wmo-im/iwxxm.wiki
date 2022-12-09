@@ -17,6 +17,7 @@
 1.  Discussion and approval to the submission for FT-2023-1.  See PRs for [schemas](https://github.com/wmo-im/iwxxm/issues/293) and [model](https://github.com/wmo-im/iwxxm/issues/293) for details
     * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
     * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
+    * update GML in XML examples
 1. Versioning of FT2023-1 release (Anna)
     * IWXXM 2023-1
     * WAFS SIGWX F/C: 1.0.1
