@@ -18,7 +18,7 @@
     * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
     * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
     * update GML in XML examples (issue to be registered)
-    * Choy will 
+    * Choy will email icing examples
 1. Versioning of FT2023-1 release (Anna)
     * IWXXM 2023-1
     * WAFS SIGWX F/C: 1.1.0
