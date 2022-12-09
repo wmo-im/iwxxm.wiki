@@ -12,6 +12,7 @@
         * Could be the place to hold official indication on the appropriate IWXXM version to be used with each Amendment where ICAO documents can point to.
         * Could also include links to relevant ICAO documents
     * Project boards: https://github.com/wmo-im/iwxxm/projects?type=classic
+        * Recapped the historical reason for having separate repositories for model and schemas. While there are no particular reasons to separate right now due to the close relationship between logical and physical models, in long term there is still a wish to generate multiple physical models (e.g. XML and JSON schemas) using a single UML model. It is suggested to keep existing arrangement.
     * Issue templates
 1.  Work plan for 2022 to 2024 (Choy)
     * Submission for FT2023-1 (Early Jan 2023)
