@@ -5,7 +5,7 @@
 ## Agenda/Minutes (Draft)
 1. Welcome
 1. Review agenda
-1. WMO secretariat updates (Anna)
+1. WMO Secretariat updates (Anna)
     * Circular letter for nominations of new team members open until 9 Jan 2024
         * There were several nominations.  Considerations will be made after closing. 
     * New WMO Community page for IWXXM: https://github.com/wmo-im/iwxxm/issues/268
@@ -37,7 +37,7 @@
 1.  Next meeting(s)
     * Start reviewing changes to IWXXM involved in Amendment 81 in January 2023.
     * Will have a separate on-boarding meeting when new members are selected. 
-    * Choy facilitate the Secretariat to consider holding a face-to-face meeting in 2023.
+    * Choy facilitates the Secretariat to consider holding a face-to-face meeting in 2023.
 
 ## Not discussed
 1.  Outcomes of WG-MIE/9
