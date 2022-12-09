@@ -7,7 +7,10 @@
 1. Review agenda
 1. WMO secretariat updates (Anna)
     * Circular letter for nominations of new team members open until 9 Jan 2024
+        * There were several nominations.  Considerations will be made after closing. 
     * New WMO Community page for IWXXM: https://github.com/wmo-im/iwxxm/issues/268
+        * Could be the place to hold official indication on the appropriate IWXXM version to be used with each Amendment where ICAO documents can point to.
+        * Could also include links to relevant ICAO documents
     * Project boards: https://github.com/wmo-im/iwxxm/projects?type=classic
     * Issue templates
 1.  Work plan for 2022 to 2024 (Choy)
@@ -15,19 +18,26 @@
     * Public consultation on changes to IWXXM involved in Amendment 81 (from May to September to commence during State consultation of proposed changes in Amendment 81 between Jan and Jun 2023 and depending on status of FT2023-1)
     * Submission for FT2024-1 on changes to IWXXM involved in Amendment 81 (Early Jan 2024)
 1.  Discussion and approval to the submission for FT-2023-1.  See PRs for [schemas](https://github.com/wmo-im/iwxxm/issues/293) and [model](https://github.com/wmo-im/iwxxm/issues/293) for details
-    * Bugs ([#293](https://github.com/wmo-im/iwxxm/issues/293))
+    * Bugs and improvements to SIGMET ([#293](https://github.com/wmo-im/iwxxm/issues/293)).
+        * Choy invited Jan to test whether their validator fires with the sample in #293.
+        * Jan to raise if there is any further improvements to add. Preliminary discussion suggested that the cases involved may only need a change of documentation but not the schema/schematron.
     * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
-    * update GML in XML examples (issue to be registered)
-    * Choy will email icing examples
+        * Choy to share a full set of WAFS SIGWX F/C samples with team members.
+    * Updates to XML examples which PRs have already merged into master
+        * Mark to register all PRs involved in one issue for tracking.
+        * Anna to look into the wordings in [pull_request_template.md](https://github.com/wmo-im/iwxxm/blob/master/pull_request_template.md) to let one know he/she has to raise an issue to facilitate tracking before raising a PR
+    * With regard to the PRs raised by Choy
+        * Choy to see if some of the less involving folders (e.g. html) could be masked in a PR to improve readability
 1. Versioning of FT2023-1 release (Anna)
-    * IWXXM 2023-1
+    * IWXXM: 2023-1 (Namespace: http://icao.int/iwxxm/2023-1)
     * WAFS SIGWX F/C: 1.1.0
-    * SIGMET 4.0.1
-    * add versioning for schematrons? No, because RDF files are not versioned either
-    * add examples? - No, examples are included in directory with new releases
-1.  Date of next meeting 
+    * SIGMET: 4.0.1
+    * Add versioning for iwxxm.sch? Yes and no, but this also relates to the versioning of the contents (i.e. code lists) contained in RDF files.  Suggest to raise an issue to track the review of the "current time" approach for reporting and encoding/decoding which is awful for historic messages.
+    * Add examples? - No, examples are included in directory with new releases
+1.  Next meeting(s)
     * Start reviewing changes to IWXXM involved in Amendment 81 in January 2023.
     * Will have a separate on-boarding meeting when new members are selected. 
+    * Choy facilitate the Secretariat to consider holding a face-to-face meeting in 2023.
 
 ## Not discussed
 1.  Outcomes of WG-MIE/9
@@ -43,7 +53,7 @@
 1.  Outstanding work of previous meetings
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
-1. Review outstanding issues with no milestones
+1.  Review outstanding issues with no milestones
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 1.  Date of next meeting (and indication of forthcoming meetings)
     * Review and approve changes to IWXXM involved in Amendment 81 before public consultation (May/June of 2023)
