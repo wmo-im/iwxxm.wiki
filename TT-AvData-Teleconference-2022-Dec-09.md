@@ -21,7 +21,7 @@
 1.  Discussion and approval to the submission for FT-2023-1.  See PRs for [schemas](https://github.com/wmo-im/iwxxm/issues/293) and [model](https://github.com/wmo-im/iwxxm/issues/293) for details
     * Bugs and improvements to SIGMET ([#293](https://github.com/wmo-im/iwxxm/issues/293)).
         * Choy invited Jan to test whether their validator fires with the sample in #293.
-        * Jan to raise if there is any further improvements to add. Preliminary discussion suggested that the cases involved may only need a change of documentation but not the schema/schematron.
+        * Jan to raise if there is any further improvements to add. Preliminary discussion suggested that the cases involved may only need a change of documentation but not the schema/schematron to limit "out-of-expectation" representations.
     * The missing representation for icing phenomenon in the WAFS SIGWX F/C ([#294](https://github.com/wmo-im/iwxxm/issues/294))
         * Choy to share a full set of WAFS SIGWX F/C samples with team members.
     * Updates to XML examples which PRs have already merged into master
