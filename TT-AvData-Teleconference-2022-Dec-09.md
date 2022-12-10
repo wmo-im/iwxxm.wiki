@@ -33,7 +33,7 @@
     * IWXXM: 2023-1 (Namespace: http://icao.int/iwxxm/2023-1)
     * WAFS SIGWX F/C: 1.1.0
     * SIGMET: 4.0.1
-    * Add versioning for iwxxm.sch? Yes and no, but this also relates to the versioning of the contents (i.e. code lists) contained in RDF files referenced by iwxxm.sch.  Suggest to raise an issue to track the review of the "current time" approach for reporting and encoding/decoding which is awful for historic messages and States who have file a different to use previous version of IWXXM.
+    * Add versioning for iwxxm.sch? Yes and no, but this also relates to the versioning of the contents (i.e. code lists) contained in RDF files referenced by iwxxm.sch.  Suggest to raise an issue to track the review of the "current time" approach for reporting and encoding/decoding which is awful for historic messages and States who have "filed a difference" to use previous version of IWXXM.
     * Add examples? - No, examples are included in directory with new releases
 1.  Next meeting(s)
     * Start reviewing changes to IWXXM involved in Amendment 81 in January 2023.
