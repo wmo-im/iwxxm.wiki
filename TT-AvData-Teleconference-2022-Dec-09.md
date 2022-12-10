@@ -38,7 +38,7 @@
 1.  Next meeting(s)
     * Start reviewing changes to IWXXM involved in Amendment 81 in January 2023.
     * Will have a separate on-boarding meeting when new members are selected. 
-    * Choy facilitates the Secretariat to consider holding a face-to-face meeting in 2023.
+    * Choy facilitates the Secretariat to consider holding a face-to-face meeting in 2023 especially on the need to prepare ourselves to support development of the future Aerodrome Observations based on WxObject.
 
 ## Not discussed
 1.  Outcomes of WG-MIE/9
