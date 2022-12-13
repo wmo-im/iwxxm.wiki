@@ -17,7 +17,7 @@
 1.  Work plan for 2022 to 2024 (Choy)
     * Submission for FT2023-1 (Early Jan 2023)
     * Public consultation on changes to IWXXM involved in Amendment 81 (from May to September to commence during State consultation of proposed changes in Amendment 81 between Jan and Jun 2023 and depending on status of FT2023-1)
-    * Submission for FT2024-1 on changes to IWXXM involved in Amendment 81 (Early Jan 2024)
+    * Submission for FT2024-1 on changes to IWXXM involved in Amendment 81 (early Jan 2024) in case approval to Amendment 81 is received, or otherwise we will have to wait until FT2024-2 (early July 2024)
 1.  Discussion and approval to the submission for FT-2023-1.  See PRs for [schemas](https://github.com/wmo-im/iwxxm/issues/293) and [model](https://github.com/wmo-im/iwxxm/issues/293) for details
     * Bugs and improvements to SIGMET ([#293](https://github.com/wmo-im/iwxxm/issues/293)).
         * Choy invited Jan to test whether their validator fires with the sample in #293.
