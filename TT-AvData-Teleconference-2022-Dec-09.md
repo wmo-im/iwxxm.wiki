@@ -6,7 +6,7 @@
 1. Welcome
 1. Review agenda
 1. WMO Secretariat updates (Anna)
-    * Circular letter for nominations of new team members open until 9 Jan 2024
+    * Circular letter for nominations of new team members open until 9 Jan 2023
         * There were several nominations.  Considerations will be made after closing. 
     * New WMO Community page for IWXXM: https://github.com/wmo-im/iwxxm/issues/268
         * Could be the place to hold official indication on the appropriate IWXXM version to be used with each Amendment where ICAO documents can point to.
