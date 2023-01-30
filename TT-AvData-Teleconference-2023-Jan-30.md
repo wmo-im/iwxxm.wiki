@@ -22,6 +22,7 @@
     * Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry): This is considered to be an on-going job to be carried out during the publication of a new IWXXM version.
 1.  Review outstanding issues with no milestones (Anna)
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
+1.  Prepare documentation on GitHub workflow (Anna)
 1.  Date of next meeting (and indication of forthcoming events)
     * Review changes to IWXXM involved in Amendment 81 (20 Feb 2023)
     * (TBC) Welcome new team members. Conduct a workshop for new team members to introduce the team's work (Feb/Mar 2023)
@@ -32,6 +33,8 @@
 
 ## Actions
 - [ ] Choy will revise FT2023-1 candidate release this week
+- [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
+- [ ] Anna will prepare document on GitHub workflow
 
 ## Next Meeting
 20 February 2023, 13UTC
