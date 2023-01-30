@@ -32,7 +32,7 @@
 - [ ] Choy will revise FT2023-1 candidate release this week
 
 ## Next Meeting
-* (TBD)
+
 
 ## Attendees
 
