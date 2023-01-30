@@ -2,16 +2,16 @@
 
 2023-Jan-30, 13-15 UTC, Microsoft Teams
 
-## Agenda (Draft)
+## Agenda/Notes (Draft)
 1.  Welcome
 1.  Review agenda
 1.  Updates since last meeting (Team)
-    * (TBI)
+    * FT2023-1 is almost ready. Next steps: submit to NFPs for review and circulate on email list at the same time with guidance to contact the FP if there is something they disagree with. 
 1.  Outcomes of WG-MIE/9 (Choy)
-    * Status of approval of Amendment 81
-    * Promulgation of news on IWXXM to ICAO stakeholders especially those of the PIRGs
-    * Proposed discontinuation on the use of COLLECT construct to aggregate METAR and TAF reports (but requires extension to the WMO Abbreviated Header to accommodate the exchange of individual reports over AFS)
-    * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (after the the Manual on GTS (WMO-No. 386) is frozen in 2024)
+    * Status of approval of Amendment 81: waiting for ANC to approve these amendments before we can submit the changes for the fast-track procedure.
+    * Promulgation of news on IWXXM to ICAO stakeholders especially those of the PIRGs: we should have the plan in place by the time the FT2023-1 is released in May/June. 
+    * Proposed discontinuation on the use of COLLECT construct to aggregate METAR and TAF reports (but requires extension to the WMO Abbreviated Header to accommodate the exchange of individual reports over AFS): this applies to IWXXM 
+    * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (after the the Manual on GTS (WMO-No. 386) is frozen in 2024): New headers are needed for VONA and QVA in Amd 81.
     * WIS2/SWIM interoperability study
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) (Team)
     * Discussion on the work involved in the preparation for public consultation
