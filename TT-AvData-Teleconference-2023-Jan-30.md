@@ -15,7 +15,7 @@
     * WIS2/SWIM interoperability study: WIS2 pilot phase is occurring in 2023, but no progress yet on this task. The meeting was reminded that while we may be able to go over the hurdle for technical alignment, the one for data exchange policies may not be that easy (WMO: free exchange, ICAO: cost recovered).
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) (Team)
     * Discussion on the work involved in the preparation for public consultation
-      * Development of IWXXM reports for VONA and QVA: Further refinement will be made in consultation with WG-MOG especially on the re-factoring of TAC template elements of VONA.
+      * Development of IWXXM reports for VONA and QVA: Further refinements will be made in consultation with WG-MOG especially on the re-factoring of TAC template elements of VONA.
       * Public consultation period: To be started after completion of FT2023-1 and before end of proposed Annex 3 amendment in July.
 1.  Outstanding work of previous meetings (Team)
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan): Possible but need major change to the schemas (promoting each sub-package like METAR/SPECI to package level and use separate namespace + namespace abbreviation. Also need to revise the schematron rules too).  (Anna): Confirm with Enrico on the reason/need for doing so. Keep issue open for now since new team members may have a fresh view and new solution.
