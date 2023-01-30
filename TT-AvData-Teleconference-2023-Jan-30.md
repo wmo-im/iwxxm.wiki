@@ -12,7 +12,7 @@
     * Promulgation of news on IWXXM to ICAO stakeholders especially those of the PIRGs: we should have the plan in place by the time the FT2023-1 is released in May/June. 
     * Proposed discontinuation on the use of COLLECT construct to aggregate METAR and TAF reports (but requires extension to the WMO Abbreviated Header to accommodate the exchange of individual reports over AFS): this applies to IWXXM 
     * Management of WMO Abbreviated Headers required for the exchange of messages over AFS (after the the Manual on GTS (WMO-No. 386) is frozen in 2024): New headers are needed for VONA and QVA in Amd 81.
-    * WIS2/SWIM interoperability study
+    * WIS2/SWIM interoperability study: WIS2 pilot phase is occurring in 2023, but no progress yet on this task.
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) (Team)
     * Discussion on the work involved in the preparation for public consultation
       * Development of IWXXM reports for VONA and QVA
@@ -32,7 +32,7 @@
 - [ ] Choy will revise FT2023-1 candidate release this week
 
 ## Next Meeting
-
+20 February 2023, 13UTC
 
 ## Attendees
 
