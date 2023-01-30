@@ -18,7 +18,7 @@
       * Development of IWXXM reports for VONA and QVA
       * Public consultation period
 1.  Outstanding work of previous meetings (Team)
-    * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
+    * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan): keep issue open for now
     * Populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
 1.  Review outstanding issues with no milestones (Anna)
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
