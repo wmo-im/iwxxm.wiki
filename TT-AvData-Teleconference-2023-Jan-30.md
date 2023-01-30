@@ -28,6 +28,9 @@
     * (TBC) Review of responses from public consultation (Oct/Nov 2023?)
     * (TBC) Review and approve changes to IWXXM involved in Amendment 81 for FT2024-1 (Dec 2023 the latest)
 
+## Actions
+- [ ] Choy will revise FT2023-1 candidate release this week
+
 ## Next Meeting
 * (TBD)
 
@@ -38,5 +41,7 @@
 *   Dirk Zinkhan
 *   Ján Körösi
 *   Anna Milan
+
+Apologies: 
 *   Yann Génin
 *   Dmitry Moryakov
