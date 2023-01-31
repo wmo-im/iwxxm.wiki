@@ -25,3 +25,4 @@ TBI
 ## Attendees
 *   BL Choy
 *   Mark Oberfield
+*   Representatives of WG-MOG
