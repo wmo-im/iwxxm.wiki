@@ -33,7 +33,6 @@ TBI
 TBI
 
 ## Attendees
-
 *   BL Choy
 *   Mark Oberfield
 *   Dirk Zinkhan
