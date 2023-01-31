@@ -1,6 +1,6 @@
 ## Details
 
-2023-Feb-20, 13:00-14:30 UTC, Microsoft Teams
+2023-Feb-XX, XX-XX UTC, Microsoft Teams
 
 ## Agenda
 1.  Welcome
