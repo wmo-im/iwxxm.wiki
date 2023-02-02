@@ -2,8 +2,8 @@ The following table shows the versions of IWXXM and its individual packages (e.g
 
 IWXXM Version|METAR/SPECI|TAF|SIGMET|AIRMET|TCA|VAA|SWA|WAFS SIGWX F/C|Requirements
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-1.1.0|1.1.0|1.1.0|1.1.0|N/A|N/A|N/A|N/A|N/A|Am76
-2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|N/A|N/A|Am77
-3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|N/A|Am78
-2021-2|3.1.0|3.0.1|4.0.0|3.1.0|3.1.0|3.1.0|3.0.1|1.0.0|Am79 + Am80
+[1.1](http://schemas.wmo.int/iwxxm/1.1/)|1.1.0|1.1.0|1.1.0|N/A|N/A|N/A|N/A|N/A|Am76
+[2.1](http://schemas.wmo.int/iwxxm/2.1/)|2.1.1|2.1.1|2.1.1|2.1.1|2.1.1|2.1.1|N/A|N/A|Am77
+[3.0](http://schemas.wmo.int/iwxxm/3.0/)|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|N/A|Am78
+[2021-2](http://schemas.wmo.int/iwxxm/2021-2/)|3.1.0|3.0.1|4.0.0|3.1.0|3.1.0|3.1.0|3.0.1|1.0.0|Am79 + Am80
 2023-1<br>(To be submitted for FT approval)|3.1.0|3.0.1|4.0.1|3.1.0|3.1.0|3.1.0|3.0.1|1.1.0|Am79 + Am80
