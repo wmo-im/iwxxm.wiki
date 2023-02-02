@@ -6,3 +6,4 @@ IWXXM Version|METAR/SPECI|TAF|SIGMET|AIRMET|TCA|VAA|SWA|WAFS SIGWX F/C|Requireme
 2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|2.1.0|N/A|N/A|Am77
 3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|N/A|Am78
 2021-2|3.1.0|3.0.1|4.0.0|3.1.0|3.1.0|3.1.0|3.0.1|1.0.0|Am79 + Am80
+2023-1<br>(To be submitted<br>for FT approval)|3.1.0|3.0.1|4.0.1|3.1.0|3.1.0|3.1.0|3.0.1|1.1.0|Am79 + Am80
