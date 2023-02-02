@@ -29,7 +29,7 @@
     * Review and approve changes to IWXXM involved in Amendment 81 before public consultation (Apr/May 2023)
     * Conduct public consultation (June to July 2023)
     * Review of responses from public consultation (Aug to Nov 2023)
-    * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Deadline subject to the approval of Amendment 81 by ANC)
+    * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Tentatively Dec 2023.  Actual date subject to when Amendment 81 is approved by ANC and the difference between the approved and proposed versions)
 
 ## Actions
 - [ ] Choy will revise FT2023-1 candidate release this week
