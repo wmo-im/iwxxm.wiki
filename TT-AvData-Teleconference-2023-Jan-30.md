@@ -28,8 +28,8 @@
     * (TBC) Welcome new team members. Conduct a workshop for new team members to introduce the team's work (Feb/Mar 2023)
     * Review and approve changes to IWXXM involved in Amendment 81 before public consultation (Apr/May 2023)
     * Conduct public consultation on changes involved in Amendment 81 (June to July 2023)
-    * (TBC) Review of responses from public consultation (Oct/Nov 2023)
-    * (TBC) Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Dec 2023 the latest)
+    * Review of responses from public consultation (Oct/Nov 2023)
+    * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Dec 2023 the latest)
 
 ## Actions
 - [ ] Choy will revise FT2023-1 candidate release this week
