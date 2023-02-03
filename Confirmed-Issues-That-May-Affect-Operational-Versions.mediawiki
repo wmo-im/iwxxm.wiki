@@ -3,6 +3,7 @@ This page is created to document all confirmed issues which may affect operation
 === IWXXM 2021-2 ===
 * SIGMET.SIGMETPosition-2 and SIGMET.SIGMETEvolvingCondition-5 in iwxxm.sch will be incorrectly triggered when validating a TC SIGMET being encapsulated in a COLLECT construct ([https://github.com/wmo-im/iwxxm/issues/293 #293])
 * Representation of icing phenomenon is missing in the WAFS Significant Weather Forecast Package ([https://github.com/wmo-im/iwxxm/issues/294 #294])
+* The notes in the SIGMET and AIRMET schemas concerning iwxxm:directionOfMotion and iwxxm:speedOfMotion needs alignment with TAC-to-XML-Guidance.txt
 
 === IWXXM 3.0.0 ===
 * Rule COLLECT.MB1 in iwxxm.sch is overly restrictive ([https://github.com/wmo-im/iwxxm/issues/162 #162])
