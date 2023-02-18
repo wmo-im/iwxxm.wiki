@@ -6,4 +6,6 @@ Readers are reminded that the requests indicated on this page may be incomplete 
 
 * [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/RA-2019_01) (First created on 20 May 2019)
 * [SWxA](https://github.com/wmo-im/iwxxm/wiki/RA-2020_01) (First created on 20 Apr 2020)
-* [Annex 3 Am81](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01) (First created on 21 Jul 2021)
+* Annex 3 Am81
+   * [Proposals approved by METP](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01) (First created on 21 Jul 2021)
+   * [Proposals for State consultation](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01-rev1) (First created on 19 Feb 2023)
