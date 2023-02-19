@@ -10,7 +10,7 @@
     - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
     - [ ] Anna will prepare document on GitHub workflow
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the work involved in the preparation for public consultation(Team)
-    * Changes to IWXXM (VONA, QVA, SWA, etc.)
+    * Changes to IWXXM (VONA, QVA, SWA and VAA) - See [analysis](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01-rev1)
     * Creation of new WMO Abbreviated Headers for exchange of IWXXM VONA and QVA on ICAO AFS
     * Arrangements to distribute publication news on ICAO side
 1.  Outstanding work of previous meetings (Team)
