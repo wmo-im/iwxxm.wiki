@@ -6,7 +6,7 @@
 1.  Welcome
 1.  Review agenda
 1.  Updates since last meeting (Team)
-    - [X] Choy will revise FT2023-1 candidate release this week
+    - [X] Choy will revise FT2023-1 candidate release within the week of last meeting
     - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
     - [ ] Anna will prepare document on GitHub workflow
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the work involved in the preparation for public consultation(Team)
