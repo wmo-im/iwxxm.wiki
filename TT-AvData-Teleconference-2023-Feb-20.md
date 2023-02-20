@@ -30,6 +30,7 @@
  - Choy noted that there are two state letters
  - The team reviewed open actions 
  - Choy presented the status of VAA, VONA, SWA and QVA. 
+ - 
 
 
 
