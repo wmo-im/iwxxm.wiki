@@ -8,7 +8,7 @@
 1.  Updates since last meeting (Team)
     - [X] Choy will revise FT2023-1 candidate release within the week of last meeting
     - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
-    - [ ] Anna will prepare document on GitHub workflow
+    - [ ] Anna will prepare document on GitHub and development/approval workflows
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the work involved in the preparation for public consultation(Team)
     * Changes to IWXXM (VONA, QVA, SWA and VAA) - See [analysis](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01-rev1)
     * Creation of new WMO Abbreviated Headers for exchange of IWXXM VONA and QVA on ICAO AFS
@@ -24,6 +24,13 @@
     * Conduct public consultation (June to July 2023)
     * Review of responses from public consultation (Aug to Nov 2023)
     * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Tentatively Dec 2023.  Approval date subject to when Amendment 81 is approved by ANC and the difference between the approved and proposed versions of Annex 3/PANS-MET)
+
+
+## Notes
+ - Choy noted that there are two state letters
+ - The team reviewed open actions 
+ - The team reviewed the plan for Amd 81
+
 
 ## Actions
 TBI
