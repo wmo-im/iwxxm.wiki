@@ -39,6 +39,8 @@
  - [ ] All: review the changes documented for SWA and QVA within a week
  - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE
  - [ ] Choy will open an issue about the requirement for TTAAii header updates needed
+ - [ ] Mark will open an issue about fixing an error in schematron for 3.0
+ - [ ] Choy will email Jun to find out if there is a list of exceptions to using the latest schema...?
 
 ## Next Meeting
 TBI
