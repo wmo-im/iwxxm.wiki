@@ -29,11 +29,13 @@
 ## Notes
  - Choy noted that there are two state letters
  - The team reviewed open actions 
- - The team reviewed the plan for Amd 81
+ - Choy presented the status of VAA, VONA, SWA and QVA. 
+
 
 
 ## Actions
-TBI
+ - [ ] All: review the changes documented for SWA and QVA within a week
+ - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE
 
 ## Next Meeting
 TBI
