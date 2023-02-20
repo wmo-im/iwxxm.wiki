@@ -33,9 +33,11 @@
 
 
 
+
 ## Actions
  - [ ] All: review the changes documented for SWA and QVA within a week
  - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE
+ - [ ] Choy will open an issue about the requirement for TTAAii header updates needed
 
 ## Next Meeting
 TBI
