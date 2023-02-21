@@ -2,7 +2,6 @@ This page contains draft agendas and notes of meetings for team members' comment
 
 *   [2023-Feb-XX](https://github.com/wmo-im/iwxxm/wiki/VONA-Design-Review-Teleconference-2023-Feb-XX): VONA design review teleconference (Agenda)
 *   [2023-Feb-20](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Feb-20): TT-AvData teleconference (Draft minutes for comment)
-*   [2023-Feb-XX](https://github.com/wmo-im/iwxxm/wiki/VONA-Design-Review-Teleconference-2023-Feb-XX): VONA design review teleconference (Agenda)
 *   [2023-Jan-30](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Jan-30): TT-AvData teleconference (Minutes finalized)
 *   [2022-Dec-09](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2022-Dec-09): TT-AvData teleconference (Minutes finalized)
 *   [2022-Jan-26](https://github.com/wmo-im/iwxxm/wiki/QVA-Design-Review-Teleconference-2022-Jan-26): QVA design review teleconference (Minutes finalized)
