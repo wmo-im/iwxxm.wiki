@@ -13,7 +13,7 @@
        - Apart from the workflow on tasks involving the use of GitHub covering repositories iwxxm, iwxxm-modelling, iwxxm-codelists and possibly iwxxm-translation, we may also want to mention the workflow on team's operation and interaction with WMO and ICAO (see the [flow diagram](https://user-images.githubusercontent.com/30064374/139798069-9b228ed0-5652-4d72-a7c1-0704ef2a5d06.png) discussed in previous meeting).
        - Team invite Anna, a workflow expert, to give an initial workflow framework on wiki pages for members to contribute.
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the work involved in the preparation for public consultation (Team)
-    * Choy reminded all that there were two State letter issued recently on amendments to Annex 3:
+    * Choy reminded all that there were two State letters issued recently on amendments to Annex 3:
        - AN 10/1-23/1 issued on 26 Jan 2023 was on the proposals made by METP.  **This is where we could find the revised/new requirements for IWXXM**
        - AN 2/36-23/6 issued on 13 Feb 2023 was on the proposals made by IMP regarding the inclusion of enabling clauses for the provision of MET information via information services over SWIM.  **There is no corresponding change for IWXXM**
     * Changes to IWXXM (VONA, QVA, SWA and VAA) - See [analysis](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01-rev1)
