@@ -27,10 +27,11 @@
 1.  Review outstanding issues with no milestones (Anna): There were no further updates on these topics.
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 1.  AOB
-    * The meeting discussed the need to fix bugs (e.g. those in schematron) in older versions of IWXXM.  The meeting was of the view that:
+    * The meeting discussed the need to fix bugs (e.g. those in schematron) in older versions of IWXXM.  The meeting had discussed that:
        - From the perspective of "means of compliance", using older IWXXM versions may not be able to comply with the latest applicable Annex 3 amendment
        - However, ICAO allowing States to "file differences" effectively giving them an opportunity to officially produce information in older IWXXM versions not compliance with the latest applicable Annex 3 amendment
        - Furthermore, the new versioning scheme starting from IWXXM 2021-2 cuts the tie between the versioning of IWXXM and its sub-packages (in other words there will be multiple versions of IWXXM having the same version of TAF), which means an older version of IWXXM may still have sub-packages in compliance with the latest applicable Annex 3 amendment
+       - Some members were of the view that fixing schematron bugs, as long as it does not affect the representation of instances involved, should be allowed.  The only issue is how to publish the updated rules, as well as the formulation of associated updating and approving workflow.
        - The meeting invite Mark to open an issue on GitHub to continue discussion with a view to prepare a paper to inform WG-MIE on our views.  At the same time Choy will prepare a fix to the schematrons for IWXXM 3.0 and post it along with the issue discussions for those who are still using this version
 1.  Date of next meeting (and indication of forthcoming events):
     * (TBC) Welcome new team members. Conduct a workshop for new team members to introduce the team's work (Feb/Mar 2023)
