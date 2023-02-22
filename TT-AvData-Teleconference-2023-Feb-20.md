@@ -14,7 +14,7 @@
        - Team invite Anna, a workflow expert, to give an initial workflow framework on wiki pages for members to contribute.
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the work involved in the preparation for public consultation (Team)
     * Choy reminded all that there were two State letter issued recently on amendments to Annex 3:
-       - AN 10/1-23/1 issued on 26 Jan 2023 was on the proposals made by METP.  **This is where we could find the revised/new requirements involving IWXXM**
+       - AN 10/1-23/1 issued on 26 Jan 2023 was on the proposals made by METP.  **This is where we could find the revised/new requirements for IWXXM**
        - AN 2/36-23/6 issued on 13 Feb 2023 was on the inclusion of enabling clauses for the provision of MET information via information services over SWIM.  **There is no corresponding change for IWXXM**
     * Changes to IWXXM (VONA, QVA, SWA and VAA) - See [analysis](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01-rev1)
        - Choy prepared a [list of questions](https://github.com/wmo-im/iwxxm/wiki/VONA-Design-Review-Teleconference-2023-Feb-XX) with regard to re-factoring of the VONA TAC template for IWXXM, as well as the sharing of common descriptions (e.g. volcanos, etc.) by IWXXM reports of VONA, QVA and possibly future reports, and is pending availability of WG-MOG members for a discussion.
