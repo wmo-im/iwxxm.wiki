@@ -20,7 +20,7 @@
        - The team was reminded that WMO no longer needs the Abbreviated Headers after migration to WIS 2.  Therefore a discussion between WMO and ICAO would be required to confirm whether WMO would continue to maintain those parts of the headers specific to aviation on behalf of ICAO or otherwise.
        - Choy to open an issue on GitHub on this topic.  The short term goal is to make sure that there are headers for both TAC and IWXXM forms of VONA for exchange over AFS by Nov 2024 and IWXXM form of QVA by Nov 2025.  The long term goal is to identify the responsible party for maintenance of the headers and their future evolution as well as the associated workflow.
     * Arrangements to distribute publication news on ICAO side
-       - Understood that Matt Wagner, the lead on the associated activity in WG-MIE, is busy.  In view of the upcoming need to promulgate the publication of IWXXM 2023-1 and the conduction of a publication on changes involving Amendment 81, Choy will seek Matt's view on providing a helping hand to kickstart the discussion asap.
+       - Understood that Matt Wagner, the co-lead on the associated activity in WG-MIE, is busy.  In view of the upcoming need to promulgate the publication of IWXXM 2023-1 and the conduction of a publication on changes involving Amendment 81, Choy will seek Matt's view on providing a helping hand to kickstart the discussion asap.
 1.  Outstanding work of previous meetings (Team): There were no further updates on these topics.
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * On-going populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
