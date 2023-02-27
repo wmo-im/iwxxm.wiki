@@ -1,6 +1,6 @@
 ## Details
 
-2023-Feb-XX, XX-XX UTC, Microsoft Teams
+2023-Mar-1, 00-01 UTC, Webex
 
 ## Agenda
 1.  Welcome
@@ -25,4 +25,4 @@ TBI
 ## Attendees
 *   BL Choy
 *   Mark Oberfield
-*   Representatives of WG-MOG
+*   Paula Acethorp
