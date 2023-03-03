@@ -2,7 +2,7 @@
 
 2023-Mar-1, 00-01 UTC, Webex
 
-## Agenda/Notes
+## Agenda
 1.  Welcome
 1.  Review agenda
 1.  Issues regarding the re-factoring of TAC VONA
