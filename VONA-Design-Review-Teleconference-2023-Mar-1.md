@@ -26,7 +26,7 @@
 *   VERTICAL in Item 17 refers to situation with little horizontal movement (quasi-stationary?  May be due to pre-eruption emission).
 *   If a volcano has multiple vents they are likely to be relatively close together and may not be necessary to describe them separately.
 *   There exists relationships between a source (either a volcano or deposits acting as a source of re-suspended volcanic ash) and the ash cloud they are producing.
-*   The current VONA TAC template only supports the description of one ash cloud, not to say other kind of ash cloud like SO2.  If the situation necessitates the description of multiple clouds they will be added in the Remarks section.
+*   The current VONA TAC template only supports the description of one ash cloud, not to say other kind of ash cloud like SO2.  If the situation necessitates the description of multiple clouds they will be added in the Remarks section.  Having the flexibility to describe more clouds is beneficial.
 *   Descriptions of terms like ONGOING EPISODIC are under development and for the schemas we may just want to leave the note section empty for the moment.
 *   CHOY to try modelling in terms of objects including volcano, re-suspension ash source and ash cloud and their aggregation to form the IWXXM VONA report.  These objects could be re-used in other messages like QVA.
 
