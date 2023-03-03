@@ -1,6 +1,6 @@
 ## Details
 
-2023-Mar-17, 12:00-12:50UTC, Teams
+2023-Mar-17, 12:00-12:50UTC, Microsoft Teams
 
 ## Agenda
 1.  Welcome
