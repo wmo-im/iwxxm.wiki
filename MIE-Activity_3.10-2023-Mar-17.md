@@ -7,7 +7,15 @@
 1.  Review agenda
 1.  Outcome of MIE/9:
     <br><img src="https://user-images.githubusercontent.com/30064374/222631088-ea3bc34c-4e16-48fc-94d3-5105b1424227.png" width=700/>
-1.  
+1.  Three potential items requiring attention:
+    * The means to promulgate the publication announcement of a new IWXXM version and the entities involved, taking into account the depth and breath of the recipients we would like to reach
+       * Mailing list
+       * State letter
+       * Others
+    * The content of the announcement
+       * IWXXM version(s) that could be used (see [version compatibility](https://github.com/wmo-im/iwxxm/wiki/Package-Compatibility))
+       * Applicable date
+    * [Outside the scope of this activity] In determining the applicable date whether we need to take into consideration the expected implementation and deployment time of providers, consumers as well as requirements on aeronautical information updates (AIRAC) stipulated in Chapter 6 of ICAO Annex 15.
 
 ## Discussions and actions
 *   TBI
