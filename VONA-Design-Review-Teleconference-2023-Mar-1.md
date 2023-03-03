@@ -19,10 +19,18 @@
 1.  In an IWXXM schema, each element (and also items in a list) has a note attached to it. Where can we find official descriptions of terms like "ONGOING EPISODIC"?
 1.  During re-factoring we have identified some features which could be reused in other reports (volcano, volcanic activity, volcanic ash). Based on the TAC template we could only identify a few properties of these features (e.g. for a volcano its name, IAVCEP number, location, location of its vents). Is there any means we could have a more comprehensive description of properties of these features to improve the feasibility to be resued?
 
-## Actions
-TBI
+## Discussions and actions
+*   Properties of a volcano (Items 4 and 5) - Noting that the name may be absent (e.g. new underwater volcano), the location is not absolute (the location mentioned in VONA could be different from the well known one due to eruption).  Elevation of the vent in Item 7 could be grouped as a property of a volcano (again it is not absolute), but it does not mean that Item 7 could be grouped under properties of a volcano as the source could be from re-suspended volcanic ash.
+*   Other items (partially or wholly) which could be grouped as properties of a volcano include activity status (Item 12), onset time (Item 13) and duration (Item 14).
+*   ONGOING EPISODIC and ONGOING CONS in Item 14 are descriptions indicating how the eruption is going and is not mutually exclusive with the time period of the eruption.  It will be useful to tryout if mentioned separately could better describe the situation.
+*   VERTICAL in Item 17 refers to situation with little horizontal movement (quasi-stationary?  May be due to pre-eruption emission).
+*   If a volcano has multiple vents they are likely to be relatively close together and may not be necessary to describe them separately.
+*   There exists relationships between a source (either a volcano or deposits acting as a source of re-suspended volcanic ash) and the ash cloud they are producing.
+*   The current VONA TAC template only supports the description of one ash cloud, not to say other kind of ash cloud like SO2.  If the situation necessitates the description of multiple clouds they will be added in the Remarks section.
+*   Descriptions of terms like ONGOING EPISODIC are under development and for the schemas we may just want to leave the note section empty for the moment.
+*   CHOY to try modelling in terms of objects including volcano, re-suspension ash source and ash cloud and their aggregation to form the IWXXM VONA report.  These objects could be re-used in other messages like QVA.
 
 ## Attendees
 *   BL Choy
-*   Mark Oberfield
 *   Paula Acethorp
+*   Mark Oberfield (apologies)
