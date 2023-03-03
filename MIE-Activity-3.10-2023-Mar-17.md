@@ -17,7 +17,7 @@
        * Applicable date
     * Who should be involved and the approval process workflow involved
        * WMO TT-AvData, Secretariat, or otherwise
-       * ICAO WG-MIE, METP, Secretariat, or otherwise
+       * ICAO WG-MIE, Secretariat, or otherwise
     * [Outside the scope of this activity] In determining the applicable date whether we need to take into consideration the expected implementation and deployment time of providers, consumers as well as requirements on aeronautical information updates (AIRAC) stipulated in Chapter 6 of ICAO Annex 15.
 
 ## Discussions and actions
