@@ -29,4 +29,5 @@
 *   Tim Hailes
 *   Rebecca Kotten
 *   Terhi Nikkanen
+*   Jun Ryuzaki
 *   BL Choy
