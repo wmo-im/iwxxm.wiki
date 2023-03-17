@@ -22,7 +22,11 @@
 ## Discussions and actions
 * Matt presented his paper on IWXXM change management: stakeholder notification is critical; release cycle takes 12 - 18 months; 
 * Minor changes still have a big impact on the release cycle;  
-* WMO development cycle occurs before; 
+* WMO development cycle occurs before with a pre-release for state consultation and then approval through Fast-track procedure;
+* When IWXXM has a pre-release for state consultation, new version is released what is the forum for notification? (Jun) could use ICAO social media and website and email notifications.
+* (Jun) ICAO should circulate a state letter upon WMO approval of IWXXM release. 
+* (Terhi) Annex 3 should identify a date for implementation/operational use. 
+
 
 ## Attendees
 *   Matt Wagner
