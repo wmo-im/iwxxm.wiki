@@ -2,9 +2,9 @@
 
 2023-Mar-17, 12:00-12:50UTC, Microsoft Teams
 
-## Agenda
+## Agenda/Notes
 1.  Welcome
-1.  Review agenda
+1.  Matt presented his paper on IWXXM change management: stakeholder notification is critical; release cycle takes 12 - 18 months; 
 1.  Outcome of MIE/9:
     <br><img src="https://user-images.githubusercontent.com/30064374/222631088-ea3bc34c-4e16-48fc-94d3-5105b1424227.png" width=700/>
 1.  Potential items requiring attention:
