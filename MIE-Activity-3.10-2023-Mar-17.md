@@ -27,7 +27,7 @@
 * Informing all stakeholders of a new IWXXM change is required but the most efficient method(s) need to be agreed. When IWXXM has a pre-release for state consultation, new version is released what is the forum for notification? - (Jun) could use ICAO social media and website and email notifications.
 * (Jun) ICAO should circulate a state letter upon WMO approval of IWXXM release. 
 * (Terhi) Annex 3 should identify a date for implementation/operational use. [Post meeting note (Choy): (Jun's) view is sought on the possibility to bring up to METP/ANC the need to include the consideration of 'release cycle' in determining the applicable date of changes to Annex 3/PANS-MET that require a consequential change to IWXXM. The need for 'release cycle' is not apparent for TAC as processing of TAC messages is not necessary for most of the use cases].
-* WMO has a mailing list a stakeholder can sign up to for notification.
+* WMO has a mailing list and stakeholders can sign up to for notification: https://groups.wmo.int/tt-avdata/
 * National Focal Point for Codes and Data Representation Matters can be found at - [Group Profile · Customer Self-Service (wmo.int)](https://contacts.wmo.int/Details_of_group/?id=83a67248-886a-e811-a95b-000d3a38c0b3).
 
 ## Attendees
