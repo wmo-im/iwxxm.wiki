@@ -20,12 +20,15 @@
     * [Outside the scope of this activity] In determining the applicable date whether we need to take into consideration the expected implementation and deployment time of providers, consumers as well as requirements on aeronautical information updates (AIRAC) stipulated in Chapter 6 of ICAO Annex 15.
 
 ## Discussions and actions
-* Matt presented his paper on IWXXM change management: stakeholder notification is critical; release cycle takes 12 - 18 months; 
-* Minor changes still have a big impact on the release cycle;  
-* WMO development cycle occurs before with a pre-release for state consultation and then approval through Fast-track procedure;
-* When IWXXM has a pre-release for state consultation, new version is released what is the forum for notification? (Jun) could use ICAO social media and website and email notifications.
+* Matt presented his paper on IWXXM change management: stakeholder notification is critical; release cycle takes 12 - 18 months depending on if it is minor or major release; AIRACs (every 28 days) are used in the aviation community for aligned changes to be made to systems, this way all stakeholders make required changes at the same time. 
+* Minor changes still have a big impact on the release cycle;- No matter the size of the change notification to Civil aviation authorities of the change to operational systems , assurance from manufacturers, testing and operational deployment.
+* There are already another 2 updates being developed and have release dates. 1 minor 1 major. With this in mind could the need for the updates and IWXXM nt being ‘stabe’ be a reason why there is not as much engagement in IWXXM as is desired? 
+* The WMO development cycle will be provided to Matt so it can be added to the IWXXM change management study note. This will allow WMO, ICAO and stakeholders to understand why a change management ‘process’ – ‘timeframe’ is required and the length of time necessary from initial consultation to operational deployment. The WMO development cycle occurs before with a pre-release for state consultation and then approval through Fast-track procedure.
+*Informing all stakeholders of a new IWXXM change is required but the most efficient method(s) need to be agreed. When IWXXM has a pre-release for state consultation, new version is released what is the forum for notification?  -  (Jun) could use ICAO social media and website and email notifications.
 * (Jun) ICAO should circulate a state letter upon WMO approval of IWXXM release. 
 * (Terhi) Annex 3 should identify a date for implementation/operational use. 
+* WMO has a mailing list a stakeholder can sign up to for notification.
+* National Focal Point for Codes and Data Representation Matters can be found at - [Group Profile · Customer Self-Service (wmo.int)](https://contacts.wmo.int/Details_of_group/?id=83a67248-886a-e811-a95b-000d3a38c0b3).
 
 
 ## Attendees
