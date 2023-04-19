@@ -15,8 +15,8 @@
     - [X] Mark will open an issue about fixing an error in schematron for 3.0.  
     - [ ] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions.
 1. Preparations for MIE/10
-1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the progress of schema development (Team)
-1.  Outstanding work of previous meetings (Team): There were no further updates to these topics.
+1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the progress of schema development (Choy)
+1.  [Shelved] Outstanding work of previous meetings (Team): There were no further updates to these topics.
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * On-going populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
 1.  [Shelved] Review outstanding issues with no milestones (Anna).
