@@ -2,7 +2,7 @@
 
 2023-Apr-19, 12:00-13:30 UTC, Microsoft Teams
 
-## Agenda/Notes (Draft)
+## Agenda
 1.  Welcome
 1.  Review agenda
 1.  Updates since last meeting (Team)
