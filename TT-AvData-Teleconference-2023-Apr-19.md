@@ -6,11 +6,13 @@
 1.  Welcome
 1.  Review agenda
 1.  Updates since last meeting (Team)
-    - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int, IOTW, ok with NOT dividing the sub-packages. 
-    - [ ] Anna will prepare document on GitHub and development/approval workflows: https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance
-    - [ ] All: review the changes documented for SWA and QVA within a week
-    - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE
-    - [ ] Choy will open an issue concerning the need to create new WMO Abbreviated Headers for exchange of IWXXM VONA and QVA on ICAO AFS
+    - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int. 
+    -  IOTW, ok with NOT dividing the sub-packages, because in order to do so,  - still open
+    - [ ] Anna will prepare document on GitHub and development/approval workflows: https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance; Anna will add workflow to include the EA in the workflow.
+    - [ ] All: review the changes documented for SWA and QVA within a week - still open
+    - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE - still in progress, hopefully will have a response in a week or two.
+    - [ ] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT and maybe AA part of the TTAAii) for exchange of IWXXM VONA and QVA on ICAO AFS - still open. 
+         - (Anna) WMO will not be maintaining headers for anything. If ICAO needs these, then ICAO will need to manage. Dirk mentioned that that a European ICAO group could manage this.(Dirk) the need for GTS headers will be needed for a certain time during the transition to SWIM.
     - [X] Choy to help Matt to kick start the discussion on arrangements to distribute publication news on ICAO side
     - [X] Mark will open an issue about fixing an error in schematron for 3.0.  
     - [ ] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions.
