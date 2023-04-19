@@ -2,11 +2,11 @@
 
 2023-Apr-19, 12:00-13:30 UTC, Microsoft Teams
 
-## Agenda
+## Agenda/Notes
 1.  Welcome
 1.  Review agenda
 1.  Updates since last meeting (Team)
-    - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
+    - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int, IOTW, ok with NOT dividing the sub-packages. 
     - [ ] Anna will prepare document on GitHub and development/approval workflows: https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance
     - [ ] All: review the changes documented for SWA and QVA within a week
     - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE
@@ -30,7 +30,7 @@
     * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Tentatively Dec 2023.  Approval date subject to when Amendment 81 is approved by ANC and the difference between the approved and proposed versions of Annex 3/PANS-MET)
 
 ## Actions
-TBD
+- [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
 
 ## Next Meeting
 TBD
