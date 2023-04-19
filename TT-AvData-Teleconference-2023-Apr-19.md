@@ -23,7 +23,9 @@
     - [ ] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions. 
        - still open
 1. Preparations for MIE/10; still need an SN on TT-AvData activities.
-1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the progress of schema development (Choy); see discussion on /iwxxm/wiki/VONA-Design-Review-Teleconference-20203-May-1. Choy has also looked at the other changes for Swx and Advisories. The seperation of 'intensity' from effect for Swx entails a significant change. (Dirk) If there are two effects, then there will need to be two advisories.
+1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the progress of schema development (Choy); see discussion on /iwxxm/wiki/VONA-Design-Review-Teleconference-20203-May-1. Choy has also looked at the other changes for Swx and Advisories. The seperation of 'intensity' from effect for Swx entails a significant change. (Dirk) If there are two effects, then there will need to be two advisories. The team also discussed options for where to put specific code values (an enumeration vs a codelist).
+
+** NOT DISCUSSED**
 1.  [Shelved] Outstanding work of previous meetings (Team): There were no further updates to these topics. 
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * On-going populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
@@ -41,7 +43,7 @@
 - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
 
 ## Next Meeting
-TBD
+24 May, 2023 12-13:30 UTC
 
 ## Attendees
 *   BL Choy
