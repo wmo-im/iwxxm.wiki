@@ -22,7 +22,7 @@
        - done
     - [ ] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions. 
        - still open
-1. Preparations for MIE/10
+1. Preparations for MIE/10; still need an SN on TT-AvData activities.
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the progress of schema development (Choy)
 1.  [Shelved] Outstanding work of previous meetings (Team): There were no further updates to these topics.
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
