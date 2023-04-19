@@ -18,7 +18,7 @@
 1.  Outstanding work of previous meetings (Team): There were no further updates to these topics.
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * On-going populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
-1.  Review outstanding issues with no milestones (Anna): There were no further updates to these topics.
+1.  [Shelved] Review outstanding issues with no milestones (Anna).
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 1.  AOB
 1.  Date of next meeting (and indication of forthcoming events):
