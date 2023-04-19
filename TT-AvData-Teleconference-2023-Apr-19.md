@@ -1,0 +1,47 @@
+## Details
+
+2023-Apr-19, 12:00-13:30 UTC, Microsoft Teams
+
+## Agenda/Notes (Draft)
+1.  Welcome
+1.  Review agenda
+1.  Updates since last meeting (Team)
+    - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
+    - [ ] Anna will prepare document on GitHub and development/approval workflows
+    - [ ] All: review the changes documented for SWA and QVA within a week
+    - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE
+    - [ ] Choy will open an issue concerning the need to create new WMO Abbreviated Headers for exchange of IWXXM VONA and QVA on ICAO AFS
+    - [X] Choy to help Matt to kick start the discussion on arrangements to distribute publication news on ICAO side
+    - [X] Mark will open an issue about fixing an error in schematron for 3.0.  
+    - [ ] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions.
+1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the progress of schema development (Team)
+1.  Outstanding work of previous meetings (Team): There were no further updates to these topics.
+    * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
+    * On-going populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
+1.  Review outstanding issues with no milestones (Anna): There were no further updates to these topics.
+    * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
+1.  AOB
+1.  Date of next meeting (and indication of forthcoming events):
+    * Welcome new team members. Conduct a workshop for new team members to introduce the team's work (20 Mar 2023)
+    * Review and approve changes to IWXXM involved in Amendment 81 before public consultation (Apr/May 2023)
+    * Conduct public consultation (Jun to ~Jul~ Sep 2023)
+    * Review of responses from public consultation (~Aug~ Sep to Nov 2023)
+    * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Tentatively Dec 2023.  Approval date subject to when Amendment 81 is approved by ANC and the difference between the approved and proposed versions of Annex 3/PANS-MET)
+
+## Actions
+TBD
+
+## Next Meeting
+TBD
+
+## Attendees
+*   BL Choy
+*   Mark Oberfield
+*   Dirk Zinkhan
+*   Ján Körösi
+*   Yann Génin
+*   Dmitry Moryakov
+*   Anna Milan
+
+## Apologies
+
