@@ -7,13 +7,14 @@
 1.  Review agenda
 1.  Updates since last meeting (Team)
     - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int
-    - [ ] Anna will prepare document on GitHub and development/approval workflows
+    - [ ] Anna will prepare document on GitHub and development/approval workflows: https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance
     - [ ] All: review the changes documented for SWA and QVA within a week
     - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE
     - [ ] Choy will open an issue concerning the need to create new WMO Abbreviated Headers for exchange of IWXXM VONA and QVA on ICAO AFS
     - [X] Choy to help Matt to kick start the discussion on arrangements to distribute publication news on ICAO side
     - [X] Mark will open an issue about fixing an error in schematron for 3.0.  
     - [ ] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions.
+1. Preparations for MIE/10
 1.  [Amendment 81 issues](https://github.com/wmo-im/iwxxm/milestone/19) - Discussion on the progress of schema development (Team)
 1.  Outstanding work of previous meetings (Team): There were no further updates to these topics.
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
