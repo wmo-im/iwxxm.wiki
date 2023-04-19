@@ -37,12 +37,12 @@ TBD
 
 ## Attendees
 *   BL Choy
-*   Mark Oberfield
 *   Dirk Zinkhan
 *   Ján Körösi
-*   Yann Génin
-*   Dmitry Moryakov
 *   Anna Milan
 
 ## Apologies
+*   Mark Oberfield
+*   Yann Génin
+*   Dmitry Moryakov
 
