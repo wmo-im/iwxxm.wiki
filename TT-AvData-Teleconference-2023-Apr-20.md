@@ -22,6 +22,7 @@ TBI
 *   Dirk Zinkhan (Germany)
 *   Rodrigo Cortés (Argentina)
 *   Youssef Darari (Morocco)
+*   Raqual Salazar Viquez (Costa Rica)
 *   Anna Milan (WMO)
 
 ## Apologies
@@ -29,7 +30,6 @@ TBI
 *   Ján Körösi (IBL)
 *   Yann Génin (France)
 *   Dmitry Moryakov (Russia)
-*   Raqual Salazar Viquez (Costa Rica)
 *   Wilberforce Kikwasi (Tanzania)
 *   Boonchai (Thailand)
 *   Hyein Yu (Korea)
