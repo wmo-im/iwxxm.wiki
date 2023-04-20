@@ -1,9 +1,10 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
 
-*   [2023-Apr-19](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Apr-19): TT-AvData teleconference (Agenda)
-*   [2023-Mar-17](https://github.com/wmo-im/iwxxm/wiki/MIE-Activity-3.10-2023-Mar-17): MIE Activity 3.10 (Draft minutes for comment) 
-*   [2023-Mar-1](https://github.com/wmo-im/iwxxm/wiki/VONA-Design-Review-Teleconference-2023-Mar-1): VONA design review teleconference (Draft minutes for comment)
-*   [2023-Feb-20](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Feb-20): TT-AvData teleconference (Draft minutes for comment)
+*   [2023-Apr-20](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Apr-20): TT-AvData teleconference (Agenda)
+*   [2023-Apr-19](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Apr-19): TT-AvData teleconference (Draft minutes for comment)
+*   [2023-Mar-17](https://github.com/wmo-im/iwxxm/wiki/MIE-Activity-3.10-2023-Mar-17): MIE Activity 3.10 (Minutes finalized) 
+*   [2023-Mar-1](https://github.com/wmo-im/iwxxm/wiki/VONA-Design-Review-Teleconference-2023-Mar-1): VONA design review teleconference (Minutes finalized)
+*   [2023-Feb-20](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Feb-20): TT-AvData teleconference (Minutes finalized)
 *   [2023-Jan-30](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Jan-30): TT-AvData teleconference (Minutes finalized)
 *   [2022-Dec-09](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2022-Dec-09): TT-AvData teleconference (Minutes finalized)
 *   [2022-Jan-26](https://github.com/wmo-im/iwxxm/wiki/QVA-Design-Review-Teleconference-2022-Jan-26): QVA design review teleconference (Minutes finalized)
