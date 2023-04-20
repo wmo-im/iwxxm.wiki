@@ -19,19 +19,19 @@ TBI
 
 ## Attendees
 *   BL Choy (Hong Kong)
-*   Mark Oberfield (USA)
 *   Dirk Zinkhan (Germany)
+*   Rodrigo Cortés (Argentina)
+*   Youssef Darari (Morocco)
+*   Anna Milan (WMO)
+
+## Apologies
+*   Mark Oberfield (USA)
 *   Ján Körösi (IBL)
 *   Yann Génin (France)
 *   Dmitry Moryakov (Russia)
 *   Raqual Salazar Viquez (Costa Rica)
-*   Rodrigo Cortés (Argentina)
-*   Youssef Darari (Morocco)
 *   Wilberforce Kikwasi (Tanzania)
 *   Boonchai (Thailand)
 *   Hyein Yu (Korea)
-*   Anna Milan (WMO)
-
-## Apologies
 
 
