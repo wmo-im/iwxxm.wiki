@@ -18,5 +18,20 @@ TBI
 24 May, 2023 12:00-13:30 UTC
 
 ## Attendees
-TBI
+*   BL Choy (Hong Kong)
+*   Mark Oberfield (USA)
+*   Dirk Zinkhan (Germany)
+*   Ján Körösi (IBL)
+*   Yann Génin (France)
+*   Dmitry Moryakov (Russia)
+*   Raqual Salazar Viquez (Costa Rica)
+*   Rodrigo Cortés (Argentina)
+*   Darari Youssef (Morocco)
+*   Wilberforce Kikwasi (Tanzania)
+*   Boonchai (Thailand)
+*   Hyein Yu (Korea)
+*   Anna Milan (WMO)
+
+## Apologies
+
 
