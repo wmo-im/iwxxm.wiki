@@ -26,7 +26,7 @@ TBI
 *   Dmitry Moryakov (Russia)
 *   Raqual Salazar Viquez (Costa Rica)
 *   Rodrigo Cortés (Argentina)
-*   Darari Youssef (Morocco)
+*   Youssef Darari (Morocco)
 *   Wilberforce Kikwasi (Tanzania)
 *   Boonchai (Thailand)
 *   Hyein Yu (Korea)
