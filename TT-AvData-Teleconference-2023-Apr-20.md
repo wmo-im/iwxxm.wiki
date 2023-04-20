@@ -4,7 +4,7 @@
 
 ## Agenda
 1.  Welcome new team members
-1.  Presentation: [An introduction of the mission of the task team](https://github.com/wmo-im/iwxxm/files/11280461/Introduction.of.the.mission.of.TT-AvData-draft0.pptx)
+1.  Presentation: [An introduction to the mission of the task team](https://github.com/wmo-im/iwxxm/files/11280510/Introduction.to.the.mission.of.TT-AvData-draft0.pptx)
 1.  Upcoming events:
     * Review and approve changes to IWXXM involved in Amendment 81 before public consultation (Apr/May 2023)
     * Conduct public consultation (Jun to Sep 2023)
