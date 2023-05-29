@@ -7,7 +7,7 @@
 1.  Review agenda
 1.  Updates since last meeting (Team)
     - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int. 
-    - [ ] Anna will prepare document on GitHub and development/approval workflows: https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance; 
+    - [ ] Anna will prepare document on GitHub and development/approval workflows
     - [ ] All: review the changes documented for SWA and QVA within a week 
     - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE 
     - [ ] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT and maybe AA part of the TTAAii) for exchange of IWXXM VONA and QVA on ICAO AFS 
