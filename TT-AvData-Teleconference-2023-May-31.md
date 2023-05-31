@@ -10,7 +10,7 @@
     - [ ] Anna will prepare document on GitHub and development/approval workflows
     - [ ] All: review the changes documented for SWA and QVA within a week 
     - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE 
-    - [X] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT and maybe AA part of the TTAAii) for exchange of IWXXM VONA and QVA on ICAO AFS
+    - [X] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT as well as defining AA and ii) for exchange of IWXXM VONA and QVA on ICAO AFS
         - See [#321](https://github.com/wmo-im/iwxxm/issues/321)
     - [X] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions. 
         - See [discussion](https://github.com/wmo-im/iwxxm/issues/317#issuecomment-1569775279)
