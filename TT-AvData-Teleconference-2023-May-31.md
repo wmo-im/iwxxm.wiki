@@ -10,8 +10,10 @@
     - [ ] Anna will prepare document on GitHub and development/approval workflows
     - [ ] All: review the changes documented for SWA and QVA within a week 
     - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE 
-    - [ ] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT and maybe AA part of the TTAAii) for exchange of IWXXM VONA and QVA on ICAO AFS 
-    - [ ] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions. 
+    - [X] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT and maybe AA part of the TTAAii) for exchange of IWXXM VONA and QVA on ICAO AFS
+        - See [#321](https://github.com/wmo-im/iwxxm/issues/321)
+    - [X] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions. 
+        - See [discussion](https://github.com/wmo-im/iwxxm/issues/317#issuecomment-1569775279)
 1.  Outcome of MIE/10 (Choy)
     * WMO Abbreviated Headers - As the proposal to retire WMO No.386 will only be raised in INFCOM-3 in mid-2024, it is still possible handle the request to introduce new headers for VONA and QVA.  After that, the headers will be moved into a standalone document to be maintained only for aviation purposes at the request of ICAO.
     * Communication of IWXXM releases:
