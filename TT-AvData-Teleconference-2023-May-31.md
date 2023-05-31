@@ -30,6 +30,8 @@
     * Conduct public consultation on changes in the proposed Amendment 81 (Jun to Sep 2023)
     * Review of responses from public consultation (Sep to Nov 2023)
     * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Tentatively Dec 2023.  Approval date subject to when Amendment 81 is approved by ANC and the difference between the approved and proposed versions of Annex 3/PANS-MET)
+1.  Action:
+    * Prepare FT2023-2 on the introduction of new WMO Abbreviated Headers in WMO No.386.
 
 ** NOT DISCUSSED**
 1.  [Shelved] Outstanding work of previous meetings (Team): There were no further updates to these topics. 
