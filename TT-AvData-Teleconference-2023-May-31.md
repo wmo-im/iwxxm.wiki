@@ -39,7 +39,7 @@
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 
 ## Actions
-    * Prepare FT2023-2 on the introduction of new WMO Abbreviated Headers in WMO No.386.
+1.  Prepare FT2023-2 on the introduction of new WMO Abbreviated Headers in WMO No.386.
 
 ## Next Meeting
 TBI
