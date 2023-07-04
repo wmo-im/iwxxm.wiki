@@ -1,6 +1,6 @@
 ## Details
 
-2023-May-31, 12:00-13:30 UTC, Microsoft Teams
+2023-Jul-6, 13:00-14:00 UTC, Microsoft Teams
 
 ## Agenda/Notes
 1.  Welcome
