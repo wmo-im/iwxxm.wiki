@@ -12,6 +12,7 @@
     - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE 
     - [X] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT as well as defining AA and ii) for exchange of IWXXM VONA and QVA on ICAO AFS
         - See [#321](https://github.com/wmo-im/iwxxm/issues/321)
+        - Seems that the small team settled for TT=WM (TAC) and LM (IWXXM).  Will confirm at upcoming WG-MIE telecon on 15 Jul.
     - [X] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions. 
         - See [discussion](https://github.com/wmo-im/iwxxm/issues/317#issuecomment-1569775279)
 1.  Outcome of MIE/10 (Choy)
