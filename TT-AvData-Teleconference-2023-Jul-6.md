@@ -43,7 +43,7 @@
 
 
 ## Actions
-1.  Prepare FT2023-2 on the introduction of new WMO Abbreviated Headers in WMO No.386.
+1.  ~Prepare FT2023-2 on the introduction of new WMO Abbreviated Headers in WMO No.386.~ _intended for FT2024-1_
 
 ## Next Meeting
 TBI
