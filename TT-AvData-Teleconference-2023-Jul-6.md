@@ -41,6 +41,7 @@
 1.  [Shelved] Review outstanding issues with no milestones (Anna).
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 
+
 ## Actions
 1.  Prepare FT2023-2 on the introduction of new WMO Abbreviated Headers in WMO No.386.
 
@@ -50,8 +51,14 @@ TBI
 ## Attendees
 *   BL Choy
 *   Mark Oberfield
-*   Dirk Zinkhan
 *   Ján Körösi
+* Boonchai Tepyose
+* Raquel Viquez
+* Rodrigo Cortees
+* Anna Milan
+
+### Apologies
 *   Yann Génin
 *   Dmitry Moryakov
-*   Anna Milan
+*   Dirk Zinkhan
+
