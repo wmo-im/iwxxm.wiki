@@ -3,7 +3,7 @@
 2023-Jul-6, 13:00-14:00 UTC, Microsoft Teams
 
 ## Agenda/Notes
-1.  Welcome
+1.  Welcome: 
 1.  Review agenda
 1.  Updates since last meeting (Team)
     - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int. 
@@ -49,16 +49,21 @@
 TBI
 
 ## Attendees
-*   BL Choy
-*   Mark Oberfield
-*   Ján Körösi
-* Boonchai Tepyose
+* BL Choy
+* Mark Oberfield
+* Ján Körösi
+* Boonchai Tepyose (?)
 * Raquel Viquez
 * Rodrigo Cortees
 * Anna Milan
 
 ### Apologies
-*   Yann Génin
-*   Dmitry Moryakov
-*   Dirk Zinkhan
+* Yann Génin
+* Dmitry Moryakov
+* Dirk Zinkhan
+* Youssef Darari
+* Wilberforce Kikwasi
+* Hyein Yu
+
+
 
