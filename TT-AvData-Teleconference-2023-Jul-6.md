@@ -20,7 +20,7 @@
     * Communication of IWXXM releases:
         * Workflow, distribution means and target recipients to be confirmed.
         * Recommend METP to inform all working groups to take into account the time needed for stakeholders to implement IWXXM changes (which could be 12-18 months after the publication of the schemas) in determining the applicable date of the associated SARPs.
-    * IWXXM entension:
+    * IWXXM extension:
         * Global extension repository - MIE will continue to expedite implementation of the repository by ICAO.
         * Raising State extensions to IWXXM core - Further discussion is required.
         * Notification of changes to IWXXM core and extensions - Further discussion is required.
