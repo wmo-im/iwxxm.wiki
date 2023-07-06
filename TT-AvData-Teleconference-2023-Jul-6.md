@@ -2,11 +2,11 @@
 
 2023-Jul-6, 13:00-14:00 UTC, Microsoft Teams
 
-## Agenda/Notes
+## Agenda/_Notes_
 1.  Welcome: _Choy welcomed the team members and there was a round table introductions._
 1.  Review agenda
 1.  Updates since last meeting (Team)
-    - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int. 
+    - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int. _Take off the action list. Will look at for another release later._
     - [ ] Anna will prepare document on GitHub and development/approval workflows
     - [ ] All: review the changes documented for SWA and QVA within a week 
     - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE 
@@ -56,13 +56,13 @@ TBI
 * Raquel Viquez
 * Rodrigo Cortees
 * Anna Milan
+* Wilberforce Kikwasi
 
 ### Apologies
 * Yann Génin
 * Dmitry Moryakov
 * Dirk Zinkhan
 * Youssef Darari
-* Wilberforce Kikwasi
 * Hyein Yu
 
 
