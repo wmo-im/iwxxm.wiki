@@ -53,11 +53,11 @@ TBI - a Doodle Poll will be sent out to establish the next meeting in July.
 * BL Choy
 * Mark Oberfield
 * Ján Körösi
-* Boonchai Tepyose (?)
+* Boonchai Tepyose
 * Raquel Viquez
 * Rodrigo Cortees
-* Anna Milan
 * Wilberforce Kikwasi
+* Anna Milan
 
 ### Apologies
 * Yann Génin
