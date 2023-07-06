@@ -3,7 +3,7 @@
 2023-Jul-6, 13:00-14:00 UTC, Microsoft Teams
 
 ## Agenda/Notes
-1.  Welcome: 
+1.  Welcome: _Choy welcomed the team members and there was a round table introductions._
 1.  Review agenda
 1.  Updates since last meeting (Team)
     - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int. 
