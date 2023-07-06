@@ -11,10 +11,10 @@
     - [ ] All: review the changes documented for SWA and QVA within a week _no progress yet_
     - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE _not discussed_
     - [X] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT as well as defining AA and ii) for exchange of IWXXM VONA and QVA on ICAO AFS
-        - See [#321](https://github.com/wmo-im/iwxxm/issues/321)
+        - See [notes in issue #321](https://github.com/wmo-im/iwxxm/issues/321)
         - Seems that the small team settled for TT=WM (TAC) and LM (IWXXM).  Will confirm at upcoming WG-MIE telecon on 15 Jul.
     - [X] Choy to provide a fix to the schematron for 3.0 and post it along with the issue discussions. 
-        - See [discussion](https://github.com/wmo-im/iwxxm/issues/317#issuecomment-1569775279)
+        - See [notes in issue #317](https://github.com/wmo-im/iwxxm/issues/317#issuecomment-1569775279)
 1.  Outcome of MIE/10 (Choy)
     * WMO Abbreviated Headers - As the proposal to retire WMO No.386 will only be raised in INFCOM-3 in mid-2024, it is still possible handle the request to introduce new headers for VONA and QVA.  After that, the headers will be moved into a standalone document to be maintained only for aviation purposes at the request of ICAO.
     * Communication of IWXXM releases:
@@ -27,6 +27,8 @@
     * New IWXXM design - A trimmed down version of IWXXM, know as [IWXXM-SX](https://github.com/blchoy/iwxxm-sx), is made available for experimental development work on new information services like aerodrome observation and forecast, as well as HWIS.
     * Retirement of IWXXM collective bulletin - Further discussion is required on the need to aggregate reports as well as the use of the WMO COLLECT construct to encapsulate reports for transmission.
     * Removal of TAC from ICAO Annex 3 - The plan is to remove TAC as a Standard in Amendment 83 (Nov 2029).
+
+** NOT DISCUSSED**
 1.  Discussion on the progress of schema development (Choy)
 1.  Forthcoming events:
     * Publication of IWXXM 2023-1 (<del>May</del> 15 Jun)
@@ -34,7 +36,6 @@
     * Review of responses from public consultation (Sep to Nov 2023)
     * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-X (Tentatively Dec 2023.  Approval date subject to when Amendment 81 is approved by ANC and the difference between the approved and proposed versions of Annex 3/PANS-MET)
 
-** NOT DISCUSSED**
 1.  [Shelved] Outstanding work of previous meetings (Team): There were no further updates to these topics. 
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * On-going populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
@@ -46,7 +47,7 @@
 1.  ~Prepare FT2023-2 on the introduction of new WMO Abbreviated Headers in WMO No.386.~ _intended for FT2024-1_
 
 ## Next Meeting
-TBI
+TBI - a Doodle Poll will be sent out to establish the next meeting in July. 
 
 ## Attendees
 * BL Choy
