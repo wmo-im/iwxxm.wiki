@@ -9,7 +9,7 @@
     - [ ] Anna will confirm with Enrico the need to have each IWXXM sub-package to be maintained in separate sub-directories in schemas.wmo.int. _No progress. Take off the action list. Will look at for another release later._
     - [ ] Anna will prepare document on GitHub and development/approval workflows. Copy diagram from MIE/10 paper. _No progress. Choy mentioned that this important for demonstrating the work for transparency is the workflow._
     - [ ] All: review the changes documented for SWA and QVA within a week _no progress yet_
-    - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE _skipped_
+    - [ ] Dirk will ask about the difference between DAYSIDE and NIGHTSIDE _not discussed_
     - [X] Choy will open an issue concerning the need to create new WMO Abbreviated Headers (TT as well as defining AA and ii) for exchange of IWXXM VONA and QVA on ICAO AFS
         - See [#321](https://github.com/wmo-im/iwxxm/issues/321)
         - Seems that the small team settled for TT=WM (TAC) and LM (IWXXM).  Will confirm at upcoming WG-MIE telecon on 15 Jul.
