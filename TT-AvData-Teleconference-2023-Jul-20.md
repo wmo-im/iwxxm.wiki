@@ -14,7 +14,7 @@
             * No matter how hard TT-AvData works, they can only make IWXXM published close to the applicable date of ICAO Annex 3 (normally Nov of the same year the document gets approved).
             * Activity 2.7 b) intends to tell those proposing changes to Annex 3/PANS-MET inducing changes to IWXXM that they may need to defer applicable date of the requirements involved to give time for implementation and deployment of changes in accordance to Annex 15.
             * Matt's study note suggested that for a minor change it may need a total (notification-release-developer-operational) of 2+6+4 AIRAC cycles and for a major change a total of 2+12+4 AIRAC cycles for deferment.
-            * It may also necessary to understand whether the change to IWXXM is minor or major.
+            * Those proposing changes to Annex 3/PANS-MET may also necessary to understand whether the change to IWXXM is minor or major.
         1. In relation to bugs discovered and urgent fixes are required
             * So far this only happened for just one time and that involves patches (i.e. non-schema changes like schematron and documentation) to IWXXM.
             * Further discussions are required to deal with the implementation and deployment of IWXXM in this case, in particular on who to determine the applicable date.
