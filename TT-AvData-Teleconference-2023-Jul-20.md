@@ -28,7 +28,7 @@
 * Attendees were of the view that the SN for MIE/11 should invite METP to consider the impact of their proposed changes to Annex 3/PANS-MET to IWXXM and determine the appropriate applicable date of the changed/new Annex 3/PANS-MET requirement(s) after the publication of revised IWXXM schemas to cater for the four stages.
     * Guidance may be required to help WG members to evaluate the impact to IWXXM and expected implementation time of the four stages.
 * For bug fixes, as a "planned applicable date" is not available, ICAO should be responsible to determine one during the announcing of the publication of a new version of IWXXM.  WMO should remind ICAO in the discussion on how ICAO promulgate publication of new IWXXM version.
-    * Since bug fixes are most likely to involve a minor or patch version change, a pragmatic approach is to invite ICAO to decide per-determined durations (e.g. moderate or light effort required) so that TT-AvData can choose from.
+    * Since bug fixes are most likely to involve a minor or patch version change, a pragmatic approach is to invite ICAO to decide pre-determined periods (e.g. moderate or light effort required) so that TT-AvData can choose from.
 * As Matt's SN had been written for several years the time span may need to be revised.  The most effective way to do so is to seek views from HMEI (Anna to get in touch with Jan of TT-AvData) and operators (via Matt) and put them into the draft SN to seek views from the broader community.
 
 ### Actions 
