@@ -25,7 +25,13 @@
     * How to proceed with the action.
 
 ## Discussions and actions
-*   TBI
+* Attendees reviewed the time line periods for AIRAC cycles; the idea is that they will review the impact of changes and decide the timeline for the AIRAC cycles and advise as to when the schema should be "applicable";  
+   * Decision: don't change the use of minor and major versions for the AIRAC cycle, noting that definitions in Matt's paper may be out of date
+*  Discussion for the possibilities for determining the dates for major and minor applicable and release dates. It was noted that ICAO should determine the "applicable" date and WMO can reflect this decision; In short the applicable date should be later than the IWXXM schema release date; 
+
+### Actions 
+- [ ] Anna ask IBL (Jan) how long it usually takes them to implement the timelines (from notification to operational release)
+- [ ] Matt will update the SN for the next MIE, to include definitions of major/minor and WMO timelines
 
 ## Attendees
 *   Matt Wagner
