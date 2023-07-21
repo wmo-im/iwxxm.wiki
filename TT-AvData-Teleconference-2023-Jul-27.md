@@ -7,7 +7,7 @@
 1.  Outcome of MIE/10:
     <br><img src="https://github.com/wmo-im/iwxxm/assets/30064374/863828fc-bc3d-4db5-827d-a9913a1f0a42" width=700/>
 1.  Items for discussion:
-    * In a recent discussion on the interoperability between WIS2 and (MET-)SWIM, there are several interesting findings (see [Draft Guidance on Technical Specification of WIS2](https://github.com/wmo-im/iwxxm/files/12112471/Guidance.on.technical.specification.of.WIS2-v2.pdf):
+    * In a recent discussion on the interoperability between WIS2 and (MET-)SWIM, there are several interesting findings (see [Draft Guidance on Technical Specification of WIS2](https://github.com/wmo-im/iwxxm/files/12112471/Guidance.on.technical.specification.of.WIS2-v2.pdf)):
         * The IT parts (infrastructure adopted, protocol used) are basically the same.
         * However the difference in underpinning concept (Resource Oriented Architecture (ROA) Vs Service Oriented Architecture (SOA)) made the configuration and operation of the two very different.
             * WIS2 has a Global Catalogue for users to search for datasets while SWIM has a Registry for users to search for information services.
