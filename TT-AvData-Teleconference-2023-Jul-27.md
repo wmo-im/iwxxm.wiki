@@ -25,13 +25,13 @@
 7. While there is no need for bulletins headers in full MET-SWIM, removing this from existing arrangements need complete overhaul of existing preparation, exchange and consumption systems.  
 
 ## Actions
-1. Choy to prepare a draft SN to seek other's view on the likely infrastructure of end-state MET-SWIM, and to consolidate views on:
+1. [ ] Choy to prepare a draft SN to seek other's view on the likely infrastructure of end-state MET-SWIM, and to consolidate views on:
    * Whether there is a need to have regional hubs and inter-regional gateway and if so their use cases
    * If there is no regional hub how to enable global distribution of data
    * Is there still a benefit to have Tier 1 (peer-to-peer global distribution of baseline/essential data) and Tier 2 (consumer's direct access of the producers' extraordinary data (like high fidelity data), as well as global data (i.e. broker))?
    * What is the role of MSP and a broker?
    * The need to provide discovery services on resources
-2. Matt would like to separately handle this SN and the SN/IP on bulletin and bulletin headers, although it is worth indicating the use of gml:identifier.
+2. [ ] Matt would like to separately handle this SN and the SN/IP on bulletin and bulletin headers, although it is worth indicating the use of gml:identifier.
 
 ## Attendees
 *   Matt Wagner
