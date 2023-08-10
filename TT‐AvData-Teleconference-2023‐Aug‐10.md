@@ -27,7 +27,7 @@
 - [ ] Mark ask NOAA Swx advisory experts if there is a chance of unlimited advisory replacements (should we not limit it to 4?)
 
 ## Next Meeting
-31 August 2023 12-13 UTC
+[31 August 2023 12-13 UTC](https://github.com/wmo-im/iwxxm/wiki/TT%E2%80%90AvData-Teleconference-2023%E2%80%90Aug%E2%80%9031)
 
 ## Attendees
 * BL Choy
