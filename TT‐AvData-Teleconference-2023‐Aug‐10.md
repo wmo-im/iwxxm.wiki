@@ -23,6 +23,7 @@
 - 
 
 ## Actions
+- [ ] Anna find out if code registery / common / nilReason is under the responsibility of TT-AvData. 
 
 ## Next Meeting
 TBD 
@@ -35,12 +36,12 @@ TBD
 * Rodrigo Cortees
 * Anna Milan
 * Dirk Zinkhan
+* Youssef Darari
 
 ### Apologies
 * Wilberforce Kikwasi
 * Yann Génin
 * Dmitry Moryakov
-* Youssef Darari
 * Hyein Yu
 * Ján Körösi
 
