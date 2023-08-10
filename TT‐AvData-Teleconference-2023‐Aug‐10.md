@@ -7,6 +7,7 @@
 1.  Review agenda
 1.  Updates since last meeting (Team)
 1.  Discussion on the progress of schema development (Choy)
+    * Updates to SWA and VAA have been completed.  A diff can be found at https://github.com/blchoy/iwxxm/commit/165031f66538f0eef7d3ad4e476fcc872e713725
 1.  Forthcoming events:
     * Conduct public consultation on changes in the proposed Amendment 81 (**Jun to Sep?** 2023)
     * Review of responses from public consultation (**Sep to Nov?** 2023)
