@@ -18,6 +18,10 @@
 1.  [Shelved] Review outstanding issues with no milestones (Anna).
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 
+## Notes
+- (Choy) the development of the IWXXM schema for Amd 81 is still in progress, new goal is to have it available for public consulation by end of August; the plan is to have is released by the time the Amd 81 is approved in November. There is a team working on changing the "applicable date" to give developers time to implement.
+- 
+
 ## Actions
 
 ## Next Meeting
@@ -26,19 +30,19 @@ TBD
 ## Attendees
 * BL Choy
 * Mark Oberfield
-* Ján Körösi
 * Boonchai Tepyose
 * Raquel Viquez
 * Rodrigo Cortees
-* Wilberforce Kikwasi
 * Anna Milan
-* Yann Génin
-* Dmitry Moryakov
 * Dirk Zinkhan
-* Youssef Darari
-* Hyein Yu
 
 ### Apologies
+* Wilberforce Kikwasi
+* Yann Génin
+* Dmitry Moryakov
+* Youssef Darari
+* Hyein Yu
+* Ján Körösi
 
 
 
