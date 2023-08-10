@@ -1,5 +1,5 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
-*   [TT-AvData-Teleconference-2023-Aug-10](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Aug-10) 
+*   [2023-Aug-10](https://github.com/wmo-im/iwxxm/wiki/TT%E2%80%90AvData-Teleconference-2023%E2%80%90Aug%E2%80%9010): TT-AvData teleconference (draft agenda) 
 *   [2023-Jul-27](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Jul-27): MIE Activity 1.7 (Draft minutes for comment)
 *   [2023-Jul-20](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Jul-20): MIE Activity 2.7 (Draft minutes for comment)
 *   2023-Jul-19: TT-WIS2-SWIM pre-meeting informal discussion
