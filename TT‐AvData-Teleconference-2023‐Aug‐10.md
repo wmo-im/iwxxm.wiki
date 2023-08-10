@@ -20,10 +20,11 @@
 
 ## Notes
 - (Choy) the development of the IWXXM schema for Amd 81 is still in progress, new goal is to have it available for public consulation by end of August; the plan is to have is released by the time the Amd 81 is approved in November. There is a team working on changing the "applicable date" to give developers time to implement.
-- 
+- Choy reviewed the changes developed so far; team discussed pros/cons of codelists vs enumerations; 
 
 ## Actions
 - [ ] Anna find out if code registery / common / nilReason is under the responsibility of TT-AvData. 
+- [ ] Mark ask NOAA Swx advisory experts if there is a chance of unlimited advisory replacements (should we not limit it to 4?)
 
 ## Next Meeting
 TBD 
