@@ -44,7 +44,7 @@
 
 
 ## Actions
-1.  ~Prepare FT2023-2 on the introduction of new WMO Abbreviated Headers in WMO No.386.~ _intended for FT2024-1_
+1.  ~Prepare FT2023-2 on the~ introduction of new WMO Abbreviated Headers in WMO No.386. _Now intended for FT2024-1_
 
 ## Next Meeting
 TBI - a Doodle Poll will be sent out to establish the next meeting in July. 
