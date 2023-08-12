@@ -19,12 +19,14 @@
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 
 ## Notes
-- (Choy) the development of the IWXXM schema for Amd 81 is still in progress, new goal is to have it available for public consulation by end of August; the plan is to have is released by the time the Amd 81 is approved in November. There is a team working on changing the "applicable date" to give developers time to implement.
-- Choy reviewed the changes developed so far; team discussed pros/cons of codelists vs enumerations; 
+- Choy presented the changes to be included in IWXXM 2024-x so far.  **All** to review the proposed changes to SWA (Issue #[308](https://github.com/wmo-im/iwxxm/issues/308)) and VAA (Issue #[307](https://github.com/wmo-im/iwxxm/issues/307)) and provide comments there.
+- Choy indicated that the development of the IWXXM schema for Amd 81 is still in progress, new goal is to have it available for public consultation by end of August; the plan is to have is released (published) by the time the Amd 81 is approved in November 2024. ICAO WG-MIE is working on a proposal to include a delayed applicable date of respective ICAO Annex 3/PANS-MET requirements to give developers time to implement, but that won't be materialized until Am82 (likely 2027).
 
 ## Actions
-- [ ] Anna find out if code registery / common / nilReason is under the responsibility of TT-AvData. 
-- [ ] Mark ask NOAA Swx advisory experts if there is a chance of unlimited advisory replacements (should we not limit it to 4?)
+- [ ] All to review the proposed changes to SWA (Issue #[308](https://github.com/wmo-im/iwxxm/issues/308)) and VAA (Issue #[307](https://github.com/wmo-im/iwxxm/issues/307)) and provide comments there.
+- [ ] Choy to continue working with Mark on including changes regarding to QVA and VONA in IWXXM 2024-x.
+- [ ] Anna to find out if registry http://codes.wmo.int/common/nil is under the responsibility of TT-AvData.
+- [ ] Mark to ask NOAA SWA experts if there is a chance of having more than 4 previous advisories to be replaced.
 
 ## Next Meeting
 [31 August 2023 12-13 UTC](https://github.com/wmo-im/iwxxm/wiki/TT%E2%80%90AvData-Teleconference-2023%E2%80%90Aug%E2%80%9031)
