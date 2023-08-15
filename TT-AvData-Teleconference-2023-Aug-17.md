@@ -1,0 +1,16 @@
+## Details
+
+2023-Aug-17, 12:00-13:00 UTC, Webex
+
+## Agenda
+1.  Development of IWXXM schemas for VONA and QVA:
+    - Recap the [previous discussion with Paula](https://github.com/wmo-im/iwxxm/wiki/VONA-Design-Review-Teleconference-2023-Mar-1#discussions-and-actions) on 1 Mar 2023. 
+1.  Consolidate initial thoughts on the overall layout of future WxObjects.
+
+## Notes
+
+## Actions
+
+## Attendees
+* BL Choy
+* Mark Oberfield
