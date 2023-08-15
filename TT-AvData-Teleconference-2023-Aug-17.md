@@ -4,7 +4,8 @@
 
 ## Agenda
 1.  Development of IWXXM schemas for VONA and QVA:
-    - Recap the [previous discussion with Paula](https://github.com/wmo-im/iwxxm/wiki/VONA-Design-Review-Teleconference-2023-Mar-1#discussions-and-actions) on 1 Mar 2023. 
+    - Recap the [previous discussion with Paula](https://github.com/wmo-im/iwxxm/wiki/VONA-Design-Review-Teleconference-2023-Mar-1#discussions-and-actions) on 1 Mar 2023.
+    - Also note [Tim Haile's expectation](https://github.com/orgs/team-sx/discussions/1) on adapting (part of) a published format for use in not too much different situations.
 1.  Consolidate initial thoughts on the overall layout of future WxObjects.
 
 ## Notes
