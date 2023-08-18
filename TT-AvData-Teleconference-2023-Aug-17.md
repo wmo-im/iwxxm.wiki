@@ -22,9 +22,47 @@
 
 ## Actions
 * [ ] Choy to finalize IWXXM VONA and QVA based on those prepared by Mark and let him review.
-* [ ] Mark to provide some insight into possible representation of element phenomenonProperty as well as their use case, like the representation of a time series with [TimeseriesML](https://www.ogc.org/standard/tsml/).
+* [x] Mark to provide some insight into possible representation of element phenomenonProperty as well as their use case, like the representation of a time series with [TimeseriesML](https://www.ogc.org/standard/tsml/).
 * [ ] All to [post use cases](https://github.com/orgs/team-sx/discussions) on the reporting of observational/forecast meteorological parameters to broaden the view of those involved in the design of IWXXM-SX.
 
 ## Attendees
 * BL Choy
 * Mark Oberfield
+
+##
+Timeseries can be represented as below. The `gc:rangeType` can be as simple or multi-valued as needed. 
+```
+   <phenomenonProperty>
+        <tsml:TimeseriesDomainRange gml:id="uuid.2177b59e-f149-4c32-964c-4e4ea89324c4">
+            <gml:domainSet>
+                <tsml:TimePositionList gml:id="uuid.dd4b6365-5703-47ca-af2e-831824f3afa2">
+                    <tsml:timePositionList>2023-08-18T21:17:00 2023-08-18T21:18:00 2023-08-18T21:19:00 2023-08-18T21:20:00 2023-08-18T21:21:00 2023-08-18T21:22:00
+                       2023-08-18T21:23:00 2023-08-18T21:24:00 2023-08-18T21:25:00 2023-08-18T21:26:00 2023-08-18T21:27:00</tsml:timePositionList>
+                </tsml:TimePositionList>
+            </gml:domainSet>
+            <gml:rangeSet>
+                <gml:QuantityList uom="deg">123 127 125 122 124 128 127 125 132 124</gml:QuantityList>
+                <gml:QuantityList uom="m/s">5.1 6.0 5.9 6.7 6.6 8.0 4.5 4.3 5.1 5.2</gml:QuantityList>
+                <!-- 
+                     etc. etc.
+                   -->
+            </gml:rangeSet>
+            <!-- gc:rangeType can refer to a external resource that describes this time series, OR
+                 use swe:DataRecord to describe the TS inline as shown here -->
+            <gc:rangeType>
+                <swe:DataRecord>
+                    <swe:field name="windDirection">
+                        <swe:Text>
+                            <swe:description>Instantaneous wind direction at 10 metres AGL</swe:description>
+                        </swe:Text>
+                    </swe:field>
+                    <swe:field name="windSpeed">
+                        <swe:Text>
+                            <swe:description>Instantaneous wind speed at 10 metres AGL</swe:description>
+                        </swe:Text>                        
+                    </swe:field>
+                </swe:DataRecord>
+            </gc:rangeType>
+        </tsml:TimeseriesDomainRange>
+    </phenomenonProperty>
+```
