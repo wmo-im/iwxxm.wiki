@@ -21,7 +21,7 @@
 * The need to deal with 'holes' in 2D surfaces and 2.5D volumes was discussed.  It was noticed that the current 2.5D representation only supports holes that extends from the top to the bottom of the 2.5D volume (or slab).  If a hole doesn't get through the slab, there will be a need to make it into two horizontal slabs, one on top of the other, and one with through hole but not the other.
 
 ## Actions
-* [ ] Choy to finalize IWXXM VONA and QVA based on those prepared by Mark
+* [ ] Choy to finalize IWXXM VONA and QVA based on those prepared by Mark and let him review.
 * [ ] Mark to provide some insight into possible representation of element phenomenonProperty as well as their use case, like the representation of a time series with [TimeseriesML](https://www.ogc.org/standard/tsml/).
 * [ ] All to post use cases on the reporting of observational/forecast meteorological parameters to broaden the view of those involved in the design of IWXXM-SX.
 
