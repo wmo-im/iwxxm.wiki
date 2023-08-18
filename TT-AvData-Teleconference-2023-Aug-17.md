@@ -23,7 +23,7 @@
 ## Actions
 * [ ] Choy to finalize IWXXM VONA and QVA based on those prepared by Mark and let him review.
 * [ ] Mark to provide some insight into possible representation of element phenomenonProperty as well as their use case, like the representation of a time series with [TimeseriesML](https://www.ogc.org/standard/tsml/).
-* [ ] All to post use cases on the reporting of observational/forecast meteorological parameters to broaden the view of those involved in the design of IWXXM-SX.
+* [ ] All to [post use cases](https://github.com/orgs/team-sx/discussions) on the reporting of observational/forecast meteorological parameters to broaden the view of those involved in the design of IWXXM-SX.
 
 ## Attendees
 * BL Choy
