@@ -7,8 +7,7 @@
 1.  Review agenda
 1.  Updates since last meeting (Team)
     - [ ] All to review the proposed changes to SWA (Issue #[308](https://github.com/wmo-im/iwxxm/issues/308)) and VAA (Issue #[307](https://github.com/wmo-im/iwxxm/issues/307)) and provide comments there.
-    - [ ] Choy to continue working with Mark on including changes regarding to QVA and VONA in IWXXM 2024-x.
-    - [ ] Anna to find out if registry http://codes.wmo.int/common/nil is under the responsibility of TT-AvData.
+    - [X] Anna to find out if registry http://codes.wmo.int/common/nil is under the responsibility of TT-AvData. (AM: Yes and other teams if needed, see [MoC vI.3](https://library.wmo.int/doc_num.php?explnum_id=10530) Section 3, p. 6)
     - [ ] Mark to ask NOAA SWA experts if there is a chance of having more than 4 previous advisories to be replaced.
 1.  Discussion on the progress of schema development (Choy)
 1.  Forthcoming events:
