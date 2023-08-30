@@ -16,6 +16,7 @@
     * Review of responses from public consultation (mid-Nov- 6 December 2023)
     * Review and approve changes to IWXXM involved in Amendment 81 for FT2024-1 (Tentatively mid-Dec 2023.  Release date subject to when Amendment 81 is approved by ANC (if there are impacts to IWXXM) and the difference between the approved and proposed versions of Annex 3/PANS-MET)
     * ICAO WG-MIE/11 4-7 December
+1. Next meeting date and time 
 1.  [Shelved] Outstanding work of previous meetings (Team): There were no further updates to these topics. 
     * XSD locations for IWXXM packages ([#271](https://github.com/wmo-im/iwxxm/issues/271)) (Jan)
     * On-going populating new examples in wmo-im/iwxxm-translation (Mark, Jan and Dmitry)
