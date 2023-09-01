@@ -10,7 +10,7 @@
 1.  Updates since last meeting (Team)
     - [ ] All to review the proposed changes to SWA (Issue #[308](https://github.com/wmo-im/iwxxm/issues/308)) and VAA (Issue #[307](https://github.com/wmo-im/iwxxm/issues/307)) and provide comments there.
     - [X] Anna to find out if registry http://codes.wmo.int/common/nil is under the responsibility of TT-AvData. (AM: Yes and other teams if needed, see [MoC vI.3](https://library.wmo.int/doc_num.php?explnum_id=10530) Section 3, p. 6)
-    - [ ] Mark to ask NOAA SWA experts if there is a chance of having more than 4 previous advisories to be replaced.
+    - [x] Mark to ask NOAA SWA experts if there is a chance of having more than 4 previous advisories to be replaced. (MO: Consulted w/ Rob Steenburgh; Four is sufficient.)
 1.  Discussion on the progress of schema development (Choy)
 1.  Forthcoming events:
     * Conduct public consultation on changes in the proposed Amendment 81 (early September to early December 2023)
