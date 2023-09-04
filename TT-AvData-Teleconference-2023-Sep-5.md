@@ -11,6 +11,9 @@
     - [ ] All to review the proposed changes to SWA (Issue #[308](https://github.com/wmo-im/iwxxm/issues/308)) and VAA (Issue #[307](https://github.com/wmo-im/iwxxm/issues/307)) and provide comments there.
         - Design choices to consider:
             1. For elements with non-existing or nil content make it either (i) optional or (ii) mandatory but "nillable" and the provision of nilReason
+            1. In VONA a volcano is referenced by name and IAVCEI number, and we also want to share these in defining a volcano in QVACI.  Should we also make reference to the "volcano information database" and its number in the database?
+            1. A WxObject is an instance of MeteorologicalFeature and is supposed to be prepared by the originator.  For the volcano object should we allow QVA/VONA producer to introduce additional stuff (e.g. remarks) in it?  Recall that a WxObject need not be explicitly defined in an IWXXM instance but can reference online resources with a URL.
+            1. In QVACI if we want to make back references to VONA, do we want to do it as part of volcano properties or as part of QVACI?
     - [X] Anna to find out if registry http://codes.wmo.int/common/nil is under the responsibility of TT-AvData. (AM: Yes and other teams if needed, see [MoC vI.3](https://library.wmo.int/doc_num.php?explnum_id=10530) Section 3, p. 6)
     - [x] Mark to ask NOAA SWA experts if there is a chance of having more than 4 previous advisories to be replaced. (MO: Consulted w/ Rob Steenburgh; Four is sufficient.)
 1.  Discussion on the progress of schema development (Choy)
