@@ -46,9 +46,13 @@
 
 ## Notes
   - Anna needs to send report (in email to Becky and Tim) on WMO activities and Communication Task for MIE on Tuesday; 
-  - (Choy) has any one reviewed the proposed changes to SWA? (Dirk) no time yet (Mark) has response on DAYSIDE and looked at VAA with no comment; (Raquel) couldn't figure out how to download the data and requested for Choy to send link and they will set up a side workshop for showing how to test and review (and include Boonchai);  
-
-
+  - Review actions
+     - (Choy) has any one reviewed the proposed changes to SWA? (Dirk) no time yet (Mark) has response on DAYSIDE and looked at VAA with no comment; (Raquel) couldn't figure out how to download the data and requested for Choy to send link and they will set up a side workshop for showing how to test and review (and include Boonchai);  
+     - Choy would like to develop a plan to review the codelists
+     - Mark confirmed that 4 previous advisories should be sufficient
+  - Schema development
+     - the team discussed alternative words than "Product" and "data set" was suggested
+     - 
 
 ## Actions
 
@@ -61,18 +65,15 @@ TBD
 * Boonchai Tepyose
 * Raquel Viquez
 * Dirk Zinkhan
-
-
-* Rodrigo Cortees
 * Anna Milan
+
+### Apologies
+* Rodrigo Cortes
 * Youssef Darari
 * Wilberforce Kikwasi
 * Yann Génin
 * Dmitry Moryakov
 * Hyein Yu
 * Ján Körösi
-
-### Apologies
-
 
 
