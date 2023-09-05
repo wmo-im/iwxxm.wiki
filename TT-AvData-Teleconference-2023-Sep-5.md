@@ -45,23 +45,32 @@
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 
 ## Notes
-  - Anna needs to send report (in email to Becky and Tim) on WMO activities and Communication Task for MIE on Tuesday; some points: need to understand when Annex 3 will be approved by ANC (is it still Nov 2024?); communication is in ICAO court; 
+  - Secretariat updates
+     - Anna to send report (in email to Becky and Tim) on WMO activities for MIE on Tuesday.  Intention: (1) Ask when Annex 3 will be approved by ANC (before the applicable date which is understood to be Nov 2024); (2) Make sure there is an action item on Communication Task for ICAO Secretariat to follow.
+     - Boonchai and Raquel to include their names in https://contacts.wmo.int
   - Review actions
-     - (Choy) has any one reviewed the proposed changes to SWA? (Dirk) no time yet (Mark) has response on DAYSIDE and looked at VAA with no comment; (Raquel) couldn't figure out how to download the data and requested for Choy to send link and they will set up a side workshop for showing how to test and review (and include Boonchai);  
-     - Choy would like to develop a plan to review the codelists
-     - Mark confirmed that 4 previous advisories should be sufficient
+     - Anna indicated that the team will have to manage Code Table D-1 as it is used with GML and IWXXM is the only format in WMO which is using GML.
+     - Choy to move Mark's comment on SWA to respective issue.
+     - Raquel indicated that she was not familiar with downloading and validating the schemas.  Choy to conduct a workshop to help Raquel and Boonchai to kick-start schema validation as well as code list management. 
+     - Mark confirmed that 4 previous advisories should be sufficient.
   - Schema development
-     - the team discussed alternative words than "Product" and "Data set" was suggested
-     - Choy presented the updates to the UML model for VAA
-     - Choy noted that new volcanoes may not have identifiers assigned yet
-     - Team discussed requirements "optional" fields to be filled out with "nillable" values
+     - The team discussed alternative words than "Product".  "Collection", "Collective" and "Data set" are potential candidates.
+     - Choy presented the updates to the UML model for QVA.
+     - Choy raised some design considerations:
+         - The team was aware that in a TAC message the name of null elements may be required to exist to maintain the message's structure, but for an XML message this may not be the case.  For new non-legacy IWXXM reports we may allow null elements to be left out to avoid having a list of empty elements with nilReasons.
+         - The team discussed the use of gml:identifier to uniquely identify a WxObject as well as a WxObject collection.
+         - The team discussed the adoption of descriptions of a volcano from VONA.  WG-MOG's views on the finalized one may be required.
+         - The team discussed the use of iwxxm:ElevatedVolume instead of aixm:AuthorityForAirspace to describe the responsible area of a VAAC.  WG-MOG's views on whether a more generic or an aviation specific description of the region/space is more appropriate.
+         - The team discussed the need to reference other information (e.g. VONA) and appropriate place for them (e.g. as a property of volcano or as part of the collective).  WG-MOG's views will be sought.
+         - The team discussed the use of the collect to hold other collective-wide information (e.g. ash dispersion model information).
+         - The team was aware that the WMOCategoryCode enumeration may need to be revised.  Especially the WMO Core Metadata Profile version 1.3 has been superseded with a new version.
+         - Mark mentioned that iwxxm:ashDensityEqualsOrExceeds comes from Karen and is considered to be a requirement.  However, similar element does not exist in WAFS SIGWX F/C.  WG-MOG's views on whether retrofitting is required for WAFS SIGWX F/C.
      
 ## Actions
-- [ ] Choy set up side "workshop" to guide new members on how to review and test IWXXM
-- [ ] Anna look up WMOCategoryCode and use in WCMP, WCMP2(?) and IWXXM (VAA)
-- [ ] Mark and Choy follow up to see if need additional codes other than IAVCEINumber for VAA?
-- [ ] Mark and Choy follow up on categories needed for ashDensityCategory VAA?
-
+- [ ] Choy to set up side a workshop to guide new members on how to review and test IWXXM as well as management of the code lists (20 or 21 Sep)
+- [ ] Anna to look up the original source of WMOCategoryCode and how it is being used in WCMP and/or WCMP2(?)
+- [ ] Mark and Choy to finalize the design of QVA and VONA (25-29 Sep)
+- [ ] Mark and Choy to follow up with WG-MOG to finalize the design of QVA and VONA
 
 ## Next Meeting
 [26 September 2023 12UTC](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Sep-26)
