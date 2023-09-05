@@ -1,7 +1,7 @@
 ## Details
 2023-Sept-36, 12:00-13:30 UTC, Microsoft Teams
 
-## Agenda
+## Agenda (draft)
 1.  Welcome 
 1.  Review agenda
 1.  Secretariat update
