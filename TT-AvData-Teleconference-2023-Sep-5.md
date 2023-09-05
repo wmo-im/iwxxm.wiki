@@ -29,6 +29,7 @@
         - In VONA a volcano is referenced by name and IAVCEI number, and we also want to share these in defining a volcano in QVACI.  Should we also make reference to the "volcano information database" and its number in the database?
         - A WxObject is an instance of MeteorologicalFeature and is supposed to be prepared by the originator.  For the volcano object should we allow QVA/VONA producer to introduce additional stuff (e.g. remarks) in it?  Recall that a WxObject need not be explicitly defined in an IWXXM instance but can reference online resources with a URL.
         - In QVACI if we want to make back references to VONA, do we want to do it as part of volcano properties or as part of QVACI?
+        - How can we best present a category (ashDensityCategory) as well as the value it refers to (ashDensityEqualsOrExceeds)?
 1.  Forthcoming events:
     * Conduct public consultation on changes in the proposed Amendment 81 (early September to early December 2023)
     * Review of responses from public consultation (mid-Nov- 6 December 2023)
