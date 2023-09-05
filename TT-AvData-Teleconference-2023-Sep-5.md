@@ -13,10 +13,22 @@
     - [x] Mark to ask NOAA SWA experts if there is a chance of having more than 4 previous advisories to be replaced. (MO: Consulted w/ Rob Steenburgh; Four is sufficient.)
 1.  Discussion on the progress of schema development (Choy)
     - Design choices to consider:
-        1. For elements with non-existing or nil content make it either (i) optional or (ii) mandatory but "nillable" and with nilReason
-        1. In VONA a volcano is referenced by name and IAVCEI number, and we also want to share these in defining a volcano in QVACI.  Should we also make reference to the "volcano information database" and its number in the database?
-        1. A WxObject is an instance of MeteorologicalFeature and is supposed to be prepared by the originator.  For the volcano object should we allow QVA/VONA producer to introduce additional stuff (e.g. remarks) in it?  Recall that a WxObject need not be explicitly defined in an IWXXM instance but can reference online resources with a URL.
-        1. In QVACI if we want to make back references to VONA, do we want to do it as part of volcano properties or as part of QVACI?
+        - For elements with non-existing or nil content make it either (i) optional or (ii) mandatory but "nillable" and with nilReason
+            ```
+            <element1>
+                ...
+            </element1>
+
+            or
+
+            <element1>
+                <element2 xsi:nil="true" nilReason="http://codes.wmo.int/common/nil/missing"/>
+                ...
+            </element1>
+            ```   
+        - In VONA a volcano is referenced by name and IAVCEI number, and we also want to share these in defining a volcano in QVACI.  Should we also make reference to the "volcano information database" and its number in the database?
+        - A WxObject is an instance of MeteorologicalFeature and is supposed to be prepared by the originator.  For the volcano object should we allow QVA/VONA producer to introduce additional stuff (e.g. remarks) in it?  Recall that a WxObject need not be explicitly defined in an IWXXM instance but can reference online resources with a URL.
+        - In QVACI if we want to make back references to VONA, do we want to do it as part of volcano properties or as part of QVACI?
 1.  Forthcoming events:
     * Conduct public consultation on changes in the proposed Amendment 81 (early September to early December 2023)
     * Review of responses from public consultation (mid-Nov- 6 December 2023)
