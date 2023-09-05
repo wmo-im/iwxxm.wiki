@@ -13,6 +13,7 @@
     - [x] Mark to ask NOAA SWA experts if there is a chance of having more than 4 previous advisories to be replaced. (MO: Consulted w/ Rob Steenburgh; Four is sufficient.)
 1.  Discussion on the progress of schema development (Choy)
     - Design choices to consider:
+        - Can we not use the word "product"?  Can we use the term "collective", "collection" to indicate the potentially loose relationship among objects the collective carries?
         - For elements with non-existing or nil content make it either (i) optional or (ii) mandatory but "nillable" and with nilReason
             ```
             <element1>
