@@ -45,19 +45,26 @@
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 
 ## Notes
-  - Anna needs to send report (in email to Becky and Tim) on WMO activities and Communication Task for MIE on Tuesday; 
+  - Anna needs to send report (in email to Becky and Tim) on WMO activities and Communication Task for MIE on Tuesday; some points: need to understand when Annex 3 will be approved by ANC (is it still Nov 2024?); communication is in ICAO court; 
   - Review actions
      - (Choy) has any one reviewed the proposed changes to SWA? (Dirk) no time yet (Mark) has response on DAYSIDE and looked at VAA with no comment; (Raquel) couldn't figure out how to download the data and requested for Choy to send link and they will set up a side workshop for showing how to test and review (and include Boonchai);  
      - Choy would like to develop a plan to review the codelists
      - Mark confirmed that 4 previous advisories should be sufficient
   - Schema development
-     - the team discussed alternative words than "Product" and "data set" was suggested
-     - 
-
+     - the team discussed alternative words than "Product" and "Data set" was suggested
+     - Choy presented the updates to the UML model for VAA
+     - Choy noted that new volcanoes may not have identifiers assigned yet
+     - Team discussed requirements "optional" fields to be filled out with "nillable" values
+     
 ## Actions
+- [ ] Choy set up side "workshop" to guide new members on how to review and test IWXXM
+- [ ] Anna look up WMOCategoryCode and use in WCMP, WCMP2(?) and IWXXM (VAA)
+- [ ] Mark and Choy follow up to see if need additional codes other than IAVCEINumber for VAA?
+- [ ] Mark and Choy follow up on categories needed for ashDensityCategory VAA?
+
 
 ## Next Meeting
-TBD
+26 September 2023 12UTC
 
 ## Attendees
 * BL Choy
