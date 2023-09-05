@@ -67,9 +67,9 @@
          - Mark mentioned that iwxxm:ashDensityEqualsOrExceeds comes from Karen and is considered to be a requirement.  However, similar element does not exist in WAFS SIGWX F/C.  WG-MOG's views on whether retrofitting is required for WAFS SIGWX F/C.
      
 ## Actions
-- [ ] Choy to set up side a workshop to guide new members on how to review and test IWXXM as well as management of the code lists (20 or 21 Sep)
+- [ ] Choy to set up side a workshop to guide new members on how to review and test IWXXM as well as management of the code lists
 - [ ] Anna to look up the original source of WMOCategoryCode and how it is being used in WCMP and/or WCMP2(?)
-- [ ] Mark and Choy to finalize the design of QVA and VONA (25-29 Sep)
+- [ ] Mark and Choy to finalize the design of QVA and VONA
 - [ ] Mark and Choy to follow up with WG-MOG to finalize the design of QVA and VONA
 
 ## Next Meeting
