@@ -1,12 +1,13 @@
 ## Details
 
-2023-Aug-31, 12:00-13:00 UTC, Microsoft Teams
+2023-Sept-5, 12:00-13:00 UTC, Microsoft Teams
 
 ## Agenda
 1.  Welcome 
 1.  Review agenda
 1.  Secretariat update
     - Two members are still not in the WMO Contacts DB (Raquel, Boonchai)
+    - Report for MIE next Tuesday
 1.  Updates since last meeting (Team)
     - [ ] All to review the proposed changes to SWA (Issue #[308](https://github.com/wmo-im/iwxxm/issues/308)) and VAA (Issue #[307](https://github.com/wmo-im/iwxxm/issues/307)) and provide comments there.
     - [X] Anna to find out if registry http://codes.wmo.int/common/nil is under the responsibility of TT-AvData. (AM: Yes and other teams if needed, see [MoC vI.3](https://library.wmo.int/doc_num.php?explnum_id=10530) Section 3, p. 6)
