@@ -64,7 +64,7 @@
 
 
 ## Next Meeting
-26 September 2023 12UTC
+[26 September 2023 12UTC](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Sep-26)
 
 ## Attendees
 * BL Choy
