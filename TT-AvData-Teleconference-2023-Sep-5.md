@@ -45,6 +45,10 @@
     * https://github.com/wmo-im/iwxxm/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone
 
 ## Notes
+  - Anna needs to send report (in email to Becky and Tim) on WMO activities and Communication Task for MIE on Tuesday; 
+  - (Choy) has any one reviewed the proposed changes to SWA? (Dirk) no time yet (Mark) has response on DAYSIDE and looked at VAA with no comment; (Raquel) couldn't figure out how to download the data and requested for Choy to send link and they will set up a side workshop for showing how to test and review (and include Boonchai);  
+
+
 
 ## Actions
 
@@ -56,9 +60,11 @@ TBD
 * Mark Oberfield
 * Boonchai Tepyose
 * Raquel Viquez
+* Dirk Zinkhan
+
+
 * Rodrigo Cortees
 * Anna Milan
-* Dirk Zinkhan
 * Youssef Darari
 * Wilberforce Kikwasi
 * Yann Génin
