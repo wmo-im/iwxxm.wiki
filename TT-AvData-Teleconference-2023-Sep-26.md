@@ -8,6 +8,7 @@
     - changes in WMO manuals related to WMO-No.49/ICAO Annex 3
 1.  Updates since last meeting (Team)
 1.  Discussion on the progress of schema development (Choy)
+    - Removal of Class AerodromeRunwayState subsequent to the removal of the corresponding elements in METAR/SPECI in Amendment 79/80.
 
 ## Notes
 
