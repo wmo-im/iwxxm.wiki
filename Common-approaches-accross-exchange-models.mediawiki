@@ -19,7 +19,8 @@ IWXXM previously used a versioning methodology adapted from other WMO standards 
 ** X.Y.Z_ALPHA
 ** X.Y.Z_BETA
 ** X.Y.Z_RC
-An optional increment may be added in order to distinguish between multiple ALPHA, BETA or RC versions (e.g. X.Y.Z_RC2)
+An optional increment may be added in order to distinguish between multiple ALPHA, BETA or RC versions (e.g. X.Y.Z_RC2)<br><br>
+[https://www.w3.org/XML/2005/xsd-versioning-use-cases/2006-01-31.html#p57 ''W3C XML Schema Versioning Use Cases''] has provided further elaborations on XML schema forward and backward compatibilities.
 
 <h2>Use of deprecation</h2>
 ''('''Withheld'''.  See [https://github.com/wmo-im/iwxxm/issues/102 #102] for more discussions on this topic)''<br><br>
