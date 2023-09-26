@@ -30,19 +30,19 @@ TBD
 
 ## Attendees
 * BL Choy
-* Mark Oberfield
 * Boonchai Tepyose
-* Raquel Viquez
 * Dirk Zinkhan
-* Anna Milan
 * Rodrigo Cortes
+* Ján Körösi
+* Anna Milan
+
+### Apologies
+* Mark Oberfield
+* Raquel Viquez
 * Youssef Darari
 * Wilberforce Kikwasi
 * Yann Génin
 * Dmitry Moryakov
 * Hyein Yu
-* Ján Körösi
-
-### Apologies
 
 
