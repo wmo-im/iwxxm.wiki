@@ -21,9 +21,16 @@
 1.  Information on WG-MRAD's request to update Table 4678 in WMO No.306 Vol. I.1, and the subsequent need to update the code list and WMO Codes Registry. Do we want to take this opportunity to form a team to review code lists being used by IWXXM?
 
 ## Notes
+- Choy opened the meeting
+- Anna talked about the impact of Resolution 12 (Cg-19) on IWXXM and recommends replacing all references to WMO-No. 49 in the 2024 release; the team agrees that previous versions of IWXXM should not be updated; Choy noted that the codes registry needs a full review;
+- Choy presented some of the changes based on TAC relaxations
+- Choy presented some options for updating IWXXM examples of the TAC and IWXXM examples for capability demonstrators
+   1. remove it completely
+   2. update into latest version and keep it in the examples directory
+   3. update but move to iwxxm-translation repository in GitHub
+- Choy presented options for VONA using the weather object (WxObject) approach (https://github.com/wmo-im/iwxxm/issues/305)
 
 ## Actions
-
 
 ## Next Meeting
 TBD
@@ -34,10 +41,10 @@ TBD
 * Dirk Zinkhan
 * Rodrigo Cortes
 * Ján Körösi
+* Mark Oberfield
 * Anna Milan
 
 ### Apologies
-* Mark Oberfield
 * Raquel Viquez
 * Youssef Darari
 * Wilberforce Kikwasi
