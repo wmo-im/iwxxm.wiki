@@ -23,7 +23,7 @@
 ## Notes
 - Choy opened the meeting
 - Anna talked about the impact of Resolution 12 (Cg-19) on IWXXM and recommends replacing all references to WMO-No. 49 in the 2024 release; the team agrees that previous versions of IWXXM should not be updated; Choy noted that the codes registry needs a full review;
-- Choy presented some of the changes based on TAC relaxations
+- Choy presented some of the changes based on TAC relaxations (https://github.com/wmo-im/iwxxm/issues/309 and https://github.com/wmo-im/iwxxm/issues/325)
 - Choy presented some options for updating IWXXM examples of the TAC and IWXXM examples for capability demonstrators
    1. remove it completely
    2. update into latest version and keep it in the examples directory
