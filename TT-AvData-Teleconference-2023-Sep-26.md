@@ -8,7 +8,14 @@
     - changes in WMO manuals related to WMO-No.49/ICAO Annex 3
 1.  Updates since last meeting (Team)
 1.  Discussion on the progress of schema development (Choy)
-    - Removal of Class AerodromeRunwayState subsequent to the removal of the corresponding elements in METAR/SPECI in Amendment 79/80, especially on versioning (advancing from v3.1.0 to v3.2.0 or v3.1.1).
+    - Removal of IWXXM representations involving TAC element "Supplementary information/State of the runway" ([#325](https://github.com/wmo-im/iwxxm/issues/325)).
+        - Other decision: What are we going to do with examples [metar-EDDF-runwaystate.xml](https://schemas.wmo.int/iwxxm/2023-1/examples/metar-EDDF-runwaystate.xml) and [metar-LKKV.xml](https://schemas.wmo.int/iwxxm/2023-1/examples/metar-LKKV.xml).
+    - Relaxation of TAC constraints on IWXXM ([#309](https://github.com/wmo-im/iwxxm/issues/309)).
+    - Develop Volcano Observatory Notice for Aviation (VONA) by State Volcano Observatories (SVO) ([#305](https://github.com/wmo-im/iwxxm/issues/305))
+        - Other decision: Proposed new entry to WMOCategoryCode - volcanoObservations
+        - Other decision: Proposed new entry to code list - http://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH
+    - Add information on Quantitative Volcanic Ash (QVA) clouds ([#306](https://github.com/wmo-im/iwxxm/issues/306)).
+        - Other decision: Whether it is good to have both iwxxm:ashDensityCategory and iwxxm:ashDensityEqualsOrExceeds as they contain similar information.
 
 ## Notes
 
