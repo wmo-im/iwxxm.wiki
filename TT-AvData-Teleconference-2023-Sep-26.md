@@ -33,13 +33,14 @@
   - all are invited to review and post questions in the comments of issue 305
   - (Choy) it seems similar to METCE but this approach is more flexible; 
 - Choy presented the QVA approach (https://github.com/wmo-im/iwxxm/issues/306)
-- 
+- Goal is to make schemas available by 9 October for team review with a team meeting at the end of October for discussion
+
 
 ## Actions
 - [ ] All review updates in the https://github.com/wmo-im/iwxxm/issues within one week, especially in regards to the use of English wording; 
 
 ## Next Meeting
-TBD
+[2023-Oct-24](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Oct-24) 12:00-13:30 UTC
 
 ## Attendees
 * BL Choy
