@@ -15,7 +15,10 @@
         - Other decision: Proposed new entry to WMOCategoryCode - volcanoObservations
         - Other decision: Proposed new entry to code list - http://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH
     - Add information on Quantitative Volcanic Ash (QVA) clouds ([#306](https://github.com/wmo-im/iwxxm/issues/306)).
+        - Other decision: Proposed new entry to WMOCategoryCode - volcanoForecasts
         - Other decision: Whether it is good to have both iwxxm:ashDensityCategory and iwxxm:ashDensityEqualsOrExceeds as they contain similar information.
+    - Questions for WG-MOG on IWXXM VONA and QVACI
+1.  WG-MRAD's request to update Table 4678 in WMO No.306 Vol. I.1. Do we want to form a team to review code lists being used by IWXXM?
 
 ## Notes
 
