@@ -28,9 +28,15 @@
    1. remove it completely
    2. update into latest version and keep it in the examples directory
    3. update but move to iwxxm-translation repository in GitHub
-- Choy presented options for VONA using the weather object (WxObject) approach (https://github.com/wmo-im/iwxxm/issues/305)
+- Choy presented the refactored VONA using the weather object (WxObject) approach (https://github.com/wmo-im/iwxxm/issues/305)
+  - (Mark) looks good prefers 'volcanicObservations' for WMOCategoryCode
+  - all are invited to review and post questions in the comments of issue 305
+  - (Choy) it seems similar to METCE but this approach is more flexible; 
+- Choy presented the QVA approach (https://github.com/wmo-im/iwxxm/issues/306)
+- 
 
 ## Actions
+- [ ] All review updates in the https://github.com/wmo-im/iwxxm/issues within one week, especially in regards to the use of English wording; 
 
 ## Next Meeting
 TBD
