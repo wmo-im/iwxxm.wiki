@@ -7,7 +7,6 @@
 1.  Secretariat update
 1.  Updates since last meeting (Team)
 1.  Discussion on the progress of schema development (Choy)
-Do we want to take this opportunity to form a team to review code lists being used by IWXXM?
 
 ## Notes
 
