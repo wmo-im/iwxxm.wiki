@@ -30,11 +30,11 @@
   - (Choy) it seems similar to METCE but this approach is more flexible
 - Choy presented the QVA approach (https://github.com/wmo-im/iwxxm/issues/306)
 - Choy presented the WG-MRAD's request on the reinstatement of Ice Crystal (IC) in Table 4678 of WMO No.306 Vol. I.1: <img src="https://github.com/wmo-im/iwxxm/assets/30064374/d485c674-43bc-44a1-849b-7550254ae161" width="40%"> <img src="https://github.com/wmo-im/iwxxm/assets/30064374/5153f1ad-3557-4b96-b419-3ab5061bb5e0" width="75%">
-    - Two activities will have to be conducted:
+    - Two activities may be required, viz:
         - Revive the deleted entry of IC in Table 4678
         - Introduce suitable combinations involving IC in the codes registry under https://codes.wmo.int/306/4678
     - Anna indicated that WMO No.306 Vol. I.1 has been frozen: _"Per Resolution 12 (EC-69), 'the status of the Manual on Codes, Volume I.1 shall remain unchanged until such time as the traditional alphanumeric codes are no longer supported for operational exchange by World Weather Watch'"_
-    - Anna will take a look at how the team can proceed in maintaining the code list derived from Table 4678 (the code list can be regarded as asset of IWXXM as no one else is using it) without updating the table (the table is part of FM 15, FM 16 and FM 51) itself
+    - Noting that the code list can be regarded as asset of IWXXM as no one else is using it while Table 4678 is part of FM 15, FM 16 and FM 51, Anna will take a look at how the team can proceed in maintaining the code list derived from Table 4678 without updating the table itself.  We may also need to document the discrepancies between the code list and Table 4678 in WMO No.306 Vol. I.3 too
 - Goal is to make schemas available by 9 Oct for team review with a team meeting at the end of October for discussion
 
 ## Actions
