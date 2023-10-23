@@ -27,12 +27,19 @@
 - Choy presented the refactored VONA using the weather object (WxObject) approach (https://github.com/wmo-im/iwxxm/issues/305)
   - (Mark) looks good prefers 'volcanicObservations' for WMOCategoryCode
   - all are invited to review and post questions in the comments of issue 305
-  - (Choy) it seems similar to METCE but this approach is more flexible; 
+  - (Choy) it seems similar to METCE but this approach is more flexible
 - Choy presented the QVA approach (https://github.com/wmo-im/iwxxm/issues/306)
-- Goal is to make schemas available by 9 October for team review with a team meeting at the end of October for discussion
+- Choy presented the WG-MRAD's request on the reinstatement of Ice Crystal (IC) in Table 4678 of WMO No.306 Vol. I.1: <img src="https://github.com/wmo-im/iwxxm/assets/30064374/d485c674-43bc-44a1-849b-7550254ae161" width="40%"> <img src="https://github.com/wmo-im/iwxxm/assets/30064374/5153f1ad-3557-4b96-b419-3ab5061bb5e0" width="75%">
+    - Two activities will have to be conducted:
+        - Revive the deleted entry of IC in Table 4678
+        - Introduce suitable combinations involving IC in the codes registry under https://codes.wmo.int/306/4678
+    - Anna indicated that WMO No.306 Vol. I.1 has been frozen: _"Per Resolution 12 (EC-69), 'the status of the Manual on Codes, Volume I.1 shall remain unchanged until such time as the traditional alphanumeric codes are no longer supported for operational exchange by World Weather Watch'"_
+    - Anna will take a look at how the team can proceed in maintaining the code list derived from Table 4678 (the code list can be regarded as asset of IWXXM as no one else is using it) without updating the table (the table is part of FM 15, FM 16 and FM 51) itself
+- Goal is to make schemas available by 9 Oct for team review with a team meeting at the end of October for discussion
 
 ## Actions
-- [ ] All review updates in the https://github.com/wmo-im/iwxxm/issues within one week, especially in regards to the use of English wording; 
+- [ ] All to review updates in the https://github.com/wmo-im/iwxxm/issues within one week, especially in regards to the use of English wording
+- [ ] Anna will take a look at how the team can proceed in maintaining the code list derived from Table 4678 without updating the table itself
 
 ## Next Meeting
 [2023-Oct-24](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Oct-24) 12:00-13:30 UTC
