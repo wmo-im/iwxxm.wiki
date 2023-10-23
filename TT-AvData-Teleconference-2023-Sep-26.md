@@ -1,5 +1,5 @@
 ## Details
-2023-Sept-36, 12:00-13:30 UTC, Microsoft Teams
+2023-Sep-26, 12:00-13:30 UTC, Microsoft Teams
 
 ## Agenda (draft)
 1.  Welcome 
