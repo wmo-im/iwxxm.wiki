@@ -11,7 +11,7 @@
     - It is illegal to define elements with the same name but different types to be used with iwxxm:phenomenonProperties since these types are essentially defined at the same (root) level.  We will need to either control the naming of these elements or consolidated under Package Meteorological Features.
 
 ## Notes
-
+- Choy talked about the option to update the codes registry without updating MoC volume I.1 assuming that it is an artifact of IWXXM
 
 ## Actions
 
@@ -21,14 +21,16 @@
 
 ## Attendees
 * BL Choy
-* Boonchai Tepyose
 * Dirk Zinkhan
-* Rodrigo Cortes
 * Ján Körösi
 * Mark Oberfield
 * Anna Milan
-* Raquel Viquez
 * Youssef Darari
+
+Apologies
+* Boonchai Tepyose
+* Rodrigo Cortes
+* Raquel Viquez
 * Wilberforce Kikwasi
 * Yann Génin
 * Dmitry Moryakov
