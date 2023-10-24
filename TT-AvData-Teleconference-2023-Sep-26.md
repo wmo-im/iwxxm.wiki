@@ -25,8 +25,7 @@
 - Choy presented some of the changes based on TAC relaxations (https://github.com/wmo-im/iwxxm/issues/309 and https://github.com/wmo-im/iwxxm/issues/325)
 - Choy presented some options for updating the indicated IWXXM examples.  These examples were not coming from Annex 3 but were created to showcase selected representations in IWXXM back in version 1.  The team noted that even though these examples may have already served their purpose, it would be useful to keep them either in the examples directory or in the iwxxm-translation repository.  We may want to defer the decision until publication of the next version of IWXXM.
 - Choy presented the refactored VONA using the weather object (WxObject) approach (https://github.com/wmo-im/iwxxm/issues/305)
-  - (Mark) looks good prefers 'volcanicObservations' for WMOCategoryCode
-  - all are invited to review and post questions in the comments of issue 305
+   - all are invited to review and post questions in the comments of issue 305
   - (Choy) it seems similar to METCE but this approach is more flexible
 - Choy presented the QVA approach (https://github.com/wmo-im/iwxxm/issues/306)
 - Choy presented the WG-MRAD's request on the reinstatement of Ice Crystal (IC) in Table 4678 of WMO No.306 Vol. I.1: <img src="https://github.com/wmo-im/iwxxm/assets/30064374/d485c674-43bc-44a1-849b-7550254ae161" width="50%"> <img src="https://github.com/wmo-im/iwxxm/assets/30064374/5153f1ad-3557-4b96-b419-3ab5061bb5e0">
