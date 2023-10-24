@@ -15,7 +15,7 @@
                 <iwxxm:originatingCentre>
                     <aixm:Unit .../>
                 </iwxxm:originatingCentre>
-                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonCategory>volcanicObservations</iwxxm:phenomenonCategory>
                 <iwxxm:phenomenonTime .../>
                 <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANO"/>
                 <iwxxm:phenomenonGeometry>
@@ -41,7 +41,7 @@
                 <iwxxm:originatingCentre>
                     <aixm:Unit .../>
                 </iwxxm:originatingCentre>
-                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonCategory>volcanicObservations</iwxxm:phenomenonCategory>
                 <iwxxm:phenomenonTime .../>
                 <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
                 <iwxxm:phenomenonGeometry>
@@ -62,7 +62,7 @@
                 <iwxxm:originatingCentre>
                     <aixm:Unit .../>
                 </iwxxm:originatingCentre>
-                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonCategory>volcanicObservations</iwxxm:phenomenonCategory>
                 <iwxxm:phenomenonTime .../>
                 <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
                 <iwxxm:phenomenonGeometry>
@@ -88,7 +88,7 @@
                 <iwxxm:originatingCentre>
                     <aixm:Unit .../>
                 </iwxxm:originatingCentre>
-                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonCategory>volcanicObservations</iwxxm:phenomenonCategory>
                 <iwxxm:phenomenonTime .../>
                 <iwxxm:feature>
                     <!-- Representation of a volcano or re-suspended volcanic ash -->
@@ -141,7 +141,7 @@
                 <iwxxm:originatingCentre>
                     <aixm:Unit .../>
                 </iwxxm:originatingCentre>
-                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonCategory>volcanicObservations</iwxxm:phenomenonCategory>
                 <iwxxm:phenomenonTime .../>
                 <iwxxm:feature>
                     <!-- A volcanic ash cloud -->
