@@ -22,14 +22,14 @@
                     <gml:Point .../>
                 </iwxxm:phenomenonGeometry>
                 <iwxxm:phenomenonProperty>
-                    <iwxxm:Volcano>
+                    <iwxxm:ActiveVolcano>
                         <iwxxm:name .../>
                         <iwxxm:IAVCEINumber .../>
                         <iwxxm:sourceElevation .../>
                         <iwxxm:activityStatus .../>
                         <iwxxm:lastVolcanicAshEmission .../>
                         <iwxxm:onsetTime .../>
-                    </iwxxm:Volcano>
+                    </iwxxm:ActiveVolcano>
                 </iwxxm:phenomenonProperty>
             </iwxxm:MeteorologicalFeature>
             ```
