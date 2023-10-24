@@ -30,7 +30,7 @@
   - (Choy) it seems similar to METCE but this approach is more flexible
 - Choy presented the QVA approach (https://github.com/wmo-im/iwxxm/issues/306)
 - Choy presented the WG-MRAD's request on the reinstatement of Ice Crystal (IC) in Table 4678 of WMO No.306 Vol. I.1: <img src="https://github.com/wmo-im/iwxxm/assets/30064374/d485c674-43bc-44a1-849b-7550254ae161" width="50%"> <img src="https://github.com/wmo-im/iwxxm/assets/30064374/5153f1ad-3557-4b96-b419-3ab5061bb5e0">
-    - Two activities may be required, viz:
+    - Choy indicated that two activities may be required, viz:
         - Revive the deleted entry of IC in Table 4678
         - Introduce suitable combinations involving IC in the codes registry under https://codes.wmo.int/306/4678
     - Anna indicated that WMO No.306 Vol. I.1 has been frozen: _"Per Resolution 12 (EC-69), 'the status of the Manual on Codes, Volume I.1 shall remain unchanged until such time as the traditional alphanumeric codes are no longer supported for operational exchange by World Weather Watch'"_
