@@ -154,7 +154,7 @@
                 <iwxxm:dispersionModelAshCloudHeight .../>
             </iwxxm:QuantitativeVolcanicAshConcentrationInformation>
             ```
-        - Note that the representation of a volcanic ash cloud in VONA (which only contains vertical extent) is different from that in a QVA (which is a 2.5D volume)
+        - Note that the geometry of a volcanic ash cloud in VONA (which only contains vertical extent) is different from that in a QVA (which is a 2.5D volume).  Ditto the associated properties (iwxxm:heightSource + iwxxm:movement Vs iwxxm:ashDensityCategory + iwxxm:ashDensityEqualsOrExceeds).  It would be interesting to see if the two can be generalized into a single representation without violating the VONA TAC template.
 
 ## Discussions and actions
 
