@@ -6,6 +6,108 @@
 1.  Welcome
 1.  Review agenda
 1.  Review of the designs of IWXXM VONA and QVACI
+    - IWXXM VONA:
+        - Representation of a volcano:
+            ```
+            <iwxxm:MeteorologicalFeature .../>
+                <gml:identifier .../>
+                <iwxxm:issueTime .../>
+                <iwxxm:originatingCentre>
+                    <aixm:Unit .../>
+                </iwxxm:originatingCentre>
+                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonTime .../>
+                <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANO"/>
+                <iwxxm:phenomenonGeometry>
+                    <gml:Point .../>
+                </iwxxm:phenomenonGeometry>
+                <iwxxm:phenomenonProperty>
+                    <iwxxm:Volcano>
+                        <iwxxm:name .../>
+                        <iwxxm:IAVCEINumber .../>
+                        <iwxxm:sourceElevation .../>
+                        <iwxxm:activityStatus .../>
+                        <iwxxm:lastVolcanicAshEmission .../>
+                        <iwxxm:onsetTime .../>
+                    </iwxxm:Volcano>
+                </iwxxm:phenomenonProperty>
+            </iwxxm:MeteorologicalFeature>
+            ```
+        - Representation of re-suspended volcanic ash:
+            ```
+            <iwxxm:MeteorologicalFeature .../>
+                <gml:identifier .../>
+                <iwxxm:issueTime .../>
+                <iwxxm:originatingCentre>
+                    <aixm:Unit .../>
+                </iwxxm:originatingCentre>
+                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonTime .../>
+                <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
+                <iwxxm:phenomenonGeometry>
+                    <iwxxm:ElevatedSurface .../>
+                </iwxxm:phenomenonGeometry>
+                <iwxxm:phenomenonProperty>
+                    <iwxxm:ResuspendedVolcanicAsh>
+                        <iwxxm:height .../>
+                    </iwxxm:ResuspendedVolcanicAsh>
+                </iwxxm:phenomenonProperty>
+            </iwxxm:MeteorologicalFeature>
+            ```
+        - Representation of a volcanic ash cloud:
+            ```
+            <iwxxm:MeteorologicalFeature .../>
+                <gml:identifier .../>
+                <iwxxm:issueTime .../>
+                <iwxxm:originatingCentre>
+                    <aixm:Unit .../>
+                </iwxxm:originatingCentre>
+                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonTime .../>
+                <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
+                <iwxxm:phenomenonGeometry>
+                    <iwxxm:ElevatedLevel .../>
+                </iwxxm:phenomenonGeometry>
+                <iwxxm:phenomenonProperty>
+                    <iwxxm:VolcanicAshCloudVerticalExtent>
+                        <iwxxm:heightSource .../>
+                        <iwxxm:movement .../>
+                    </iwxxm:VolcanicAshCloudVerticalExtent>
+                </iwxxm:phenomenonProperty>
+            </iwxxm:MeteorologicalFeature>
+            ```
+        - Representation of the VONA collection:
+            ```
+            <iwxxm:VolcanoObservatoryNoticeForAviation ...>
+                <gml:identifier .../>
+                <iwxxm:boundingPeriod .../>
+                <iwxxm:boundingVolume .../>
+                <iwxxm:phenomenaList xlink:href="http://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANO"/>
+                <iwxxm:phenomenaList xlink:href="http://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
+                <iwxxm:issueTime .../>
+                <iwxxm:originatingCentre>
+                    <aixm:Unit .../>
+                </iwxxm:originatingCentre>
+                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonTime .../>
+                <iwxxm:feature>
+                    <!-- Representation of a volcano or re-suspended volcanic ash -->
+                </iwxxm:feature>
+                <iwxxm:feature>
+                    <!-- Representation of a volcanic ash cloud -->
+                </iwxxm:feature>
+                <iwxxm:starteOrRegion .../>
+                <iwxxm:noticeNumber .../>
+                <iwxxm:currentColourCode .../>
+                <iwxxm:previousColourCode .../>
+                <iwxxm:contacts .../>
+                <iwxxm:remarks .../>
+                <iwxxm:nextNotice .../>
+            ```
+    - IWXXM QVACI:
+        - Representation of a volcano (same as IWXXM VONA)
+        - Representation of a volcanic ash cloud:
+        - Representation of the QVACI collection:
 
 ## Discussions and actions
 
