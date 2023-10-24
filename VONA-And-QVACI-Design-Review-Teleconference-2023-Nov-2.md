@@ -106,7 +106,7 @@
             </iwxxm:VolcanoObservatoryNoticeForAviation>
             ```
     - IWXXM QVACI:
-        - Representation of a volcano (same as IWXXM VONA)
+        - Representation of a volcano (same as IWXXM VONA), with iwxxm:IAVCEINumber, iwxxm:sourceElevation, iwxxm:activityStatus, iwxxm:lastVolcanicAshEmission and iwxxm:onsetTime as optional items
         - Representation of a volcanic ash cloud:
             ```
             <iwxxm:MeteorologicalFeature .../>
