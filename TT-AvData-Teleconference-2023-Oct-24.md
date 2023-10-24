@@ -20,6 +20,7 @@
 
 
 ## Next Meeting
+- TBA, after draft schema is available for team review
 
 
 ## Attendees
