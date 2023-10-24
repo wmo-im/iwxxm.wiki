@@ -103,6 +103,7 @@
                 <iwxxm:contacts .../>
                 <iwxxm:remarks .../>
                 <iwxxm:nextNotice .../>
+            </iwxxm:VolcanoObservatoryNoticeForAviation>
             ```
     - IWXXM QVACI:
         - Representation of a volcano (same as IWXXM VONA)
