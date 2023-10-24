@@ -115,7 +115,7 @@
                 <iwxxm:originatingCentre>
                     <aixm:Unit .../>
                 </iwxxm:originatingCentre>
-                <iwxxm:phenomenonCategory>volcanoForecasts</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonCategory>volcanicForecasts</iwxxm:phenomenonCategory>
                 <iwxxm:phenomenonTime .../>
                 <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
                 <iwxxm:phenomenonGeometry>
