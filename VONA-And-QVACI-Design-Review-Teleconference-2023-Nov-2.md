@@ -108,7 +108,52 @@
     - IWXXM QVACI:
         - Representation of a volcano (same as IWXXM VONA)
         - Representation of a volcanic ash cloud:
+            ```
+            <iwxxm:MeteorologicalFeature .../>
+                <gml:identifier .../>
+                <iwxxm:issueTime .../>
+                <iwxxm:originatingCentre>
+                    <aixm:Unit .../>
+                </iwxxm:originatingCentre>
+                <iwxxm:phenomenonCategory>volcanoForecasts</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonTime .../>
+                <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
+                <iwxxm:phenomenonGeometry>
+                    <iwxxm:ElevatedVolume .../>
+                </iwxxm:phenomenonGeometry>
+                <iwxxm:phenomenonProperty>
+                    <iwxxm:VolcanicAshCloudConcentration>
+                        <iwxxm:ashDensityCategory .../>
+                        <iwxxm:ashDensityEqualsOrExceeds .../>
+                    </iwxxm:VolcanicAshCloudConcentration>
+                </iwxxm:phenomenonProperty>
+            </iwxxm:MeteorologicalFeature>
+            ```
         - Representation of the QVACI collection:
+            ```
+            <iwxxm:QuantitativeVolcanicAshConcentrationInformation ...>
+                <gml:identifier .../>
+                <iwxxm:boundingPeriod .../>
+                <iwxxm:boundingVolume .../>
+                <iwxxm:phenomenaList xlink:href="http://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANO"/>
+                <iwxxm:phenomenaList xlink:href="http://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
+                <iwxxm:issueTime .../>
+                <iwxxm:originatingCentre>
+                    <aixm:Unit .../>
+                </iwxxm:originatingCentre>
+                <iwxxm:phenomenonCategory>volcanoObservations</iwxxm:phenomenonCategory>
+                <iwxxm:phenomenonTime .../>
+                <iwxxm:feature>
+                    <!-- A volcanic ash cloud -->
+                </iwxxm:feature>
+                <iwxxm:feature>
+                    <!-- More volcanic ash clouds -->
+                </iwxxm:feature>
+                <iwxxm:dispersionModelInitialisationTime .../>
+                <iwxxm:dispersionModelSourceElevation .../>
+                <iwxxm:dispersionModelAshCloudHeight .../>
+            </iwxxm:QuantitativeVolcanicAshConcentrationInformation>
+            ```
 
 ## Discussions and actions
 
