@@ -154,6 +154,7 @@
                 <iwxxm:dispersionModelAshCloudHeight .../>
             </iwxxm:QuantitativeVolcanicAshConcentrationInformation>
             ```
+        - Note that the representation of a volcanic ash cloud in VONA (which only contains vertical extent) is different from that in a QVA (which is a 2.5D volume)
 
 ## Discussions and actions
 
