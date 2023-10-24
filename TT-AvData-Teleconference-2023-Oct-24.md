@@ -11,7 +11,10 @@
     - It is illegal to define elements with the same name but different types to be used with iwxxm:phenomenonProperties since these types are essentially defined at the same (root) level.  We will need to either control the naming of these elements or consolidated under Package Meteorological Features.
 
 ## Notes
-- Choy talked about the option to update the codes registry without updating MoC volume I.1 assuming that it is an artifact of IWXXM
+- Choy talked about the option to update the codes registry without updating MoC volume I.1 (from table 4678) because it is an artifact for IWXXM; there was a discussion on the inabilibility to translate IWXXM back to TAC with this code; 
+- There is a need to update the codes registry because there are registries for MoC vI.1 and WMO-No. 49 volume II in the titles that are used by IWXXM;
+- The team discussed options for geometry in VONA;
+- Choy presented on the current status of the schema development
 
 ## Actions
 
