@@ -154,6 +154,7 @@
                 <iwxxm:dispersionModelAshCloudHeight .../>
             </iwxxm:QuantitativeVolcanicAshConcentrationInformation>
             ```
+- Real life examples are available ([vona-A7-1.xml](https://github.com/wmo-im/iwxxm/blob/999f525cea173ecdf48023d9a4a6163be19f70de/IWXXM/examples/vona-A7-1.xml) and [qvaci-Example.xml](https://github.com/wmo-im/iwxxm/blob/999f525cea173ecdf48023d9a4a6163be19f70de/IWXXM/examples/qvaci-Example.xml))
 - It is interesting to see the description of an area of re-suspended ash source only involves an average height of the ash field but not the lower and upper boundaries.  It might be worth to have at least the upper boundary as an optional reporting item in case the vertical extend of this source is significant?
 - Note that the geometry of a volcanic ash cloud in VONA (which only contains vertical extent) is different from that in a QVA (which is a 2.5D volume).  Ditto the associated properties (iwxxm:heightSource + iwxxm:movement Vs iwxxm:ashDensityCategory + iwxxm:ashDensityEqualsOrExceeds).  It would be interesting to see if the two can be generalized into a single representation without violating the VONA TAC template.
 - Another point is that gml:identifier uniquely identifies a VONA message, QVACI message, as well as the volcano, re-suspended volcanic ash and volcanic ash cloud.  Theoretically, online systems can be set up to provide messages or WxObjects using a URL with the gml:identifier as the filtering parameter.  WG-MOG may want to determine how gml:identifier is created for the messages and WxObjects.
