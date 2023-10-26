@@ -159,11 +159,11 @@
 - Note that the geometry of a volcanic ash cloud in VONA (which only contains vertical extent) is different from that in a QVA (which is a 2.5D volume).  Ditto the associated properties (iwxxm:heightSource + iwxxm:movement Vs iwxxm:ashDensityCategory + iwxxm:ashDensityEqualsOrExceeds).  It would be interesting to see if the two can be generalized into a single representation without violating the VONA TAC template.
 - Another point is that gml:identifier uniquely identifies a VONA message, QVACI message, as well as the volcano, re-suspended volcanic ash and volcanic ash cloud.  Theoretically, online systems can be set up to provide messages or WxObjects using a URL with the gml:identifier as the filtering parameter.  WG-MOG may want to determine how gml:identifier is created for the messages and WxObjects.  Initial thoughts on definitions of codeSpace include:
     - VONA:
-        - http://vona/centre/[name of observatory]  <-- for use with the VONA collective
+        - http://vona/centre/[name_of_observatory]  <-- for use with the VONA collective
         - http://vona/volcano  <-- for use with the volcano object
         - http://vona/volcanic_ash_cloud  <-- for use with re-suspended ash cloud and observed ash cloud object
     - QVACI:
-        - http://qvaci/centre/[name of VAAC]  <-- for use with the QVACI collective
+        - http://qvaci/centre/[name_of_VAAC]  <-- for use with the QVACI collective
         - http://qvaci/volcano  <-- for use with the volcano object
         - http://qvaci/volcanic_ash_cloud  <-- for use with the forecast ash cloud object
 
