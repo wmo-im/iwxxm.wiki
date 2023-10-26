@@ -45,7 +45,7 @@
                 <iwxxm:phenomenonTime .../>
                 <iwxxm:phenomenon xlink:href="https://codes.wmo.int/49-2/MeteorologicalFeature/VOLCANIC_ASH"/>
                 <iwxxm:phenomenonGeometry>
-                    <gml:Point .../>
+                    <gml:LinearRing .../>
                 </iwxxm:phenomenonGeometry>
                 <iwxxm:phenomenonProperty>
                     <iwxxm:ResuspendedVolcanicAsh>
