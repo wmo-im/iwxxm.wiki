@@ -144,7 +144,10 @@
                 <iwxxm:phenomenonCategory>volcanicObservations</iwxxm:phenomenonCategory>
                 <iwxxm:phenomenonTime .../>
                 <iwxxm:feature>
-                    <!-- A volcanic ash cloud -->
+                    <!-- Representation of a volcano (position, name, and may be IAVCEI Number too) -->
+                </iwxxm:feature>
+                <iwxxm:feature>
+                    <!-- Representation of a volcanic ash cloud -->
                 </iwxxm:feature>
                 <iwxxm:feature>
                     <!-- More volcanic ash clouds -->
