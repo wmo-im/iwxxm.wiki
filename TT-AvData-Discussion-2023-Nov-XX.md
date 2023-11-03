@@ -2,7 +2,7 @@
 2023-Nov-XX.  Discussion by teleconference or correspondence
 
 ## Agenda (Draft)
-1.  Confirmation on the readiness of IWXXM 2024-xRC1 for public consultation
+1.  Confirmation on the readiness of IWXXM 2024-xRC1 for public consultation, hopefully it could be published by mid-Nov 2023.
 1.  Setting up of sub-groups to:
     - Review existing codelists used by IWXXM, advised possibility of consolidation, proposed consolidated lists and implementation plan
     - Review the replacement of text mentioning WMO No.49-2 by ICAO Annex 3/PANS-MET in IWXXM models, schemas, documentations (e.g. WMO No.306 Vol. I.3), websites, etc., proposed respective changes and implementation plan
