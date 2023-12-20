@@ -1,6 +1,6 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
-*   [2023-Jan-XX](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2023-Nov-XX): TT-AvData discussion by teleconference or correspondence (Agenda)
-*   [2023-Dec-19](https://github.com/wmo-im/iwxxm/wiki/TT-WIS2-SWIM-Discussion-2023-Dec-11): TT-WIS2-SWIM teleconference (Agenda)
+*   [2023-Jan-XX](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2023-Jan-XX): TT-AvData discussion by teleconference or correspondence (Agenda)
+*   [2023-Dec-19](https://github.com/wmo-im/iwxxm/wiki/TT-WIS2-SWIM-Discussion-2023-Dec-19): TT-WIS2-SWIM teleconference (Agenda)
 *   [2023-Nov-2](https://github.com/wmo-im/iwxxm/wiki/VONA-And-QVACI-Design-Review-Teleconference-2023-Nov-2): VONA and QVACI design review teleconference (Draft minutes for comment)
 *   [2023-Oct-24](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Oct-24): TT-AvData teleconference (Draft minutes for comment)
 *   [2023-Sep-26](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Teleconference-2023-Sep-26): TT-AvData teleconference (Minutes finalized)
