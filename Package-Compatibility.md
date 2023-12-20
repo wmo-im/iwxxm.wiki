@@ -9,4 +9,4 @@ IWXXM Version|METAR/ SPECI|TAF|SIGMET|AIRMET|TCA|VAA|SWA|WAFS SIGWX F/C|VONA|QVA
 [2023-1](http://schemas.wmo.int/iwxxm/2023-1/)|3.1.0|3.0.1|4.0.1|3.1.1|3.1.0|3.1.0|3.0.1|1.1.0|N/A|N/A|Am79 + Am80
 2025-xRC1|3.2.0RC1|3.0.1|4.0.1|3.1.1|3.1.0|3.2.0RC1|3.1.0RC1|1.1.1RC1|1.0.0RC1|1.0.0RC1|Am82*
 
-(*) Note: METP/5 endorsed proposal to changes in Annex 3 has been delayed and is expected to be published in Amendment 82 and applicable in Nov 2025.
+(*) Note: METP/5 endorsed proposals of changes to Annex 3 has been delayed and is expected to be published in Amendment 82 and applicable in Nov 2025.
