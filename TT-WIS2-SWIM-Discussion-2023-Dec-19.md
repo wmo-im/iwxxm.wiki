@@ -1,5 +1,5 @@
 ## Details
-2023-Dec-11, 11:00-12:30 UTC, Microsoft Teams
+2023-Dec-19, 11:00-12:30 UTC, Microsoft Teams
 
 ## Agenda
 1.  Team introduction and roundtable
