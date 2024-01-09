@@ -1,5 +1,5 @@
 ## Details
-2023-Jan-XX, 12:00-13:30 UTC, Microsoft Teams
+2024-Jan-24, 12:00-13:30 UTC, Microsoft Teams
 
 ## Agenda (Draft)
 1.  Potential implication of further reviews required by ANC on the comments to the METP endorsed proposals to ICAO Annex 3
