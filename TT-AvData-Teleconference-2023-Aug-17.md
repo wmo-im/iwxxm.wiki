@@ -29,7 +29,7 @@
 * BL Choy
 * Mark Oberfield
 
-##
+## Post meeting notes
 Timeseries can be represented as below. The `gc:rangeType` can be as simple or multi-valued as needed. 
 ```
    <phenomenonProperty>
