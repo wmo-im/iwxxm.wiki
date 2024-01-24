@@ -29,9 +29,10 @@
 * Dirk Zinkhan
 * Ján Körösi
 * Mark Oberfield
-* Anna Milan
-* Youssef Darari
 * Boonchai Tepyose
+* Anna Milan
+### Apologies
+* Youssef Darari
 * Rodrigo Cortes
 * Raquel Viquez
 * Wilberforce Kikwasi
