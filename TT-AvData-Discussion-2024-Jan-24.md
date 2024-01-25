@@ -31,7 +31,7 @@
 4. Choy and Anna to invite others to join the ad hoc teams.
 
 ## Next Meeting
-- Tentatively 1200-1330 UTC on 28 Feb 2024, or another other day in the last week of Feb 2024.
+- Tentatively 1200-1330 UTC on 28 Feb 2024, or another day in the last week of Feb 2024.
 
 ## Attendees
 * BL Choy
