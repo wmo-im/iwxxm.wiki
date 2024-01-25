@@ -1,7 +1,7 @@
 ## Details
 2024-Jan-24, 12:00-13:30 UTC, Microsoft Teams
 
-## Agenda/Notes
+## Agenda
 1.  Potential implication of further reviews required by ANC on the comments to the METP endorsed proposals to ICAO Annex 3
     - It is understood that the process to approve IMP endorsed proposals to ICAO Annex 3 will continue.  They will be published as Amendment 81 and become applicable in Nov 2024.  For METP endorsed proposals the approval process will be delayed and hopefully be published as Amendment 82 and become applicable in Nov 2025.
     - Recalling that the development of IWXXM release candidate has leapfrogged the approval of the METP endorsed proposals, the risk for the approved version being different from the proposed one has inevitably increased.  ICAO Secretariat subsequently advised that _"During the consultation phase, there were no comments from States and International Organizations on solely IWXXM-related proposals, while there are several comments on the proposed Standard for VONA exchange via IWXXM, suggesting it should be kept as a recommended practice."_
@@ -11,27 +11,27 @@
 1.  Setting up of sub-groups to:
     - Review existing codelists used by IWXXM, advised possibility of consolidation, proposed consolidated lists and implementation plan
     - Review the replacement of text mentioning WMO No.49-2 by ICAO Annex 3/PANS-MET in IWXXM models, schemas, documentations (e.g. WMO No.306 Vol. I.3), websites, etc., proposed respective changes and implementation plan
-1.  Some other potential activities requiring establishment of other sub-groups:
-    - Development of shared representations to be used by iwxxm:originatingCentre (if necessary), iwxxm:phenomenonGeometry (if necessary) and iwxxm:phenomenonProperty.  This ties in with the development of [IWXXM-SX](https://github.com/team-sx/iwxxm-sx) to support future MET information services on SWIM
-    - Exploration of the workflow to develop JSON version of IWXXM and recommend if this should be made available in parallel with XML schemas
+1.  (Not discussed) <del>Some other potential activities requiring establishment of other sub-groups:</del>
+    - <del>Development of shared representations to be used by iwxxm:originatingCentre (if necessary), iwxxm:phenomenonGeometry (if necessary) and iwxxm:phenomenonProperty.  This ties in with the development of [IWXXM-SX](https://github.com/team-sx/iwxxm-sx) to support future MET information services on SWIM</del>
+    - <del>Exploration of the workflow to develop JSON version of IWXXM and recommend if this should be made available in parallel with XML schemas</del>
 
 ## Notes
-- Choy opened the meeting
-- Choy talked about how Amd 81 is delayed and is now deferred to Amd 82
-- Choy made some updates to IWXXM. The team would like some time to review in February. (Anna) should we make sure the references to WMO-No. 49 are removed first? (Choy) I think we can circulate the schemas first and cleanup the text as needed later. (DECISION) circulate a release candidate for public consultation in early or mid March, pending reviews by the team. 
-
-- Choy talked about the desire to set up sub-groups for codelists and references to WMO-No. 49;   
-  - for codelists, we need to understand the codes that are still actively in use for Amd 82; create a fork/branch of iwxxm-codelists to re-organize the codes; Would like to have these changes in place by September for incorporation into the next release of IWXXM (Amd 82). There was a discussion on whether the code list URL changes would be a major or minor version change; 
-
-- Dirk talked about the schema for the new airport information services; (see github.com/team-sx); Formed a small team with Finland, DWD and Choy to have something for testing in 2024 to be used in Europed for initial SWIM services; (Anna) what are you referring to for the development of the schema? (Dirk) using requirements developed by other teams in ICAO along with Eurocontrol; On a global level the timescale is a lot longer; (Choy) the requirements are basic (e.g. wind, temperature...) but the resolutions are dependent on the use cases; We are trying to develop the use cases(?) at the same time; At the end the requirement may be the result of the outcome; (Dirk) we'd also like to have some initial examples available; Hope that it will be included in requirements by METP for Amd 83; 
-
-- Who would like to volunteer for the codelists sub-group? Dirk can lead the codelists and Boonchai can lead the reivew of text; Choy will circulate an email for gather other volunteers from the team and contact the leads separately to talk about the details; Noting that there is ample time before finalization of the schema for Amd 82; 
+- Choy mentioned that all METP proposals to update Annex 3 had moved to Amendment 82 and was expected to be approved and became applicable by Nov 2025.  The good news was that there were not any critical comments to those proposals involving changes to IWXXM.  Since the approval to Amendment 82 would not be available until 2025, approval of changes to IWXXM should go through the 2nd WMO Fast Track in 2025.  Only a few items in the previously drafted schemas would be required to change, including the version number (2025-2RC1) and the namespace (http://icao.int/iwxxm/2025-2).  These, together with the typo identified by Anna, had been committed to the PR for the team to review.  Team members agreed to provide feedback and confirm suitability for public consultation in a meeting in the last week of Feb 2024.
+- The team noted some VAACs' intention to put their QVACI services on trial in 2024 (or may be 2025) which required IWXXM 2025-2RC1 to be published, and reached the consensus to have it published for this purpose as well as for public consultation.  It would be up to the VAACs' consideration whether they would like to proceed with this release candidate or the revised one for Fast Track approval available in early 2025.
+- The team was aware that with the retirement of WMO No.49-II there would be a need to update references in all documentations including WMO No.306 Vol I.3, notes and documents that comes with the model and schemas, as well as the URLs involved in the code lists.  Opportunity is also taken to fork code lists created by other teams but used by IWXXM for management by TT-AvData.  Two ad hoc teams would be set up to look into these two items.  The meeting had the consensus that there would be no need to finish this job before public consultation since these changes would not involve structural changes to IWXXM.  The ad hoc teams are expected to provide their recommendations by Sep 2024 for incorporation into IWXXM version 2025-2.
+- Activities of other groups which may be of interest to the team:
+    - Dirk talked about development of the new aerodrome observation and forecast information services (see [ongoing discussions](https://github.com/team-sx/iwxxm-sx/wiki/Meetings)).  A small team with experts from Finland, Dirk and Choy had formed to develop use cases, information services, IWXXM schemas, as well as the underpinning requirements at the same time with a view to provide some outputs to groups like WG-MRAD and WG-MIE for their consideration and further refinement and develop proposals for METP's consideration.  Initial target was to provide some outputs in the next few months.  Choy mentioned that this activity was currently conducted outside the scope of TT-AvData but once the associated requirements have been approved by METP for inclusion into Amendment 83 in 2028, TT-AvData would be required to incorporate changes to IWXXM.
 
 ## Actions
-- Anna: set up a meeting in late February
+1. All to review the [PR](https://github.com/wmo-im/iwxxm/pull/327) before the next meeting to be scheduled in the last week of Feb 2024.
+2. Set up two ad hoc teams to review:
+    - The removal of reference to WMO No. 49-II in all IWXXM documentations (Boonchai as member).
+    - The consolidation and management of code lists used by IWXXM (Dirk as lead).
+3. Anna to set up the upcoming meeting.  
+4. Choy and Anna to invite others to join the ad hoc teams.
 
 ## Next Meeting
-
+- Tentatively 1200-1330 UTC on 28 Feb 2024, or another other day in the last week of Feb 2024.
 
 ## Attendees
 * BL Choy
