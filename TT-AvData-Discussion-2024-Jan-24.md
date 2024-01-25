@@ -24,7 +24,7 @@
 
 ## Actions
 1. All to review the [PR](https://github.com/wmo-im/iwxxm/pull/327) before the next meeting to be scheduled in the last week of Feb 2024.
-2. Set up two ad hoc teams to review:
+2. Set up two ad hoc teams to review and report by Sep 2024:
     - The removal of reference to WMO No. 49-II in all IWXXM documentations (Boonchai as member).
     - The consolidation and management of code lists used by IWXXM (Dirk as lead).
 3. Anna to set up the upcoming meeting.  
