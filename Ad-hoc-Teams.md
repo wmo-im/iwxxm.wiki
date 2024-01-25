@@ -1,4 +1,4 @@
-Ad hoc teams are formed to carry out specific tasks.  The following are current and previous ad hoc teams of TT-AvData:
+Ad hoc teams are formed to carry out specific tasks.  The following are current and previous ad hoc teams of TT-AvData (Team lead in **bold**):
 
 ### Current
 (Team lead in **bold**)
