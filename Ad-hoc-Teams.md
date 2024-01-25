@@ -1,7 +1,7 @@
 Ad hoc teams are formed to carry out specific tasks.  The following are current and previous ad hoc teams of TT-AvData:
 
 ### Current (Lead in **bold**)
-1. Review the removal of references to WMO No.49-II in all IWXXM documentations (Boonchai)
+1. Review the removal of references to WMO No.49-II in all IWXXM documentations (Boonchai Tepyose)
 2. Review the consolidation and management of code lists used by IWXXM (**Dirk Zinkhan**)
 
 ### Previous
