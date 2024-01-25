@@ -23,7 +23,7 @@
     - Dirk talked about development of the new aerodrome observation and forecast information services (see [ongoing discussions](https://github.com/team-sx/iwxxm-sx/wiki/Meetings)).  A small team with experts from Finland, Dirk and Choy had formed to develop use cases, information services, IWXXM schemas, as well as the underpinning requirements at the same time with a view to provide some outputs to groups like WG-MRAD and WG-MIE for their consideration and further refinement and develop proposals for METP's consideration.  Initial target was to provide some outputs in the next few months.  Choy mentioned that this activity was currently conducted outside the scope of TT-AvData but once the associated requirements have been approved by METP for inclusion into Amendment 83 in 2028, TT-AvData would be required to incorporate changes to IWXXM.
 
 ## Actions
-1. All to review the [PR](https://github.com/wmo-im/iwxxm/pull/327) before the next meeting to be scheduled in the last week of Feb 2024.
+1. All to review the [PR](https://github.com/wmo-im/iwxxm/pull/327) before the next meeting.
 2. Set up two ad hoc teams to review and report by Sep 2024:
     - The removal of reference to WMO No. 49-II in all IWXXM documentations (Boonchai as member).
     - The consolidation and management of code lists used by IWXXM (Dirk as lead).
@@ -31,7 +31,7 @@
 4. Choy and Anna to invite others to join the ad hoc teams.
 
 ## Next Meeting
-- Tentatively 1200-1330 UTC on 28 Feb 2024, or another day in the last week of Feb 2024.
+- 1200-1330 UTC on 28 Feb 2024.
 
 ## Attendees
 * BL Choy
