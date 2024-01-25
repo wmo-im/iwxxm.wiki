@@ -1,6 +1,7 @@
 *   [Home](https://github.com/wmo-im/iwxxm/wiki)
 *   TT-AvData:
     *   [Meetings](/wmo-im/iwxxm/wiki/Meetings)
+    *   [Ad hoc Teams](/wmo-im/iwxxm/wiki/Ad-hoc-Teams)
     *   [Guide for Maintainers](https://github.com/wmo-im/iwxxm/wiki/Guide-for-Maintainers)
     *   [Common approaches across exchange models](https://github.com/wmo-im/iwxxm/wiki/Common-approaches-accross-exchange-models)
 *   IWXXM:
