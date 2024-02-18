@@ -1,14 +1,14 @@
 This page is created to document all confirmed issues which may affect operational use of <b>approved</b> versions of IWXXM.  We hope this will not only facilitate the management of the lifecycle of these issues but raised the awareness of IWXXM users with a view to minimize the impact of incidents that cannot be prevented.  One should note that these confirmed issues will only be addressed in subsequent versions of IWXXM, and for practical reasons we will not fix issues in superseded or going to be replaced versions.
 
-=== IWXXM 2023-1 ===
+<h3>IWXXM 2023-1</h3>
 Nil
 
-=== IWXXM 2021-2 ===
+<h3>IWXXM 2021-2</h3>
 * SIGMET.SIGMETPosition-2 and SIGMET.SIGMETEvolvingCondition-5 in iwxxm.sch will be incorrectly triggered when validating a TC SIGMET being encapsulated in a COLLECT construct ([https://github.com/wmo-im/iwxxm/issues/293 #293])
 * Representation of icing phenomenon is missing in the WAFS Significant Weather Forecast Package ([https://github.com/wmo-im/iwxxm/issues/294 #294])
 * The notes in the SIGMET and AIRMET schemas concerning iwxxm:directionOfMotion and iwxxm:speedOfMotion needs alignment with TAC-to-XML-Guidance.txt
 
-=== IWXXM 3.0.0 ===
+<h3>IWXXM 3.0.0</h3>
 * Rule COLLECT.MB1 in iwxxm.sch is overly restrictive ([https://github.com/wmo-im/iwxxm/issues/162 #162])
 * Schematron rule Common.Report-4 is counting the length of extension across different reports in a bulletin ([https://github.com/wmo-im/iwxxm/issues/197 #197])
 * The representation of R/SNOCLO in METAR/SPECI contradicts with Schematron rule IWXXM.nilReasonCheck ([https://github.com/wmo-im/iwxxm/issues/203 #203])
@@ -19,7 +19,7 @@ Nil
 * Schematron rules erroneously mandate the structure of NON-OPERATIONAL (especially TEST) reports ([https://github.com/wmo-im/iwxxm/issues/220 #220])
 * Schematron rules METAR_SPECI.MeteorologicalAerodromeObservationReport-5, 6, 7 and 8 cannot handle nilReason(s) in multiple cloud layers ([https://github.com/wmo-im/iwxxm/issues/226 #226])
 
-=== IWXXM 2.1.1 ===
+<h3>IWXXM 2.1.1</h3>
 * Incorrect example va-advisory-A2-1.xml ([https://github.com/wmo-im/iwxxm/issues/94#issuecomment-429740960 #94])
 * Incorrect description in TAC-to-XML Guidance on representing 'NO VA EXP' in SIGMET ([https://github.com/wmo-im/iwxxm/issues/128 #128])
 * Inability to use xlink in iwxxm:geometry of SIGMET to represent the entire FIR ([https://github.com/wmo-im/iwxxm/issues/129 #129])
