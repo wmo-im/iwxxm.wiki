@@ -19,7 +19,7 @@
 - team discussed: https://github.com/wmo-im/iwxxm/discussions/329; Looks like it's nillable to allow for test messages; Team discussed on options for putting further constraints on advisoryNumber, but decided to not do anything for the moment (for RC1) because it is used everywhere. Can discuss later on how far constraints can go;
 - 3. public consultation will be available after Jan's review (if positive); 
 - team reviewed issue: https://github.com/wmo-im/iwxxm/issues/328; Choy will review what happened and think about an approach;
-- 4. Progress of development 
+- 4. Progress of development: 
 ## Actions
 
 
