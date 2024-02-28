@@ -27,6 +27,7 @@ discussion about how IoT can facilitate generation directly from the stations an
 
 
 ## Next Meeting
+- to be determined as needed
 
 ## Attendees
 * BL Choy
