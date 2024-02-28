@@ -21,6 +21,8 @@
 - team reviewed issue: https://github.com/wmo-im/iwxxm/issues/328; Choy will review what happened and think about an approach;
 4. Progress of development: https://github.com/team-sx/iwxxm-sx/wiki/Aerodrome-MET-Observation-and-Forecast-Discussion-2024-Feb-28;
 discussion about how IoT can facilitate generation directly from the stations and go directly to IWXXM.
+- discussion about options for improving publication of the IWXXM Schemas in the Manual on Codes, vI.3
+
 ## Actions
 
 
