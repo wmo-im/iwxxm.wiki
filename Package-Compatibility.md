@@ -11,4 +11,4 @@ IWXXM Version<br>(Publication date)|METAR/ SPECI|TAF|SIGMET|AIRMET|TCA|VAA|SWA|W
 
 (#) Release Candidates (RC) are published for review or approval.  They are **NOT** for operational use.<br>
 (*) METP/5 endorsed proposals of changes to Annex 3 has been delayed and is expected to be published in Amendment 82 and applicable in Nov 2025.<br>
-(**) Anticipated
+(**) Planned/anticipated
