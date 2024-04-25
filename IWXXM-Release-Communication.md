@@ -20,3 +20,4 @@
    1. send amendments in Manual on Codes (WMO-No. 306), Volume I.2 to WMO publication department
    1. publish an announcement in the WMO Operational Newsletter
    1. send an announcement to tt-avdata@groups.wmo.int
+   1. email chairs of ICAO WG-MIE, ICAO Secretariat and WMO Secretariat colleagues who support services for aviation
