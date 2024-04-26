@@ -1,5 +1,12 @@
-(Updated 26 Apr 2024)
+<<<Original draft from wmo-im/sc-imt/et-tt/tt-avdata.adoc>>>
 
-1. Maintain and further develop the ICAO Meteorological Information Exchange Model (IWXXM) as required by ICAO,
-2. Maintain the alphanumeric code forms related to aviation in the Manual on Codes Vol. I.1 as required by ICAO,
+1. Maintain and further develop the ICAO Meteorological Information Exchange Model (IWXXM) as required by ICAO
+1. Maintain the alphanumeric code forms related to aviation in the Manual on Codes Vol. I.1 as required by ICAO
 
+
+<<<Revised draft 1 on 26 Apr 2024>>>
+
+1. Maintain and further develop the ICAO Meteorological Information Exchange Model (IWXXM) as required by ICAO
+1. Review and update the IWXXM information model, schemas, supporting code lists, as well as associated documentations including WMO-No. 306 Vol. I.3, regarding the deprecation of WMO Manuals including No. 49 Volume II and the freezing of WMO-No. 306 Vol. I.1 and No. 386, etc.
+1. Review and propose enhancements to the WMO Codes Registry regarding the retrieval of snapshots of valid code lists at an indicated time
+1. Maintain the alphanumeric code forms in the WMO-No. 306 Vol. I.1 and the GTS headers in WMO-No. 386 related to aviation as required by ICAO
