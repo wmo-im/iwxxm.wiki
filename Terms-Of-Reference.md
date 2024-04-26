@@ -12,3 +12,4 @@
    1. the creation of IWXXM code lists to replace those code lists of other table driven formats being used
 1. Review and propose enhancements to the WMO Codes Registry regarding the retrieval of snapshots of valid code lists at an indicated time
 1. Maintain the alphanumeric code forms in the WMO-No. 306 Vol. I.1 and the GTS headers in WMO-No. 386 related to aviation as required by ICAO
+1. Engage participation of aviation stakeholders in the development of IWXXM
