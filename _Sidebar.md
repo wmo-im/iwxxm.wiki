@@ -11,5 +11,6 @@
 *   Development:
     *   [Requirement Analyses](https://github.com/wmo-im/iwxxm/wiki/Requirement-Analyses)
     *   [Validation Workflow](https://github.com/wmo-im/iwxxm/wiki/Validation-Workflow)
+    *   [Release Communication Plan](https://github.com/wmo-im/iwxxm/wiki/IWXXM-Release-Communication-Plan)
 *   Guidance:
     *   [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
