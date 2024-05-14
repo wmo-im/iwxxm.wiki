@@ -14,3 +14,13 @@
 1. Maintain the alphanumeric code forms in the WMO-No. 306 Vol. I.1 and the GTS headers in WMO-No. 386 related to aviation as required by ICAO
 1. Engage participation of aviation stakeholders in the development of IWXXM
 1. Promulgate publication of new versions of IWXXM to aviation stakeholders
+
+
+<<<Revised draft 2 on 13 Apr 2024>>>
+
+1. Maintain and further develop the ICAO Meteorological Information Exchange Model (IWXXM) as required by ICAO in Manual on Codes (WMO-No. 306) Vol. I.3; 
+Review and update the IWXXM information model, schemas and supporting code lists to align with recent changes to WMO publications and to ensure that all IWXXM codes are comprehensively described in one code list; 
+1. Maintain the alphanumeric code forms and WMO abbreviated headings as required by ICAO;
+1. Engage participation of aviation stakeholders in the development of IWXXM;
+1. Promulgate publication of new versions of IWXXM to aviation stakeholders.
+ 
