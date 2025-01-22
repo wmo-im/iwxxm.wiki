@@ -10,12 +10,13 @@
         * IWXXM 2025-2RC2, proposed revision to the code lists and proposed amendments to WMO No.306 Vol. I.3
         * Proposed addition of new WMO Abbreviated Headings for exchange of VONA reports over ICAO AFS (Issue [#321](https://github.com/wmo-im/iwxxm/issues/321)) 
 1. Ad hoc teams (created in the last meeting):
-   * The removal of reference to WMO No. 49-II in all IWXXM documentations (Boonchai as lead).
+   * The removal of reference to WMO No. 49-II in all IWXXM documentation (Boonchai as lead).
    * The consolidation and management of code lists used by IWXXM (Dirk as lead).
 
 
 ## Notes
-- Choy welcomed all to the team, Paul and Sunny introduced themselves
+- Choy opened the team with a warm welcome
+- Paul, Sunny and the attendees introduced themselves
 - 
 
 ## Actions
