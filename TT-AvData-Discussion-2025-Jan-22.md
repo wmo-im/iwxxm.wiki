@@ -23,7 +23,7 @@
 - Dirk brought up the gml:PolygonPatch in the examples and the interpolation (see Action 1) 
 - Prepare FT submission - target preparation by April
   - Choy will create an RC2 and code lists
-  - Also need to address the new VONA header, where it is published and who approves it (see Action 2)
+  - Also need to address the new VONA header, where it is published and who approves it (see Action 2) (https://github.com/wmo-im/iwxxm/issues/321)
 - Ad hoc teams: 
  - remove reference to WMO-No. 49, VII - Mark can help Boonchai, if needed
  - code list consolidation - Dirk has not had time to work on this yet. Choy will invite Sunny to help Dirk, not for 2025-2 release
