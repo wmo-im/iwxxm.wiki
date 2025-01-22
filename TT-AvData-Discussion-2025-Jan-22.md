@@ -4,7 +4,7 @@
 ## Agenda
 1. Welcome all to the inaugural TT-AvData meeting since INFCOM-3
 1. IWXXM 2025-2:
-    * Review comments received during public consultation of IWXXM 2025-2RC1
+    * Review comments received during public consultation of IWXXM 2025-2RC1: [Comment 1](https://github.com/wmo-im/iwxxm/issues/343), [Comment 2](https://github.com/wmo-im/iwxxm/issues/342)
     * Review outstanding comments/bug reports on IWXXM 2023-1 and before: Issues [#323](https://github.com/wmo-im/iwxxm/issues/323), [#328](https://github.com/wmo-im/iwxxm/issues/328), [#331](https://github.com/wmo-im/iwxxm/issues/331), [#338](https://github.com/wmo-im/iwxxm/issues/338), #339?, [#340](https://github.com/wmo-im/iwxxm/issues/340)
     * Prepare submissions for FT2025-2, including:
         * IWXXM 2025-2RC2, proposed revision to the code lists and proposed amendments to WMO No.306 Vol. I.3
