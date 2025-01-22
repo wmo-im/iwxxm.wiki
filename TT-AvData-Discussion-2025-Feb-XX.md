@@ -32,4 +32,5 @@ Dirk ZINKHAN (Member) | Germany |  
 Albert MOLOTO (Member) | South Africa |  
 Sunny CHAN (Guest) | Hong Kong, China |    
 Paul HERSHBERG (Guest) | USA |  
+Shan CAO (Guest) | China |  
 Anna MILAN (Secretariat) | WMO |  
