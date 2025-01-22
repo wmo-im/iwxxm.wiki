@@ -15,7 +15,8 @@
 
 
 ## Notes
-
+- Choy welcomed all to the team, Paul and Sunny introduced themselves
+- 
 
 ## Actions
 
