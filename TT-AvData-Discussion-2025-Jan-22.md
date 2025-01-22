@@ -34,10 +34,10 @@
 
 
 ## Actions
-1. [ ] CHOY - Open an issue on inclusion on updating the examples to include interpolation method in gml:PolygonPatch
-2. [ ] Anna - Seek Secretariat's view on WHO to approve the header request? We need to determine before mid-February at the latest and prepare FT submission accordingly
-3. [x] CHOY - Create an Issue from the Discussion and follow up (Post meeting note: Issue [#344](https://github.com/wmo-im/iwxxm/issues/344))
-4. [x] Anna - Make a Doodle Poll for next meeting in the last two weeks of February 2025
+* [ ] 1. CHOY - Open an issue on inclusion on updating the examples to include interpolation method in gml:PolygonPatch
+* [ ] 2. Anna - Seek Secretariat's view on WHO to approve the header request? We need to determine before mid-February at the latest and prepare FT submission accordingly
+* [x] 3. CHOY - Create an Issue from the Discussion and follow up (Post meeting note: Issue [#344](https://github.com/wmo-im/iwxxm/issues/344))
+* [x] 4. Anna - Make a Doodle Poll for next meeting in the last two weeks of February 2025
 
 
 ## Next Meeting
