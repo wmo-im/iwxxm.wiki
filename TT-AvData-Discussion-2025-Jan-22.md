@@ -25,7 +25,7 @@
   - Choy will create an RC2, code lists and draft amendment to WMO No.306 Vol. I.3
   - Also need to address the new VONA header, where it is published and who approves it (see Action 2) (https://github.com/wmo-im/iwxxm/issues/321)
 - Ad hoc teams to prepare for changes to be made in the next update: 
- - Remove reference to WMO-No. 49, VII - Mark to assist as necessary Boonchai in leading this activity.  Choy to confirm with Boonchai on his wish to lead
+ - Remove reference to WMO-No. 49-II - Mark to assist as necessary Boonchai in leading this activity.  Choy to confirm with Boonchai on his wish to lead
  - Code list consolidation - Dirk has not had time to work on this yet. Choy had invited Sunny to help Dirk on technical work
 - Jan reminded there were issues mentioned in Discussion [#377](https://github.com/wmo-im/iwxxm/discussions/337) requiring attention (see Action 3) 
 - The team tried to schedule the next meeting in the last two weeks in February.  Not all are available 18 or 19 Feb.
