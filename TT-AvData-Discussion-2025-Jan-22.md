@@ -17,7 +17,8 @@
 ## Notes
 - Choy opened the team with a warm welcome
 - Paul, Sunny and the attendees introduced themselves
-- 
+- Choy presented the results of the IWXXM 2025-2 release for public consultation
+  - 
 
 ## Actions
 
