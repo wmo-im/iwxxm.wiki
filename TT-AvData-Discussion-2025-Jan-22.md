@@ -17,8 +17,9 @@
 ## Notes
 - Choy opened the team with a warm welcome
 - Paul, Sunny and the attendees introduced themselves
-- Choy presented the results of the IWXXM 2025-2 release for public consultation
-  - 
+- The team reviewed the following issues for 2025-2 release
+  - [#343](https://github.com/wmo-im/iwxxm/issues/343), [#342](https://github.com/wmo-im/iwxxm/issues/342)
+[#323](https://github.com/wmo-im/iwxxm/issues/323), [#328](https://github.com/wmo-im/iwxxm/issues/328), [#331](https://github.com/wmo-im/iwxxm/issues/331), [#338](https://github.com/wmo-im/iwxxm/issues/338), [#339](https://github.com/wmo-im/iwxxm/issues/339), [#340](https://github.com/wmo-im/iwxxm/issues/340)
 
 ## Actions
 
