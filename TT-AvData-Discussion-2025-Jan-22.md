@@ -17,12 +17,13 @@
 ## Notes
 - Choy opened the team with a warm welcome
 - Paul, Sunny and the attendees introduced themselves
-- The team reviewed the following issues for 2025-2 release
+- The team reviewed the following issues for 2025-2 release (see comments in issues)
   - [#343](https://github.com/wmo-im/iwxxm/issues/343), [#342](https://github.com/wmo-im/iwxxm/issues/342)
 [#323](https://github.com/wmo-im/iwxxm/issues/323), [#328](https://github.com/wmo-im/iwxxm/issues/328), [#331](https://github.com/wmo-im/iwxxm/issues/331), [#338](https://github.com/wmo-im/iwxxm/issues/338), [#339](https://github.com/wmo-im/iwxxm/issues/339), [#340](https://github.com/wmo-im/iwxxm/issues/340)
+- Dirk brought up the gml:PolygonPatch in the examples and the interpolation (see Action 1) 
 
 ## Actions
-
+1. CHOY open an issue
 
 ## Next Meeting
 
