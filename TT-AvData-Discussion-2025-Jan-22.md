@@ -21,12 +21,21 @@
   - [#343](https://github.com/wmo-im/iwxxm/issues/343), [#342](https://github.com/wmo-im/iwxxm/issues/342)
 [#323](https://github.com/wmo-im/iwxxm/issues/323), [#328](https://github.com/wmo-im/iwxxm/issues/328), [#331](https://github.com/wmo-im/iwxxm/issues/331), [#338](https://github.com/wmo-im/iwxxm/issues/338), [#339](https://github.com/wmo-im/iwxxm/issues/339), [#340](https://github.com/wmo-im/iwxxm/issues/340)
 - Dirk brought up the gml:PolygonPatch in the examples and the interpolation (see Action 1) 
+- Prepare FT submission - target preparation by April
+  - Choy will create an RC2 and code lists
+  - Also need to address the new VONA header, where it is published and who approves it (see Action 2)
+- Ad hoc teams: 
+ - remove reference to WMO-No. 49, VII - Mark can help Boonchai, if needed
+ - code list consolidation - Dirk has not had time to work on this yet. Choy will invite Sunny to help Dirk, not for 2025-2 release
+- the team tried to schedule the next meeting in February, but not all are available 18 or 19 Feb.
 
 ## Actions
 1. CHOY open an issue
+2. Anna - WHO approves the header request? We need to determine before mid-February at the latest. 
+3. Anna - Doodle Poll for next meeting in the last two 
 
 ## Next Meeting
-
+- see Action 3
 
 ## Invitees / Attendance
 Name | Country/Affiliation | Attendance
