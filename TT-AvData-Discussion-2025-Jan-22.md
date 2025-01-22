@@ -42,6 +42,7 @@
 
 ## Next Meeting
 - See Action 4
+- Anna to also invite Shan CAO from CAAC to participate as guest starting from the next meeting until outcome of her PR nomination is known
 
 
 ## Invitees / Attendance
