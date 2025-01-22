@@ -23,17 +23,21 @@
 ## Next Meeting
 
 
-## Attendees
-* Anna Milan
-* BL Choy
-* Ján Körösi
-* Mark Oberfield
-* Boonchai Tepyose
-* Albert Moloto
-* Rodrigo Cortes
-* Raquel Viquez
-* Wilberforce Kikwasi
-* Sunny Chan
+## Invitees / Attendance
+Name | Country/Affiliation | Attendance
+-- | -- | --
+Boon-leung CHOY (Chair) | Hong Kong, China |X  
+Wilberforce KIKWASI (Member) | Tanzania |  
+Jan KOROSI (Member) | HMEI/IBL |  X
+Mark OBERFIELD (Member) | USA |  X
+Raquel SALAZAR (Member) | Costa Rica |  
+Boonchai TEPYOSE (Member) | Thailand |  
+Dirk ZINKHAN (Member) | Germany |  X
+Albert MOLOTO (Member) | South Africa |  
+Sunny CHAN (Guest) | Hong Kong, China |X  
+Paul HERSHBERG (Guest) | USA |  X
+Anna MILAN (Secretariat) | WMO |X
+
 
 ## Apologies
 * Dirk Zinkhan
