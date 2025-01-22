@@ -1,8 +1,10 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
 
+*   [2025-Jan-22](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2025-Jan-22): TT-AvData teleconference (Agenda)
+
 ### ▲ INFCOM-3 ▲
 
-*   [2024-Feb-28](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2024-Feb-28): TT-AvData teleconference (Agenda)
+*   [2024-Feb-28](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2024-Feb-28): TT-AvData teleconference (Draft minutes for confirmation)
 *   [2024-Jan-24](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2024-Jan-24): TT-AvData teleconference (Minutes finalized)
 *   2024-Jan-17: TT-WIS2-SWIM teleconference
 *   2023-Dec-19: TT-WIS2-SWIM teleconference
