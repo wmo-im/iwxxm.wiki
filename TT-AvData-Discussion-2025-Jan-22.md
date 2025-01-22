@@ -1,6 +1,7 @@
 ## Details
 2025-Jan-22, 12:00-13:00 UTC, Microsoft Teams
 
+
 ## Agenda
 1. Welcome all to the inaugural TT-AvData meeting since INFCOM-3
 1. IWXXM 2025-2:
@@ -20,15 +21,17 @@
 - The team reviewed the following issues for 2025-2 release (see comments in issues)
   - [#343](https://github.com/wmo-im/iwxxm/issues/343), [#342](https://github.com/wmo-im/iwxxm/issues/342)
 [#323](https://github.com/wmo-im/iwxxm/issues/323), [#328](https://github.com/wmo-im/iwxxm/issues/328), [#331](https://github.com/wmo-im/iwxxm/issues/331), [#338](https://github.com/wmo-im/iwxxm/issues/338), [#339](https://github.com/wmo-im/iwxxm/issues/339), [#340](https://github.com/wmo-im/iwxxm/issues/340)
+- Team was aware of schematron rule bugs occurring in previous version(s) of IWXXM.  Due to the need to prepare IWXXM 2025-2RC2 in time it will be further discussed in subsequent meetings, but the team was in general consensus that retro-fix would be required as users may still be using previous versions
 - Dirk brought up the discussions made at WG-MIE/12 regarding the need to specify interpolation method in gml:PolygonPatch (see Action 1) 
 - Prepare FT submission - Target preparation by April
   - Choy will create an RC2, code lists and draft amendment to WMO No.306 Vol. I.3
   - Also need to address the new VONA header, where it is published and who approves it (see Action 2) (https://github.com/wmo-im/iwxxm/issues/321)
 - Ad hoc teams to prepare for changes to be made in the next update: 
- - Remove reference to WMO-No. 49-II - Mark to assist as necessary Boonchai in leading this activity.  Choy to confirm with Boonchai on his wish to lead
- - Code list consolidation - Dirk has not had time to work on this yet. Choy had invited Sunny to help Dirk on technical work
+  - Remove reference to WMO-No. 49-II - Mark to assist as necessary Boonchai in leading this activity.  Choy to confirm with Boonchai on his wish to lead
+  - Code list consolidation - Dirk has not had time to work on this yet. Choy had invited Sunny to help Dirk on technical work
 - Jan reminded there were issues mentioned in Discussion [#377](https://github.com/wmo-im/iwxxm/discussions/337) requiring attention (see Action 3) 
 - The team tried to schedule the next meeting in the last two weeks in February.  Not all are available 18 or 19 Feb.
+
 
 ## Actions
 1. CHOY - Open an issue on inclusion on updating the examples to include interpolation method in gml:PolygonPatch
@@ -36,13 +39,15 @@
 3. CHOY - Create an Issue from the Discussion and follow up
 4. Anna - Make a Doodle Poll for next meeting in the last two weeks of February 2025
 
+
 ## Next Meeting
 - See Action 4
+
 
 ## Invitees / Attendance
 Name | Country/Affiliation | Attendance
 -- | -- | --
-Boon-leung CHOY (Chair) | Hong Kong, China |X  
+Boon-leung CHOY (Chair) | Hong Kong, China |  X  
 Wilberforce KIKWASI (Member) | Tanzania |  
 Jan KOROSI (Member) | HMEI/IBL |  X
 Mark OBERFIELD (Member) | USA |  X
@@ -50,6 +55,6 @@ Raquel SALAZAR (Member) | Costa Rica |  
 Boonchai TEPYOSE (Member) | Thailand |  
 Dirk ZINKHAN (Member) | Germany |  X
 Albert MOLOTO (Member) | South Africa |  
-Sunny CHAN (Guest) | Hong Kong, China |X  
+Sunny CHAN (Guest) | Hong Kong, China |  X  
 Paul HERSHBERG (Guest) | USA |  X
-Anna MILAN (Secretariat) | WMO |X
+Anna MILAN (Secretariat) | WMO |  X
