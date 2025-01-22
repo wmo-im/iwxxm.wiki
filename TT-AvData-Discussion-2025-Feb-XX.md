@@ -4,10 +4,10 @@
 
 ## Agenda
 1. Review IWXXM 2025-2RC2, proposed revision to the code lists and proposed amendments to WMO No.306 Vol. I.3
-1. Means to retro-fixing minor issues (e.g. Documentation, schematron rules, etc.) not specifically described in WMO No.306 Vol. I.3 but essential for proper operational use of the schema
 1. Ad hoc teams (created in the last meeting):
    * The removal of reference to WMO No. 49-II in all IWXXM documentation (Boonchai with the assistance of Mark).
    * The consolidation and management of code lists used by IWXXM (Sunny with the assistance of Dirk).
+1. (If time permits) Means to retro-fixing minor issues (e.g. Documentation, schematron rules, etc.) not specifically described in WMO No.306 Vol. I.3 but essential for proper operational use of the schema
 
 
 ## Notes
