@@ -1,5 +1,5 @@
 ## Details
-2025-Feb-XX, 12:00-13:30 UTC, Microsoft Teams
+2025-Feb-26, 12:00-13:30 UTC, Microsoft Teams
 
 
 ## Agenda
