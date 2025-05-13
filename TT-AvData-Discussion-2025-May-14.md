@@ -7,23 +7,27 @@
    * Review the preparation of IWXXM 2025-2RC2:
       * IWXXM 2025-2RC2, proposed revision to the code lists and proposed amendments to WMO No.306 Vol. I.3
       * Proposed addition of new WMO Abbreviated Headings for exchange of VONA reports over ICAO AFS
+         * Draft text to be put onto the WMO Community Website - [AHL-pagev2.docx](https://github.com/user-attachments/files/20193468/AHL-pagev2.docx)
+         * Jun raised in the WG-MIE telecon on 13 May 2025 that a discussion between the secretariats of WMO and ICAO is required to confirm the workflow to approve the proposals made by TT-AvData as this may touched on the WMO-ICAO working arrangement.
 1. Ad hoc teams:
    * The removal of reference to WMO No. 49-II in all IWXXM documentation (Boonchai as lead).
    * The consolidation and management of code lists used by IWXXM (Dirk as lead).
 1. AOB:
-   * The need to specify interpolation method in gml:PolygonPatch
-   * Activities on development of IWXXM to support future MET information services on SWIM
+   * The need to specify interpolation method in gml:PolygonPatch.
+   * Use of the WMO Codes Registry for operational preparation, exchange and consumption of IWXXM.
+   * Technical challenges on operational use of different versions of IWXXM.
+   * Activities on development of IWXXM to support future MET information services on SWIM.
 
 ## Notes
 (TBI)
 
 
 ## Actions
-
+(TBI)
 
 
 ## Next Meeting
-
+(TBI)
 
 
 ## Invitees / Attendance
