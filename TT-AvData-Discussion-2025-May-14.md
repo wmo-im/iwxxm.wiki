@@ -10,7 +10,7 @@
          * Code lists:
       * Proposed addition of new WMO Abbreviated Headings for exchange of VONA reports over ICAO AFS
          * Draft text to be put onto the WMO Community Website - [AHL-pagev2.docx](https://github.com/user-attachments/files/20193468/AHL-pagev2.docx)
-         * Jun raised in the WG-MIE telecon on 13 May 2025 that a discussion between the secretariats of WMO and ICAO is required to confirm the workflow to approve the proposals made by TT-AvData as this may touched on the WMO-ICAO working arrangement.
+         * Jun raised at the WG-MIE telecon on 13 May 2025 that a discussion between the secretariats of WMO and ICAO is required to confirm the workflow to approve the proposals made by TT-AvData as this may touched on the WMO-ICAO working arrangement.
 1. Ad hoc teams:
    * The removal of reference to WMO No. 49-II in all IWXXM documentation (Boonchai as lead).
    * The consolidation and management of code lists used by IWXXM (Dirk as lead).
