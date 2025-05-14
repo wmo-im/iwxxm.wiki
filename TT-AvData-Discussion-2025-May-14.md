@@ -30,6 +30,7 @@
 - Choy opened the meeting with welcome to all and noted that Mark Oberfield has retired
 - The team discussed the following:
   - digital signatures #348 
+  - code lists #355 and #354
 
 ## Actions
 (TBI)
