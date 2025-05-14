@@ -7,7 +7,7 @@
    * Review the preparation of IWXXM 2025-2RC2:
       * IWXXM 2025-2RC2, proposed revision to the code lists and proposed amendments to WMO No.306 Vol. I.3
          * Model:
-         * Code lists:
+         * Code lists (Issue [#354](https://github.com/wmo-im/iwxxm/issues/354)):
       * Proposed addition of new WMO Abbreviated Headings for exchange of VONA reports over ICAO AFS (Issue [#321](https://github.com/wmo-im/iwxxm/issues/321)) and hosting such information on WMO Community Website (Issue [#353](https://github.com/wmo-im/iwxxm/issues/353))
          * Draft text to be put onto the WMO Community Website - [AHL-pagev2.docx](https://github.com/user-attachments/files/20193468/AHL-pagev2.docx)
          * Jun raised at the WG-MIE telecon on 13 May 2025 that a discussion between the secretariats of WMO and ICAO is required to confirm the workflow to approve the proposals made by TT-AvData as this may touched on the WMO-ICAO working arrangement.
