@@ -18,7 +18,9 @@
    * The removal of reference to WMO No. 49-II in all IWXXM documentation (Boonchai as lead).
    * The consolidation and management of code lists used by IWXXM (Dirk as lead).
 1. AOB:
-   * The need to specify interpolation method in gml:PolygonPatch.
+   * Guidance on coding (and decoding)
+      * Use of gml:identifier in new report types (see Issue [#346](https://github.com/wmo-im/iwxxm/issues/346))
+      * The need to specify interpolation method in gml:PolygonPatch.
    * Use of the WMO Codes Registry for operational preparation, exchange and consumption of IWXXM.
    * Technical challenges on operational use of different versions of IWXXM.
    * Activities on development of IWXXM to support future MET information services on SWIM.
