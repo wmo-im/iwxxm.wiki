@@ -45,7 +45,6 @@
 - [ ] All review RDF files on Choy's fork (see issue #355 and #354)
 - [ ] Choy create a RC of IWXXM
 - [ ] Choy post TAC to XML guidance in an asciidoc
-- [ ] 
 
 ## Next Meeting
 4 June 12 - 14 UTC
