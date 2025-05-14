@@ -32,10 +32,17 @@
   - digital signatures #348 
   - code lists #355 and #354
 - Choy will make a RC available for team review as soon as possible 
+- Anna presented the draft page of abbreviated headings
+- Choy will undertake the lead on the work in the ad hoc teams (WMO-No. 49 references) and code lists
+- The team discussed guidance: 
+   - TAC-to-XML-Guidance.txt exists on the schemas director, but there is an increasing need for this -- should it be moved somewhere else? The team agrees that including it on a webpage next to the AHL page and at least a reference from the ICAO guidance, because it is very detailed; It shouldn't be tied to specific releases and therefore can be more agile and updated as needed; Choy noted that the content can be managed in GH in ascii docs and then posted to the community site when ready; 
+- Choy asked about the use of the WMO Codes Registry; Jan said that they use the RDF files from the schemas directory but it's important to have the codes.wmo.int URLs available for validation of XML records; Choy noted that the schematron only validates the local schema RDF files; 
 
 ## Actions
 - [ ] All review RDF files
-
+- [ ] Choy create a RC of IWXXM
+- [ ] Choy post TAC to XML guidance in an asciidoc
+- [ ] 
 
 ## Next Meeting
 (TBI)
