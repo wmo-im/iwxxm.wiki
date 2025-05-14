@@ -27,8 +27,9 @@
    * Activities on development of IWXXM to support future MET information services on SWIM.
 
 ## Notes
-(TBI)
-
+- Choy opened the meeting with welcome to all and noted that Mark Oberfield has retired
+- The team discussed the following:
+  - digital signatures #348 
 
 ## Actions
 (TBI)
@@ -48,7 +49,7 @@ Mark OBERFIELD (Member) | USA |  (Retired)
 Raquel SALAZAR (Member) | Costa Rica |  
 Boonchai TEPYOSE (Member) | Thailand |  
 Dirk ZINKHAN (Member) | Germany |  X
-Albert MOLOTO (Member) | South Africa |  
+Albert MOLOTO (Member) | South Africa |  X
 Shan CAO (Member) | China |X
 Sunny CHAN (Guest) | Hong Kong, China |X    
 Paul HERSHBERG (Guest) | USA |  X
