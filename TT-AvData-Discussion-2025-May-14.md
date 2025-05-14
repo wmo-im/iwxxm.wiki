@@ -29,22 +29,29 @@
 ## Notes
 - Choy opened the meeting with welcome to all and noted that Mark Oberfield has retired
 - The team discussed the following:
-  - digital signatures #348 
+  - digital signatures #348
+    - Choy told the team that iwxxm:ReportType was designed to bring in metadata to describe the report itself.  That means this is the natural place for any digital signatures to reside
+    - Choy also mentioned that XMLDSig is pretty old and its success depends on the "XML canonicalization" algorithm used to reformat the XML document for creation of the "signature" which almost always carries a hash of the document.  He invited all to provide updates to XMLDSig if any and similar technologies that can be use to sign a document
+    - The team noted that digitally sign documents may have value in (1) authenticating digitally a document as well as its contents especially if it has to be passed through providers with varying degree of IT security levels (c.f. AFS where the "nodes" are managed by States convened by PIRGS), and (2) it could be the basis for cost recovery.  The team has consensus that there is no urgent need to pursue with its development but could be considered in the development of a technical suite for AMOIS, AMFIS and HWIS.
   - code lists #355 and #354
-- Choy will make a RC available for team review as soon as possible 
-- Anna presented the draft page of abbreviated headings
-- Choy will undertake the lead on the work in the ad hoc teams (WMO-No. 49 references) and code lists
+    - Choy mentioned that he has revised the TTL files creation script from CSV sources to also generate RDF files which are being used in validation with IWXXM.sch.  This means that there is no longer a need to employ the WMO Codes Registry for conversion code lists from TTL to RDF formats.
+    - Choy has also showed the consolidation of code lists grouped under 306, 49-2 and common under iwxxm.  The team discussed whether it is time to reveal consolidated code lists under iwxxm in 2025-2 but needs time to thing about (Jan mentioned that a cut over (e.g. increasing the major and/or minor version number of packages) to consolidated iwxxm is good enough but Choy thought a more gradual arrangement with transition periods allowing people to use either 306, 49-2 and common as well as consolidated iwxxm for a period could be smoother).  This will be revisited in next meeting.
+    - Choy also showcased a possible way to attach applicable IWXXM version(s) (through the use of namespaces) to individual entity of a code list in CSV sources, conversion to RDF files and then being used to valid the code list entries in instances with schematron rules.  If this works this may be able to solve the old problem of versioning code lists for validation.  He will continue working on this for demonstration in next meeting.
+- Choy will make RC2 available for team review as soon as possible
+- Anna presented the draft page of abbreviated headings.  What roles and responsibilities of TT-AvData regarding preparation of proposed changes to the headings, submission for approval as well as subsequent implementations will be determined after the discussion between WMO and ICAO Secretariats.
+- Choy will undertake the lead on the work in the ad hoc teams (WMO-No. 49 references) and code lists management.
 - The team discussed guidance: 
-   - TAC-to-XML-Guidance.txt exists on the schemas director, but there is an increasing need for this -- should it be moved somewhere else? The team agrees that including it on a webpage next to the AHL page and at least a reference from the ICAO guidance, because it is very detailed; It shouldn't be tied to specific releases and therefore can be more agile and updated as needed; Choy noted that the content can be managed in GH in ascii docs and then posted to the community site when ready; 
-- Choy asked about the use of the WMO Codes Registry; Jan said that they use the RDF files from the schemas directory but it's important to have the codes.wmo.int URLs available for validation of XML records; Choy noted that the schematron only validates the local schema RDF files; To be continued at the next meeting;
-- Choy mentioned the effort on the development of IWXXM for MET info services on SWIM, noting that a RC will be available next year for play around; Albert asked about space weather advisories; Dirk noted that this is a really new schema work; 
-- Dirk mentioned that European efforts for service schemas(?) and was wondering how to move on; 
+   - Choy noted that more questions were being asked on encoding recently.  Traditionally this information is included in TAC-to-XML-Guidance.txt that comes with the examples in the schemas.  While the team believe it would be nice to have an online version on the WMO Community Website, team members' anticipation for easy editing should also be addressed.  The team agreed to manage AsciiDoc files on GitHub IWXXM repository.  Choy will create an initial version based on TAC-to-XML-Guidance.txt.  Dirk will provide inputs on gml:PolygonPatch and Choy will also say something regard the use of gml:identifier in newer products as a start.
+- Choy asked about the use of the WMO Codes Registry.  Jan said that they are using RDF files from the schemas directory but it is also important to have access to the codes.wmo.int to check if the URIs are the latest ones.  Choy confirmed that iwxxm.sch will only validates with local RDF files.  To validate with online resource, the server will have to response to URIs like http://codes.wmo.int/306/4678/DZ in XML files.  Currently, the WMO Codes Registry only response with webpages.  Choy invite all to bring back use cases for online code list resources, so as to better understand the need of the service.
+- Choy mentioned the effort on the development of IWXXM for MET info services on SWIM, noting that a RC will be available next year to showcase the establishment, operation and provision of such information services.  Albert asked about if the development will include provision of space weather advisories through SWIM information services.  Dirk noted that the existing schema should work. 
+- Dirk mentioned Europe's upcoming development work on AMOIS, AMFIS and HWIS, and asked if private collaboration is necessary to kick-start relevant activities.  Choy mentioned that since these information services have been discussed in METP/6 and received general consensus for a go, the METP/6 minutes could be taken as a request coming from ICAO which also means the full team can participate their development.  Dirk to suggest which section(s) of the METP/6 minutes is relevant.
 
 
 ## Actions
 - [ ] All review RDF files on Choy's fork (see issue #355 and #354)
-- [ ] Choy create a RC of IWXXM
+- [ ] Choy create IWXXM 2025-2RC2
 - [ ] Choy post TAC to XML guidance in an asciidoc
+
 
 ## Next Meeting
 4 June 12 - 14 UTC
