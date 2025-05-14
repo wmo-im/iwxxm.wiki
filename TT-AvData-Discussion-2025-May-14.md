@@ -49,7 +49,7 @@ Raquel SALAZAR (Member) | Costa Rica |  
 Boonchai TEPYOSE (Member) | Thailand |  
 Dirk ZINKHAN (Member) | Germany |  X
 Albert MOLOTO (Member) | South Africa |  
-Shan CAO (Member) | China |
+Shan CAO (Member) | China |X
 Sunny CHAN (Guest) | Hong Kong, China |X    
 Paul HERSHBERG (Guest) | USA |  
 Anna MILAN (Secretariat) | WMO |  X
