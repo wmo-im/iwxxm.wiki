@@ -7,6 +7,7 @@
    * Review the preparation of IWXXM 2025-2RC2:
       * IWXXM 2025-2RC2, proposed revision to the code lists and proposed amendments to WMO No.306 Vol. I.3
          * Model:
+            * Inclusion of digital signature (see Issue [#348](https://github.com/wmo-im/iwxxm/issues/348))
          * Code lists:
             * Migration from 306, 49-2 and common to iwxxm (see Issue [#355](https://github.com/wmo-im/iwxxm/issues/355)).
             * Enhancement to the code lists (Issue [#354](https://github.com/wmo-im/iwxxm/issues/354)).
