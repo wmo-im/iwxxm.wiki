@@ -19,9 +19,10 @@
    * The consolidation and management of code lists used by IWXXM (Dirk as lead).
 1. AOB:
    * Guidance on coding (and decoding)
-      * Use of gml:identifier in new report types (see Issue [#346](https://github.com/wmo-im/iwxxm/issues/346))
+      * Use of gml:identifier in new report types (see Issue [#346](https://github.com/wmo-im/iwxxm/issues/346)).
       * The need to specify interpolation method in gml:PolygonPatch.
-   * Use of the WMO Codes Registry for operational preparation, exchange and consumption of IWXXM.
+      * Shall we formalize TAC-to-XML-Guidance.txt and make it an online document?
+   * Use of the WMO Codes Registry for operational preparation, exchange and consumption of IWXXM.  Invest or leave it behind?
    * Technical challenges on operational use of different versions of IWXXM.
    * Activities on development of IWXXM to support future MET information services on SWIM.
 
