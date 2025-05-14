@@ -31,6 +31,7 @@
 - The team discussed the following:
   - digital signatures #348 
   - code lists #355 and #354
+- Choy will make a RC available for team review as soon as possible 
 
 ## Actions
 - [ ] All review RDF files
