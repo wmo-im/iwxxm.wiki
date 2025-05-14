@@ -36,16 +36,19 @@
 - Choy will undertake the lead on the work in the ad hoc teams (WMO-No. 49 references) and code lists
 - The team discussed guidance: 
    - TAC-to-XML-Guidance.txt exists on the schemas director, but there is an increasing need for this -- should it be moved somewhere else? The team agrees that including it on a webpage next to the AHL page and at least a reference from the ICAO guidance, because it is very detailed; It shouldn't be tied to specific releases and therefore can be more agile and updated as needed; Choy noted that the content can be managed in GH in ascii docs and then posted to the community site when ready; 
-- Choy asked about the use of the WMO Codes Registry; Jan said that they use the RDF files from the schemas directory but it's important to have the codes.wmo.int URLs available for validation of XML records; Choy noted that the schematron only validates the local schema RDF files; 
+- Choy asked about the use of the WMO Codes Registry; Jan said that they use the RDF files from the schemas directory but it's important to have the codes.wmo.int URLs available for validation of XML records; Choy noted that the schematron only validates the local schema RDF files; To be continued at the next meeting;
+- Choy mentioned the effort on the development of IWXXM for MET info services on SWIM, noting that a RC will be available next year for play around; Albert asked about space weather advisories; Dirk noted that this is a really new schema work; 
+- Dirk mentioned that European efforts for service schemas(?) and was wondering how to move on; 
+
 
 ## Actions
-- [ ] All review RDF files
+- [ ] All review RDF files on Choy's fork (see issue #355 and #354)
 - [ ] Choy create a RC of IWXXM
 - [ ] Choy post TAC to XML guidance in an asciidoc
 - [ ] 
 
 ## Next Meeting
-(TBI)
+4 June 12 - 14 UTC
 
 
 ## Invitees / Attendance
