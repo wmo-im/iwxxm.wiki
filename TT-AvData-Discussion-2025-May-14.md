@@ -53,3 +53,4 @@ Shan CAO (Member) | China |X
 Sunny CHAN (Guest) | Hong Kong, China |X    
 Paul HERSHBERG (Guest) | USA |  
 Anna MILAN (Secretariat) | WMO |  X
+Martin Michalek (Guest) | HMEI/IBL |  X
