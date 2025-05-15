@@ -54,6 +54,7 @@
 - [ ] Once ready Choy will invite all to review the new RDFs with applicable IWXXM versions for individual code list entity and try out the enhanced iwxxm.sch
 - [ ] Choy will make available draft IWXXM 2025-2RC2 for review
 - [ ] Choy has invited Sunny to make available initial documentation, based on TAC-to-XML-Guidance.txt etc., in an AsciiDoc for others to contribute
+- [ ] Anna to report as appropriate outcome of the discussion on authorization of changes to abbreviated headings
 - [ ] Choy and Dirk will come back with more information on the development of AMOIS, AMFIS and HWIS and anticipated action of TT-AvData to support the associated activities
 
 
