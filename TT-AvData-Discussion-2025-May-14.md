@@ -39,6 +39,7 @@
     - Choy also showcased a possible way to attach applicable IWXXM version(s) (through the use of namespaces) to individual entity of a code list in CSV sources, converted to RDF files and then be used to valid the code list entries in instances with schematron rules.  If this works this may be able to solve the old problem of versioning code lists for validation.  He will continue working on this for demonstration in next meeting.
 - Choy will make RC2 available for team review as soon as possible.
 - Anna presented the draft page of abbreviated headings.  What roles and responsibilities of TT-AvData regarding preparation of proposed changes to the headings, submission for approval as well as subsequent implementations will be determined after the discussion between WMO and ICAO Secretariats.
+   - Jan mentioned information on the use of BBBs was missing which is required for issuance of correction messages of METAR and TAF and less likely for retard messages.  Choy to add this back into the draft page.
 - Choy will undertake the lead on the work in the ad hoc teams (WMO-No. 49 references) and code lists management.
 - The team discussed guidance: 
    - Choy noted that more questions were being asked on encoding recently.  Traditionally this information is included in TAC-to-XML-Guidance.txt that comes with the examples in the schemas.
