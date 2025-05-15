@@ -1,5 +1,5 @@
 ## Details
-2025-May-14, 12:00-14:00 UTC, Microsoft Teams
+2025-Jun-4, 12:00-14:00 UTC, Microsoft Teams
 
 
 ## Agenda
