@@ -1,0 +1,44 @@
+## Details
+2025-May-14, 12:00-14:00 UTC, Microsoft Teams
+
+
+## Agenda
+1. IWXXM 2025-2:
+   * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
+   * Demonstrate schematron validation using code lists RDF files with individual entity having applicable IWXXM version(s) (Choy)
+      * Decide whether we need gradual or direct transition to consolidate code lists 
+   * Review on changes made in IWXXM 2025-2RC2 (Choy)
+      * Decide who to conduct further tests on adequacy of the schemas and schematrons in terms of representation and validation
+1. Draft technical guidance on encoding with IWXXM (Sunny)
+1. Updates to the discussion on authorization of changes to abbreviated headings (Anna)
+1. Preparation for development of IWXXM to support AMOIS, AMFIS and HWIS (Dirk and Choy)
+
+
+## Notes
+(TBI)
+
+
+## Actions
+(TBI)
+
+
+## Next Meeting
+(TBI)
+
+
+## Invitees / Attendance
+Name | Country/Affiliation | Attendance
+-- | -- | --
+Boon-leung CHOY (Chair) | Hong Kong, China |  
+Wilberforce KIKWASI (Member) | Tanzania |  
+Jan KOROSI (Member) | HMEI/IBL |  
+Mark OBERFIELD (Member) | USA |  (Retired)
+Raquel SALAZAR (Member) | Costa Rica |  
+Boonchai TEPYOSE (Member) | Thailand |  
+Dirk ZINKHAN (Member) | Germany |  
+Albert MOLOTO (Member) | South Africa |  
+Shan CAO (Member) | China |
+Sunny CHAN (Guest) | Hong Kong, China |
+Paul HERSHBERG (Guest) | USA |  
+Anna MILAN (Secretariat) | WMO |  
+Martin Michalek (Guest) | HMEI/IBL |  
