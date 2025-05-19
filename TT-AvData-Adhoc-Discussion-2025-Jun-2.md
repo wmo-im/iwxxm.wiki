@@ -15,7 +15,7 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
 
 ## Next Meeting
-(TBI)
+Not expected but will be held again as necessary.
 
 
 ## Invitees / Attendance
