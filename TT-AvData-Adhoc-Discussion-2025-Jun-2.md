@@ -3,7 +3,7 @@
 
 
 ## Agenda
-(TBI)
+This is a discussion on the anticipated contribution of TT-AvData to the development of AMOIS, AMFIS and HWIS and associated schedule.
 
 
 ## Notes
