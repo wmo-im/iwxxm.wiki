@@ -1,5 +1,5 @@
 ## Details
-2025-Jun-2, 11:00-12:00 UTC, Webex
+2025-Jun-18, 11:00-12:00 UTC, Webex
 
 
 ## Agenda
