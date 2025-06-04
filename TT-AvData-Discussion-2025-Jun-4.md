@@ -16,8 +16,9 @@
 
 ## Notes
 - Choy opened the meeting with greetings to all
-- Choy described the work done so far on the consolidation of the iwxxm codelists - see [issue 355](https://github.com/wmo-im/iwxxm/issues/355)
-
+- Choy described the work done so far on the 
+   - consolidation of the iwxxm codelists - see [issue 355](https://github.com/wmo-im/iwxxm/issues/355)
+   - code schematrons and versioning [issue 354](https://github.com/wmo-im/iwxxm/issues/354)
 ## Actions
 (TBI)
 
