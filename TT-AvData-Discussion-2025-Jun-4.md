@@ -25,14 +25,15 @@
 - Choy will finalize the schemas and send out email when ready for review
 - Sunny demoed his GitHub repository of guidance developed with ascii docs, with the goal of making it available on schemas.wmo.int or community
 - Dirk talked about how Europe needs a release candidate of IWXXM for future SWIM services before 2027
-
+- The team scheduled the next two meetings
+- Paul noted that TSML is working on a 2.0 release with CSV and JSON representations
 
 ## Actions
 -  [X] Boris open issue on Geodesic (https://github.com/wmo-im/iwxxm/issues/356)
 
-## Next Meeting
-(TBI)
-
+## Next Meetings
+* 13 June 
+* 25 June
 
 ## Invitees / Attendance
 Name | Country/Affiliation | Attendance
