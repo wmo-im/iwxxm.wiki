@@ -20,7 +20,7 @@
    - consolidation of the iwxxm codelists - see [issue 355](https://github.com/wmo-im/iwxxm/issues/355)
    - code schematrons and versioning [issue 354](https://github.com/wmo-im/iwxxm/issues/354)
 - Boris explained the proposal on geometry for space weather and the team discussed options - see [issue 351](https://github.com/wmo-im/iwxxm/issues/351)
-- Boris talked about how Mercator lines will be replaced by geodesic lines and showed some options in GML but this would change how polygons are encoded and the team discussed the challenges and solutions; 
+- Boris talked about how Mercator lines will be replaced by geodesic lines and showed some options in GML and noted that this would change how polygons are encoded and the team discussed the challenges and solutions; 
 
 
 ## Actions
