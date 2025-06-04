@@ -19,7 +19,7 @@
 - Choy described the work done so far on the 
    - consolidation of the iwxxm codelists - see [issue 355](https://github.com/wmo-im/iwxxm/issues/355)
    - code schematrons and versioning [issue 354](https://github.com/wmo-im/iwxxm/issues/354)
-- Boris explained the proposal on geometry for space weather - see [issue 351](https://github.com/wmo-im/iwxxm/issues/351)
+- Boris explained the proposal on geometry for space weather and the team discussed options - see [issue 351](https://github.com/wmo-im/iwxxm/issues/351)
 
 ## Actions
 (TBI)
