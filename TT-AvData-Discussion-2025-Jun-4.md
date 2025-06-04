@@ -21,7 +21,7 @@
    - code schematrons and versioning [issue 354](https://github.com/wmo-im/iwxxm/issues/354)
 - Boris explained the proposal on geometry for space weather and the team discussed options - see [issue 351](https://github.com/wmo-im/iwxxm/issues/351)
 - Boris talked about how Mercator lines will be replaced by geodesic lines and showed some options in GML and noted that this would change how polygons are encoded - the team discussed the challenges and solutions; the team decided to add examples for 2025-2 with geodesic encoding and to check schematron rules
-- 
+- Jan brought up how an organization cannot create valid METAR because for trend forecast..(?) (please updates notes as needed)
 
 
 ## Actions
