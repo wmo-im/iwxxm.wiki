@@ -28,7 +28,7 @@
 
 
 ## Actions
--  [ ] Boris open issue on Geodesic
+-  [X] Boris open issue on Geodesic (https://github.com/wmo-im/iwxxm/issues/356)
 
 ## Next Meeting
 (TBI)
