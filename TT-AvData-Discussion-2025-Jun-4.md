@@ -31,7 +31,7 @@ Name | Country/Affiliation | Attendance
 -- | -- | --
 Boon-leung CHOY (Chair) | Hong Kong, China |X  
 Wilberforce KIKWASI (Member) | Tanzania |  
-Jan KOROSI (Member) | HMEI/IBL |  
+Jan KOROSI (Member) | HMEI/IBL |  X
 Mark OBERFIELD (Member) | USA |  (Retired)
 Raquel SALAZAR (Member) | Costa Rica |  
 Boonchai TEPYOSE (Member) | Thailand |  
