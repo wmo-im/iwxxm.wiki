@@ -24,6 +24,7 @@
 - Jan brought up how an organization cannot create valid METAR because for trend forecast..(?) (please updates notes as needed)
 - Choy will finalize the schemas and send out email when ready for review
 - Sunny demoed his GitHub repository of guidance developed with ascii docs, with the goal of making it available on schemas.wmo.int or community
+- Dirk talked about how Europe needs a release candidate of IWXXM before 2027... 
 
 ## Actions
 -  [ ] Boris open issue on Geodesic
