@@ -42,3 +42,4 @@ Sunny CHAN (Guest) | Hong Kong, China |X
 Paul HERSHBERG (Guest) | USA |  X
 Anna MILAN (Secretariat) | WMO | X 
 Martin Michalek (Guest) | HMEI/IBL | X 
+Boris BURGER (Guest)  | HMEI/IBL | X 
