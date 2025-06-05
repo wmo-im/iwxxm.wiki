@@ -57,7 +57,7 @@
    - Choy asked and all of the team members showed interest to be involved
 - The team scheduled the next two meetings with a view to finalize the submission of 2025-2RC2 by the end of June for approval through FT
 - Paul noted that TSML is working on a 2.0 release with CSV and JSON representations
-   - Boris highlighted the pros and cons of XML and JSON representations, and opted that XML excels in one aspect - that it has a more formal way to validate instances (schema + schematron) and has a number of tools to choose from.
+   - Boris highlighted the pros and cons of XML and JSON representations, and opted that XML excels in one aspect - that it has a more formal way to validate instances (with schema + schematron) and has a number of tools to choose from.
    - Choy indicated that JSON is best for the passing of information in the last mile (i.e. service provider to end user) where the end users can choose the level of information and service qualities according to their needs (and may be the price they are paying too) while XML is more suitable for producers and consumers/brokers which requires the highest level of information quality.  Seamless conversion between XML and JSON may be the key development direction especially at the servers where end users get in touch with
 
 ## Actions
