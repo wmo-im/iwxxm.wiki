@@ -26,7 +26,7 @@
    * Technical challenges on operational use of different versions of IWXXM.
    * Activities on development of IWXXM to support future MET information services on SWIM.
 
-## Notes (Draft)
+## Notes
 - Choy opened the meeting with welcome to all and noted that Mark Oberfield has retired
 - The team discussed the following:
   - digital signatures #348
