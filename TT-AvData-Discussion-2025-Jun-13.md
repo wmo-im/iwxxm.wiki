@@ -14,7 +14,7 @@
 
 
 ## Next Meetings
-(TBI)
+25 Jun 2025
 
 
 ## Invitees / Attendance
