@@ -33,8 +33,8 @@
         xmlns:skos="http://www.w3.org/2004/02/skos/core#"
         xmlns:reg="http://purl.org/linked-data/registry#"
         xmlns:ldp="http://www.w3.org/ns/ldp#"
-        xmlns:dct="http://purl.org/dc/terms/"
-        xmlns:owl="http://www.w3.org/2002/07/owl#"
+        xmlns:dct="http://purl.org/dc/terms/"   -> http://schemas.opengis.net/csw/2.0.2/rec-dcterms.xsd
+        xmlns:owl="http://www.w3.org/2002/07/owl#"   -> https://www.w3.org/2009/09/owl2-xml.xsd
       >
       ```
    - Jan will see if he could give some hint on improving the coding of the schematron rule to check the existence of a codelist entry and the applicable IWXXM version (see [post](https://github.com/wmo-im/iwxxm/issues/354#issuecomment-2939696615))
