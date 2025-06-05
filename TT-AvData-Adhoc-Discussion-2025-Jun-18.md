@@ -7,7 +7,9 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
 1. METP/6 decisions and actions:
 
-2. Latest status of development affecting the evolution of IWXXM:
+2. To confirm participation of TT-AvData prior to the approval of requirements in Annex 3 and PANS-MET.
+
+3. Latest status of development affecting the evolution of IWXXM:
    1. Requirements: 
 
    2. Information services:
