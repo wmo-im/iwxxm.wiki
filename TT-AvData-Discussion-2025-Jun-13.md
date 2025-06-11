@@ -10,9 +10,9 @@
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * The updated full repository is at: https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2
       * Please check the content of the CSV files at https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2/CSV
-         * Note that the columns of CSV files controlling the code list (those files ended with _container.csv) and those describing the entities within each code list (those files ended with _entity.csv) have been aligned separately.  Please confirm if the columns as well as the cell contents are adequate both for description (See Issue [#355](https://github.com/wmo-im/iwxxm/issues/355#issuecomment-2942984642), expecting comments from whole team) and for updating the WMO Codes Registry (See Issue [#354](https://github.com/wmo-im/iwxxm/issues/354#issuecomment-2951497604), expecting comments from Anna)
-         * Please confirm the TTL files generated can be used to update the WMO Codes Registry (Expecting comments from Anna)
-         * Please confirm the RDF files generated can be used with the schematron rules (Expecting comments from whole team)
+         * Note that the columns of CSV files controlling the code list (those files ended with _container.csv) and those describing the entities within each code list (those files ended with _entity.csv) have been aligned separately.  Please confirm if the columns as well as the cell contents are adequate both for description (See Issue [#355](https://github.com/wmo-im/iwxxm/issues/355#issuecomment-2942984642)) (Whole team) and for updating the WMO Codes Registry (See Issue [#354](https://github.com/wmo-im/iwxxm/issues/354#issuecomment-2951497604)) (Anna)
+         * Please confirm the TTL files generated can be used to update the WMO Codes Registry (Anna)
+         * Please confirm the RDF files generated can be used with the schematron rules (Whole team)
       * As a consensus in the previous meeting, migration from existing legacy codelists (49-2, 306, common, bufr4) to iwxxm will be take an incremental approach; that new packages will only use codelists under iwxxm.  In that case, shall we also duplicate common/nil as iwxxm/nil as the QVACI and VONA packages also need to use nilReason codelist?
       * As one may aware, the codelist observation-type (https://codes.wmo.int/common/observation-type) has not been used since IWXXM 3.0 with the abandoning of the use of O&M.  It was just noticed, however, that in METAR/SPECI, TAF and AIRMET, a codelist quantity-kind (https://codes.wmo.int/common/quantity-kind) is still being used to describe information.  We have not use this codelist in any other packages.  What should we do with this codelist?
          ```
@@ -26,7 +26,7 @@
             </element>
          ```
 1. Draft technical guidance on encoding with IWXXM (Sunny)
-1. Updates to the discussion on authorization of changes to abbreviated headings (Anna)
+1. Updates to the discussion on authorization of changes to abbreviated headings (See Issue [#353](https://github.com/wmo-im/iwxxm/issues/353)) (Anna)
 
 ## Notes
 (TBI)
