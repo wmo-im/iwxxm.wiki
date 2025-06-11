@@ -13,6 +13,16 @@
          * Please confirm the RDF files generated can be used with the schematron rules (comments from whole team)
       * As a consensus in the previous meeting, migration from existing legacy codelists (49-2, 306, common, bufr4) to iwxxm will be take an incremental approach; that new packages will only use codelists under iwxxm.  In that case, shall we also duplicate common/nil as iwxxm/nil as the QVACI and VONA packages also need to use nilReason codelist?
       * As one may aware, the codelist observation-type (https://codes.wmo.int/common/observation-type) has not been used since IWXXM 3.0 with the abandoning of the use of O&M.  It was just noticed, however, that in METAR/SPECI, TAF and AIRMET, the codelist quantity-kind (https://codes.wmo.int/common/quantity-kind) is still being used to describe information.  We have not use this codelist in any other packages.  What should we do with this codelist?
+         ```
+            <element name="cloudBase" type="gml:LengthType" minOccurs="0" maxOccurs="1">
+               <annotation>
+                  <documentation>The cloud base of reported clouds.  Only used with an AIRMET reporting cloud phenomenon.  Height of cloud base shall be given in either "m" (metres) or "[ft_i]" (feet).  Cloud base and top may differ from but should be within the AIRMET base and top which are reported in airspace upper and lower limits.</documentation>
+                  <appinfo>
+                     <quantity>http://codes.wmo.int/common/quantity-kind/heightOfBaseOfCloud</quantity>
+                  </appinfo>
+               </annotation>
+            </element>
+         ```
 1. Draft technical guidance on encoding with IWXXM (Sunny)
 1. Updates to the discussion on authorization of changes to abbreviated headings (Anna)
 
