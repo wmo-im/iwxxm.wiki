@@ -3,7 +3,11 @@
 
 
 ## Agenda
-
+1. IWXXM 2025-2:
+   * Review on changes made in IWXXM 2025-2RC2 (Choy)
+   * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
+1. Draft technical guidance on encoding with IWXXM (Sunny)
+1. Updates to the discussion on authorization of changes to abbreviated headings (Anna)
 
 ## Notes
 (TBI)
