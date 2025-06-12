@@ -45,7 +45,6 @@
 1. Draft technical guidance on encoding with IWXXM (Sunny)
    * Representing geodesic lines (Issue [#356](https://github.com/wmo-im/iwxxm/issues/356))
    * Use of gml:identifier in WxObjects (Issue [#346](https://github.com/wmo-im/iwxxm/issues/346))
-   * 
 
 
 ## Next Meetings
