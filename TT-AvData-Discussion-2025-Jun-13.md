@@ -12,6 +12,11 @@
          * spacewx-A7-4.xml also revealed that "longitude band W180-E180" cannot be represented with iwxxm:locationIndicator
       * Issue [#350](https://github.com/wmo-im/iwxxm/issues/350#issuecomment-2963587121) (Whole team):
          * Examples spacewx-A7-3.xml, spacewx-A7-4.xml and spacewx-A7-5.xml have been updated
+      * Issue [#347](https://github.com/wmo-im/iwxxm/issues/347#issue-2929113369) (Whole team):
+         * Schematron rule "MeteorologicalFeature.MeteorologicalFeature-2" has been updated
+      * Issue [#345](https://github.com/wmo-im/iwxxm/issues/345) - No action is proposed.
+      * Issue [#343](https://github.com/wmo-im/iwxxm/issues/343) (Whole team):
+      * Issue [#342](https://github.com/wmo-im/iwxxm/issues/343) (Whole team):
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * The updated full repository is at: https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2
       * Please check the content of the CSV files at https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2/CSV
@@ -30,7 +35,6 @@
                </annotation>
             </element>
          ```
-1. Draft technical guidance on encoding with IWXXM (Sunny)
 1. Updates to the discussion on authorization of changes to abbreviated headings (See Issue [#353](https://github.com/wmo-im/iwxxm/issues/353)) (Anna)
 
 ## Notes
@@ -38,7 +42,10 @@
 
 
 ## Actions
-(TBI)
+1. Draft technical guidance on encoding with IWXXM (Sunny)
+   * Representing geodesic lines (Issue [#356](https://github.com/wmo-im/iwxxm/issues/356))
+   * Use of gml:identifier in WxObjects (Issue [#346](https://github.com/wmo-im/iwxxm/issues/346))
+   * 
 
 
 ## Next Meetings
