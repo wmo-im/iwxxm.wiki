@@ -18,6 +18,7 @@
       * Issue [#343](https://github.com/wmo-im/iwxxm/issues/343#issuecomment-2965375120) (Whole team):
          * A new codelist using 1, 2, 3 and 4 to represent the thresholds is made.  The notes in schema qvaci.xsd has been updated.  The CSV, TTL and RDF/XML files have also been changed
       * Issue [#342](https://github.com/wmo-im/iwxxm/issues/343) (Whole team):
+         * Schema qvaci.xad has been modified.  Example qvaci-Example.xml has be revised.
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * The updated full repository is at: https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2
       * Please check the content of the CSV files at https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2/CSV
