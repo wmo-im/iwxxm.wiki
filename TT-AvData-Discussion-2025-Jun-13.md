@@ -16,7 +16,7 @@
          * Schematron rule "MeteorologicalFeature.MeteorologicalFeature-2" has been updated
       * Issue [#345](https://github.com/wmo-im/iwxxm/issues/345) - No action is proposed
       * Issue [#343](https://github.com/wmo-im/iwxxm/issues/343#issuecomment-2965375120) (Whole team):
-         * A new code list using 1, 2, 3 and 4 the represent the threshold is made.  The notes in schema qvaci.xsd has been updated.  The CSV, TTL and RDF/XML files have also been changed
+         * A new codelist using 1, 2, 3 and 4 to represent the thresholds is made.  The notes in schema qvaci.xsd has been updated.  The CSV, TTL and RDF/XML files have also been changed
       * Issue [#342](https://github.com/wmo-im/iwxxm/issues/343) (Whole team):
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * The updated full repository is at: https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2
