@@ -5,7 +5,7 @@
 ## Agenda
 1. IWXXM 2025-2:
    * Review on changes made in IWXXM 2025-2RC2 (Choy)
-      * A PR has been made at: 
+      * A PR for the schemas [#357](https://github.com/wmo-im/iwxxm/pull/357) and a PR for the model [#30](https://github.com/wmo-im/iwxxm-modelling/pull/30) have been made.  
       * References to WMO No.49-2 have been removed from the notes in the model.  I have also tried my best to align the text with those in Amendment 82 to ICAO Annex 3 as well as PANS-MET.  Please confirm whether the text in the schemas are correct (Whole team)
       * Issue [#351](https://github.com/wmo-im/iwxxm/issues/351#issuecomment-2961761900) (Whole team):
          * Schema spaceWxAdvisory.xsd have been updated, spacewx-A7-3.xml has been replaced and TAC-to-XML-Guidance.txt has been updated
