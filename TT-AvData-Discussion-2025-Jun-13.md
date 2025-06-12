@@ -7,7 +7,11 @@
    * Review on changes made in IWXXM 2025-2RC2 (Choy)
       * A PR has been made at: 
       * References to WMO No.49-2 have been removed from the notes in the model.  I have also tried my best to align the text with those in Amendment 82 to ICAO Annex 3 as well as PANS-MET.  Please confirm whether the text in the schemas are correct (Whole team)
-      * Further changes to the Space Weather Advisory Package, replacement of example spacewx-A7-3.xml and update to TAC-to-XML-Guidance.txt (See Issue [#351](https://github.com/wmo-im/iwxxm/issues/351#issuecomment-2961761900)) (Whole team)
+      * Issue [#351](https://github.com/wmo-im/iwxxm/issues/351#issuecomment-2961761900) (Whole team):
+         * Schemas have been updated, spacewx-A7-3.xml has been replaced and TAC-to-XML-Guidance.txt has been updated
+         * spacewx-A7-4.xml also revealed that "longitude band W180-E180" cannot be represented with iwxxm:locationIndicator
+      * Issue [#350](https://github.com/wmo-im/iwxxm/issues/350#issuecomment-2963587121) (Whole team):
+         * Examples spacewx-A7-3.xml, spacewx-A7-4.xml and spacewx-A7-5.xml have been updated
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * The updated full repository is at: https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2
       * Please check the content of the CSV files at https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2/CSV
