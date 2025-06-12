@@ -8,14 +8,15 @@
       * A PR has been made at: 
       * References to WMO No.49-2 have been removed from the notes in the model.  I have also tried my best to align the text with those in Amendment 82 to ICAO Annex 3 as well as PANS-MET.  Please confirm whether the text in the schemas are correct (Whole team)
       * Issue [#351](https://github.com/wmo-im/iwxxm/issues/351#issuecomment-2961761900) (Whole team):
-         * Schemas have been updated, spacewx-A7-3.xml has been replaced and TAC-to-XML-Guidance.txt has been updated
+         * Schema spaceWxAdvisory.xsd have been updated, spacewx-A7-3.xml has been replaced and TAC-to-XML-Guidance.txt has been updated
          * spacewx-A7-4.xml also revealed that "longitude band W180-E180" cannot be represented with iwxxm:locationIndicator
       * Issue [#350](https://github.com/wmo-im/iwxxm/issues/350#issuecomment-2963587121) (Whole team):
          * Examples spacewx-A7-3.xml, spacewx-A7-4.xml and spacewx-A7-5.xml have been updated
       * Issue [#347](https://github.com/wmo-im/iwxxm/issues/347#issue-2929113369) (Whole team):
          * Schematron rule "MeteorologicalFeature.MeteorologicalFeature-2" has been updated
-      * Issue [#345](https://github.com/wmo-im/iwxxm/issues/345) - No action is proposed.
-      * Issue [#343](https://github.com/wmo-im/iwxxm/issues/343) (Whole team):
+      * Issue [#345](https://github.com/wmo-im/iwxxm/issues/345) - No action is proposed
+      * Issue [#343](https://github.com/wmo-im/iwxxm/issues/343#issuecomment-2965375120) (Whole team):
+         * A new code list using 1, 2, 3 and 4 the represent the threshold is made.  The notes in schema qvaci.xsd has been updated.  The CSV, TTL and RDF/XML files have also been changed
       * Issue [#342](https://github.com/wmo-im/iwxxm/issues/343) (Whole team):
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * The updated full repository is at: https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2
