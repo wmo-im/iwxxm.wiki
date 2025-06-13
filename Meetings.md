@@ -1,8 +1,8 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
 
 *   [2025-Jun-25](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2025-Jun-25): TT-AvData teleconference (Agenda)
-*   [2025-Jun-13](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2025-Jun-13): TT-AvData teleconference (Agenda)
 *   [2025-Jun-18](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Adhoc-Discussion-2025-Jun-18): TT-AvData adhoc teleconference with WG-MRAD and WG-MIE (Agenda)
+*   [2025-Jun-13](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2025-Jun-13): TT-AvData teleconference (Agenda)
 *   [2025-Jun-4](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2025-Jun-4): TT-AvData teleconference (Draft minutes for comments)
 *   [2025-May-14](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2025-May-14): TT-AvData teleconference (Minutes finalized)
 *   [2025-Jan-22](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2025-Jan-22): TT-AvData teleconference (Minutes finalized)
