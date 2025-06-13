@@ -52,11 +52,12 @@
 - Choy provided an overview of the changes worked on for the 2025-2 RC (see note in issues above)
 - Choy talked about the approach so far with iwxxm-codelists
 
+
 ## Actions
-1. Draft technical guidance on encoding with IWXXM (Sunny)
+- [ ] Draft technical guidance on encoding with IWXXM (Sunny)
    * Representing geodesic lines (Issue [#356](https://github.com/wmo-im/iwxxm/issues/356))
    * Use of gml:identifier in WxObjects (Issue [#346](https://github.com/wmo-im/iwxxm/issues/346))
-
+- [ ] @tt-avdata review FT2025-2 PRs [#357](https://github.com/wmo-im/iwxxm/pull/357) and [#30](https://github.com/wmo-im/iwxxm-modelling/pull/30)
 
 ## Next Meetings
 25 Jun 2025
