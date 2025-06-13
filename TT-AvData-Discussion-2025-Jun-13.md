@@ -21,6 +21,8 @@
          * Schema qvaci.xad has been modified.  Example qvaci-Example.xml has be revised.
       * Issue [#331](https://github.com/wmo-im/iwxxm/issues/343) (Whole team):
          * Schema WAFSSigWxFC.xsd has been modified with the new note.
+      * Issue [#29](https://github.com/wmo-im/iwxxm-modelling/issues/29) in iwxxm-modelling repository (Whole team):
+         * Schema VolcanicAshAdvisory.xsd has been modified.  Example va-advisory-A7-2.xml has been revised.
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * The updated full repository is at: https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2
       * Please check the content of the CSV files at https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2/CSV
