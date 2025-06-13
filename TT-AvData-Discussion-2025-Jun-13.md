@@ -12,7 +12,7 @@
          * spacewx-A7-4.xml also revealed that "longitude band W180-E180" cannot be represented with iwxxm:locationIndicator
       * Issue [#350](https://github.com/wmo-im/iwxxm/issues/350#issuecomment-2963587121) (Whole team):
          * Examples spacewx-A7-3.xml, spacewx-A7-4.xml and spacewx-A7-5.xml have been updated
-      * Issue [#347](https://github.com/wmo-im/iwxxm/issues/347#issue-2929113369) (Whole team):
+      * Issue [#347](https://github.com/wmo-im/iwxxm/issues/347#issue-2929113369) and Issue [#27](https://github.com/wmo-im/iwxxm-modelling/issues/27) in the iwxxm-modelling repository (Whole team):
          * Schematron rule "MeteorologicalFeature.MeteorologicalFeature-2" has been updated
       * Issue [#345](https://github.com/wmo-im/iwxxm/issues/345) - No action is proposed
       * Issue [#343](https://github.com/wmo-im/iwxxm/issues/343#issuecomment-2965375120) (Whole team):
