@@ -48,8 +48,8 @@
 1. Updates to the discussion on authorization of changes to abbreviated headings (See Issue [#353](https://github.com/wmo-im/iwxxm/issues/353)) (Anna)
 
 ## Notes
-(TBI)
-
+- Choy opened the meeting with a welcome to all
+- Choy provided an overview of the changes worked on for the 2025-2 RC
 
 ## Actions
 1. Draft technical guidance on encoding with IWXXM (Sunny)
