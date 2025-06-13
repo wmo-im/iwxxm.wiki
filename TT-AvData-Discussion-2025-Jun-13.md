@@ -29,7 +29,7 @@
          * Issue [#323](https://github.com/wmo-im/iwxxm/issues/323): Schematron rules expect validPeriod for Non-operational and cancel reports
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * A PR for the codelists [#20](https://github.com/wmo-im/iwxxm-codelists/pull/20)
-      * Please check the content of the CSV files at https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2/CSV
+      * Please check the content of the CSV files
          * Note that the columns of CSV files controlling the code list (those files ended with _container.csv) and those describing the entities within each code list (those files ended with _entity.csv) have been aligned separately.  Please confirm if the columns as well as the cell contents are adequate both for description (See Issue [#355](https://github.com/wmo-im/iwxxm/issues/355#issuecomment-2942984642)) (Whole team) and for updating the WMO Codes Registry (See Issue [#354](https://github.com/wmo-im/iwxxm/issues/354#issuecomment-2951497604)) (Anna)
          * Please confirm the TTL files generated can be used to update the WMO Codes Registry (Anna)
          * Please confirm the RDF files generated can be used with the schematron rules (Whole team)
