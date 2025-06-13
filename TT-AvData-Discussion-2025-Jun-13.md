@@ -9,7 +9,6 @@
       * References to WMO No.49-2 have been removed from the notes in the model.  I have also tried my best to align the text with those in Amendment 82 to ICAO Annex 3 as well as PANS-MET.  Please confirm whether the text in the schemas are correct (Whole team)
       * Issue [#351](https://github.com/wmo-im/iwxxm/issues/351#issuecomment-2961761900) (Whole team):
          * Schema spaceWxAdvisory.xsd have been updated, spacewx-A7-3.xml has been replaced and TAC-to-XML-Guidance.txt has been updated
-         * spacewx-A7-4.xml also revealed that "longitude band W180-E180" cannot be represented with iwxxm:locationIndicator
       * Issue [#350](https://github.com/wmo-im/iwxxm/issues/350#issuecomment-2963587121) (Whole team):
          * Examples spacewx-A7-3.xml, spacewx-A7-4.xml and spacewx-A7-5.xml have been updated
       * Issue [#347](https://github.com/wmo-im/iwxxm/issues/347#issue-2929113369) and Issue [#27](https://github.com/wmo-im/iwxxm-modelling/issues/27) in the iwxxm-modelling repository (Whole team):
@@ -24,7 +23,7 @@
       * Issue [#29](https://github.com/wmo-im/iwxxm-modelling/issues/29) in iwxxm-modelling repository (Whole team):
          * Schema VolcanicAshAdvisory.xsd has been modified.  Example va-advisory-A7-2.xml has been revised.
       * Yet to be resolved:
-         * Issue [#351](https://github.com/wmo-im/iwxxm/issues/351#issuecomment-2961761900) (Whole team): spacewx-A7-4.xml also revealed that "longitude band W180-E180" cannot be represented with iwxxm:locationIndicator
+         * Issue [#351](https://github.com/wmo-im/iwxxm/issues/351#issuecomment-2961761900): spacewx-A7-4.xml also revealed that "longitude band W180-E180" cannot be represented with iwxxm:locationIndicator
          * Issue [#340](https://github.com/wmo-im/iwxxm/issues/340)
          * Issue [#339](https://github.com/wmo-im/iwxxm/issues/339)
          * Issue [#323](https://github.com/wmo-im/iwxxm/issues/323)
