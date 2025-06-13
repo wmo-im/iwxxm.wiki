@@ -24,9 +24,9 @@
          * Schema VolcanicAshAdvisory.xsd has been modified.  Example va-advisory-A7-2.xml has been revised.
       * Yet to be resolved:
          * Issue [#351](https://github.com/wmo-im/iwxxm/issues/351#issuecomment-2961761900): spacewx-A7-4.xml also revealed that "longitude band W180-E180" cannot be represented with iwxxm:locationIndicator
-         * Issue [#340](https://github.com/wmo-im/iwxxm/issues/340)
-         * Issue [#339](https://github.com/wmo-im/iwxxm/issues/339)
-         * Issue [#323](https://github.com/wmo-im/iwxxm/issues/323)
+         * Issue [#340](https://github.com/wmo-im/iwxxm/issues/340): common.xsd doesn't pass validation
+         * Issue [#339](https://github.com/wmo-im/iwxxm/issues/339): sigmet-multi-location-VA.xml needs updating
+         * Issue [#323](https://github.com/wmo-im/iwxxm/issues/323): Schematron rules expect validPeriod for Non-operational and cancel reports
    * Review consolidation of wmo-im/iwxxm and wmo-im/iwxxm-codelists GitHub repositories (Choy and Anna)
       * The updated full repository is at: https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2
       * Please check the content of the CSV files at https://github.com/blchoy/iwxxm-codelists/tree/FT2025-2RC2/CSV
