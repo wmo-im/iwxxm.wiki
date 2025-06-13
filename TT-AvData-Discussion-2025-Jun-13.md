@@ -50,7 +50,7 @@
 ## Notes
 - Choy opened the meeting with a welcome to all
 - Choy provided an overview of the changes worked on for the 2025-2 RC
-
+  - SWx example: https://github.com/wmo-im/iwxxm/issues/351
 ## Actions
 1. Draft technical guidance on encoding with IWXXM (Sunny)
    * Representing geodesic lines (Issue [#356](https://github.com/wmo-im/iwxxm/issues/356))
