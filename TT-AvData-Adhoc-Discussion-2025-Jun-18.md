@@ -63,16 +63,18 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
    i) It is planned that the outcomes of these trials will be used to inform the development of HWIS related SARPs for consideration at METP/7, for inclusion in Annex 3 and the PANS-MET (Doc 10157), including a final set of common requirements. It is also envisioned that further atmospheric hazards could be later added to HWIS as determined by user needs.
 
-2. To confirm participation of TT-AvData prior to the approval of requirements in Annex 3 and PANS-MET.
+2. To understand the driving force for early availability of IWXXM schemas for AMOIS, AMFIS and HWIS.
 
-3. To be aware of the key components affecting evolution of IWXXM:
+3. To confirm participation of TT-AvData prior to the approval of relevant requirements in Annex 3 and PANS-MET.
+
+4. To be aware of the key components affecting evolution of IWXXM:
    1. Requirements: MET parameters (representation comprehensive or aviation specific), collection of parameters to form a message (producer push or user pull), degree of conformance to existing TAC (how to re-create 'the story' given by existing TAC), other administrative/management parameters (how producers and users should deal with the information like distribution/usage policy, and how to guarantee they conform) 
    2. Information services: Capability of the information services (filtering, consolidation, formatting (vector vs raster), trans-coding (XML vs JSON), etc.)
    3. Use cases: Anticipation of user (rendering in text/graphics, latency), capability of devices (choices of processing and outputs (types like vector vs raster, formats like XML vs JSON) from server-side)
 
-4. To discuss activities, associated teams and convenors involved.
+5. To discuss activities, associated teams and convenors involved.
 
-5. To confirm schema development and (release candidate) publication schedules.
+6. To confirm schema development and (release candidate) publication schedules.
 
 
 ## Notes
