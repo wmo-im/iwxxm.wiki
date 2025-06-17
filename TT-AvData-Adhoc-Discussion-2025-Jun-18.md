@@ -23,7 +23,7 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
    **Decision 4/1 - Endorsement of AMOIS Requirements**
 
-   That, the Meteorology Panel endorse the initial set of requirements for the new Aerodrome Meteorological Observational Information Service (AMOIS), including both mandatory and optional elements, as detailed in the Appendix 4-1E to this report.
+   That, the Meteorology Panel endorse the initial set of requirements for the new Aerodrome Meteorological Observational Information Service (AMOIS), including both mandatory and optional elements, as detailed in the [Appendix 4-1E](https://github.com/user-attachments/files/20778258/draft.report.METP.6.2025_Apprndix.4-1E_AMOIS.requirements.xlsx) to this report.
 
    ## AMFIS
 
@@ -39,11 +39,11 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
    **Decision 4/2 - Endorsement of AMFIS Requirements**
 
-   That, the Meteorology Panel endorse the initial set of requirements for the new Aerodrome Meteorological Forecast Information Service (AMFIS), including both mandatory and optional elements, as detailed in Appendices 4-1F and 4-1G to this report.
+   That, the Meteorology Panel endorse the initial set of requirements for the new Aerodrome Meteorological Forecast Information Service (AMFIS), including both mandatory and optional elements, as detailed in Appendices [4-1F](https://github.com/user-attachments/files/20778268/draft.report.METP.6.2025_Apprndix.4-1F_AMFIS.requirements.mandatory.xlsx) and [4-1G](https://github.com/user-attachments/files/20778282/draft.report.METP.6.2025_Apprndix.4-1G_AMFIS.requirements.optional.xlsx) to this report.
 
    ## HWIS
 
-   4.3.4 ... the Panel addressed the draft HWIS Implementation Plan... the document was intended to serve as a guidance for the next steps of HWIS development, namely, the deployment of trials and initial operating test implementations to verify the feasibility of the outlined concepts, as follows:
+   4.3.4 ... the Panel addressed the [draft HWIS Implementation Plan](https://github.com/user-attachments/files/20778313/draft.report.METP.6.2025_Appendix.4-2A_HWIS.Implementation.Plan.docx)... the document was intended to serve as a guidance for the next steps of HWIS development, namely, the deployment of trials and initial operating test implementations to verify the feasibility of the outlined concepts, as follows:
 
    a) The provision of globally consistent en-route hazardous weather information requires sophisticated and adaptive approaches. Rather than selecting centres which take over the responsibility for certain regions, phenomena, or roster-times, the experts in the HWIS work stream have proposed a de-centralised solution whereby each designated meteorological service provider may retain its role for the responsible sovereign air spaces and/or flight information regions (FIR), and may, additionally, extend its geographical coverage further via local or regional agreements.
 
@@ -63,15 +63,16 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
    i) It is planned that the outcomes of these trials will be used to inform the development of HWIS related SARPs for consideration at METP/7, for inclusion in Annex 3 and the PANS-MET (Doc 10157), including a final set of common requirements. It is also envisioned that further atmospheric hazards could be later added to HWIS as determined by user needs.
 
-
 2. To confirm participation of TT-AvData prior to the approval of requirements in Annex 3 and PANS-MET.
 
-3. Latest status of development affecting the evolution of IWXXM:
-   1. Requirements: 
+3. To be aware of the key components affecting evolution of IWXXM:
+   1. Requirements: MET parameters (representation comprehensive or aviation specific), collection of parameters to form a message (producer push or user pull), degree of conformance to existing TAC (how to re-create 'the story' given by existing TAC), other administrative/management parameters (how producers and users should deal with the information like distribution/usage policy, and how to guarantee they conform) 
+   2. Information services: Capability of the information services (filtering, consolidation, reformatting, trans-coding, etc.)
+   3. Use cases: Anticipation of user (rendering in text/graphics, latency), capability of devices (choices of processing and outputs (types like vector vs raster, formats like XML vs JSON) from server-side)
 
-   2. Information services:
+4. To discuss activities, associated teams and convenors involved.
 
-   3. Use cases:
+5. To confirm schema development and (release candidate) publication schedules.
 
 
 ## Notes
