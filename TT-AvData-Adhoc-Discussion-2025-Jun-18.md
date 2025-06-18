@@ -65,7 +65,7 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
 2. To understand the driving force for early availability of IWXXM schemas for AMOIS, AMFIS and HWIS.
 
-3. To confirm participation of TT-AvData prior to the approval of relevant requirements in Annex 3 and PANS-MET.
+3. To confirm participation of TT-AvData prior to the approval of relevant requirements in Annex 3 and PANS-MET (TT-AvData [Terms of Reference](https://community.wmo.int/en/governance/commission-membership/commission-observation-infrastructure-and-information-systems-infcom/standing-committee-information-management-and-technology-sc-imt/task-team-aviation-data-tt-avdata)).
 
 4. To be aware of the key components affecting evolution of IWXXM:
    1. Requirements: MET parameters (representation comprehensive or aviation specific), collection of parameters to form a message (producer push or user pull), degree of conformance to existing TAC (how to re-create 'the story' given by existing TAC), other administrative/management parameters (how producers and users should deal with the information like distribution/usage policy, and how to guarantee they conform) 
