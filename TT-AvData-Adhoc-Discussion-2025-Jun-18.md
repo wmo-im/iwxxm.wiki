@@ -7,7 +7,10 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
 1. METP/6 discussions, decisions and actions:
 
-   ## AMOIS
+    ## AMOIS
+
+   <details>
+   <summary>(Click to expand)</summary><p>
 
    4.2.8 The Panel noted that the following core principles had been followed in the development process for AMOIS:
 
@@ -24,8 +27,12 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
    **Decision 4/1 - Endorsement of AMOIS Requirements**
 
    That, the Meteorology Panel endorse the initial set of requirements for the new Aerodrome Meteorological Observational Information Service (AMOIS), including both mandatory and optional elements, as detailed in the [Appendix 4-1E](https://github.com/user-attachments/files/20778258/draft.report.METP.6.2025_Apprndix.4-1E_AMOIS.requirements.xlsx) to this report.
+   </details>
 
    ## AMFIS
+
+   <details>
+   <summary>(Click to expand)</summary><p>
 
    4.2.15 The Panel also noted that further optional elements for AMFIS had been identified, and that this set of optional requirements was refined based on the following principles:
 
@@ -40,8 +47,12 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
    **Decision 4/2 - Endorsement of AMFIS Requirements**
 
    That, the Meteorology Panel endorse the initial set of requirements for the new Aerodrome Meteorological Forecast Information Service (AMFIS), including both mandatory and optional elements, as detailed in Appendices [4-1F](https://github.com/user-attachments/files/20778268/draft.report.METP.6.2025_Apprndix.4-1F_AMFIS.requirements.mandatory.xlsx) and [4-1G](https://github.com/user-attachments/files/20778282/draft.report.METP.6.2025_Apprndix.4-1G_AMFIS.requirements.optional.xlsx) to this report.
+   </details>
 
    ## HWIS
+
+   <details>
+   <summary>(Click to expand)</summary><p>
 
    4.3.4 ... the Panel addressed the [draft HWIS Implementation Plan](https://github.com/user-attachments/files/20778313/draft.report.METP.6.2025_Appendix.4-2A_HWIS.Implementation.Plan.docx)... the document was intended to serve as a guidance for the next steps of HWIS development, namely, the deployment of trials and initial operating test implementations to verify the feasibility of the outlined concepts, as follows:
 
@@ -62,6 +73,7 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
    h) Substantial parts of the intended architecture, roles and procedures are recognised to be theoretical concepts and require validation by real-world test and trials. Therefore, the WS-HWIS proposed a comprehensive trial period to verify and validate the concepts provided. This trial phase is being supported by a dedicated ad-hoc group of the WG-MRAD’s WS-HWIS.
 
    i) It is planned that the outcomes of these trials will be used to inform the development of HWIS related SARPs for consideration at METP/7, for inclusion in Annex 3 and the PANS-MET (Doc 10157), including a final set of common requirements. It is also envisioned that further atmospheric hazards could be later added to HWIS as determined by user needs.
+   </details>
 
 2. To understand the driving force for early availability of IWXXM schemas for AMOIS, AMFIS and HWIS.
 
