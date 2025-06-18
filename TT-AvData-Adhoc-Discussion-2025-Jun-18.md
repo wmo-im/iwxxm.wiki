@@ -10,7 +10,7 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
     ## AMOIS
 
    <details>
-   <summary>(Click to expand)</summary><p>
+   <summary><i>(Click to expand)</i></summary><p>
 
    4.2.8 The Panel noted that the following core principles had been followed in the development process for AMOIS:
 
@@ -32,7 +32,7 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
    ## AMFIS
 
    <details>
-   <summary>(Click to expand)</summary><p>
+   <summary><i>(Click to expand)</i></summary><p>
 
    4.2.15 The Panel also noted that further optional elements for AMFIS had been identified, and that this set of optional requirements was refined based on the following principles:
 
@@ -52,7 +52,7 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
    ## HWIS
 
    <details>
-   <summary>(Click to expand)</summary><p>
+   <summary><i>(Click to expand)</i></summary><p>
 
    4.3.4 ... the Panel addressed the [draft HWIS Implementation Plan](https://github.com/user-attachments/files/20778313/draft.report.METP.6.2025_Appendix.4-2A_HWIS.Implementation.Plan.docx)... the document was intended to serve as a guidance for the next steps of HWIS development, namely, the deployment of trials and initial operating test implementations to verify the feasibility of the outlined concepts, as follows:
 
