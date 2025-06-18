@@ -76,6 +76,8 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
 6. To confirm schema development and (release candidate) publication schedules.
 
+7. AOB
+
 
 ## Notes
 (TBI)
