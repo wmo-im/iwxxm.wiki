@@ -27,7 +27,7 @@
       * For common/nil, a fork has been created in iwxxm/nil.  Since the schemas will not mandate the use of which nil we will need to add in the examples and TAC-to-XML-Guidance.txt which packages should use which nil
       * Since new packages should normally be an extension of MeteorologicalFeature, we will need change its references to code list from 49-2 to iwxxm
          * This will affect existing packages including WAFSSigWxFC and upcoming packages VONA and QVA and we will need to inform them of the intended changes
-      * Transition of WAFSSigWxFC could be more complicated since it is using bufr4/codeflag code lists.  Transition of them may be more complicated, as we normally do not keep the existing code list naming, like http://codes.wmo.int/bufr4/codeflag/0-20-008.  Existing code lists http://codes.wmo.int/49-2/SigConvectiveCloudType and http://codes.wmo.int/49-2/CloudAmountReportedAtAerodrome are examples of forks from BUFR code flag tables with completely different names
+      * Transition of WAFSSigWxFC could be more complicated since it is using bufr4/codeflag code lists.  Transition of them may be more complicated, as we normally do not keep the existing code list naming, like http://codes.wmo.int/bufr4/codeflag/0-20-008.  Existing code lists http://codes.wmo.int/49-2/SigConvectiveCloudType and http://codes.wmo.int/49-2/CloudAmountReportedAtAerodrome are examples of forks of BUFR code flag tables with completely different names
 
    3. Publication of revised code lists with no associated changes to IWXXM schemas
       * Registry and its entities are marked with applicable IWXXM versions
