@@ -6,7 +6,7 @@
    * Review on the updates in the second commit on IWXXM schemas
       * Made editorial changes as suggested ([by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157934430), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157935466), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157936609), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157958200), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2158067223), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157962519), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157963701) and [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157966361))
       * Package VAA:
-         * Changed element iwxxm:sourceElevation to iwxxm:sourceElevationMSL to indicate its vertical reference (Issue [#29](https://github.com/wmo-im/iwxxm-modelling/issues/29))
+         * Changed element iwxxm:sourceElevation to iwxxm:sourceElevationAMSL to indicate its vertical reference (Issue [#29](https://github.com/wmo-im/iwxxm-modelling/issues/29))
          * Made corresponding changes to va-advisory-A7-2.xml
       * Package VONA:
          * Replaced enumeration of Colour Code in VONA with codelist iwxxm/AviationColourCode derived from 49-2/AviationColourCode the latter of which has been deprecated with the removal of the Colour Code item in VAA
