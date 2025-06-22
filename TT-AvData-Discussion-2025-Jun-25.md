@@ -4,8 +4,17 @@
 ## Agenda
 1. IWXXM 2025-2:
    * Review on the updates in the second commit on IWXXM schemas
-
-   * Review on the updates in the second commit on code lists
+      * Made editorial changes as suggested ([by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157934430), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157935466), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157936609), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157958200), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2158067223), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157962519), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157963701) and [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157966361))
+      * Package VONA:
+         * Replaced enumeration of Colour Code in VONA with codelist iwxxm/AviationColourCode derived from 49-2/AviationColourCode the latter of which has been deprecated with the removal of the Colour Code item in VAA
+         * Made corresponding changes in vona-A7-1.xml
+      * Package MeteorologicalFeature:
+         * Changed the reference of codelist MeteorologicalPhenomenon from 49-2/MeteorologicalFeature to iwxxm/MeteorologicalFeature.
+         * Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
+      * General:
+         * Split schematron rule IWXXM.nilReasonCheck into two: IWXXM.nilReasonCheckLegacy checks nilReason in Legacy reports (METAR, SPECI, SIGMET, AIRMET, VAA, TCA and SWA) and IWXXM.nilReasonCheck checks the rest
+         * Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
+   * Review on the updates in the second and subsequent commits on code lists
       * Removed columns "publisher", "manager" and "owner" and rename column "modified" to "publishDate" in container CSV.  Modified makeIWXXMEntities.py to suppress inclusion of content in "publishDate" in TTL and RDF files ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155944370))
       * Changed http://www.wmo.int/pages/prog/www/WMOCodes/WMO306_vI1/VolumeI.1.html to https://library.wmo.int/idurl/4/35713 in 306_container.csv ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155978559))
       * Changed WMO No.49-2 to Annex 3 + PANS-MET and made relevant adjustments in 49-2_container.csv ([by Choy](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156441193))
@@ -14,7 +23,7 @@
       * Removed 49-2/VolcanicAshConcentrations and iwxxm/VolcanicAshConcentrations code lists as they are no longer required ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156011841))
       * Removed 49-2/observation-type and 49-2/observation-property code lists ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156044025) and [by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2148953766))
       * Changed column id to URI and reorder the columns ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#issuecomment-2974940938))
-      * Created iwxxm/nil and iwxxm/MeteorologicalFeatures code lists to prepare for transition from common and 49-2
+      * Created iwxxm/nil and iwxxm/MeteorologicalFeatures code lists to prepare for transition from common and 49-2, as well as iwxxm/AviationColourCode (derived from previous 49-2/AviationColourCode which has been deprecated due to its removal from VAA) to replace an enumeration in VOAN
       * Updated makeIWXXMEntities.py to suppress the generation of TTL files for common/nil and bufr/codeflag as they are not supposed to be under TT-AvData's purview, but their RDF files are still generated for use with iwxxm.sch
       * Created workflow build.yml to run makeIWXXMEntities.py after a PUSH to GitHub
 
