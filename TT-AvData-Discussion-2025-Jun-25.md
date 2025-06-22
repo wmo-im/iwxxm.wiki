@@ -12,8 +12,8 @@
          * Changed the reference of codelist MeteorologicalPhenomenon from 49-2/MeteorologicalFeature to iwxxm/MeteorologicalFeature.
          * Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
       * General:
-         * Split schematron rule IWXXM.nilReasonCheck into two: IWXXM.nilReasonCheckLegacy checks nilReason in Legacy reports (METAR, SPECI, SIGMET, AIRMET, VAA, TCA and SWA) and IWXXM.nilReasonCheck checks the rest
-         * Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
+         * Split schematron rule IWXXM.nilReasonCheck into two: IWXXM.nilReasonCheckLegacy checks nilReason in Legacy reports (METAR, SPECI, SIGMET, AIRMET, VAA, TCA and SWA) and IWXXM.nilReasonCheck checks the rest.  Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
+         * Copied documentation/manual from Branch MoC-FM205
    * Review on the updates in the second and subsequent commits on code lists
       * Removed columns "publisher", "manager" and "owner" and rename column "modified" to "publishDate" in container CSV.  Modified makeIWXXMEntities.py to suppress inclusion of content in "publishDate" in TTL and RDF files ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155944370))
       * Changed http://www.wmo.int/pages/prog/www/WMOCodes/WMO306_vI1/VolumeI.1.html to https://library.wmo.int/idurl/4/35713 in 306_container.csv ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155978559))
