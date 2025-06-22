@@ -13,6 +13,7 @@
          * Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
       * General:
          * Split schematron rule IWXXM.nilReasonCheck into two: IWXXM.nilReasonCheckLegacy checks nilReason in Legacy reports (METAR, SPECI, SIGMET, AIRMET, VAA, TCA and SWA) and IWXXM.nilReasonCheck checks the rest.  Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
+         * Fixed schematron rule TAF.TAF-2 which fires wrongly (Issue [#323](https://github.com/wmo-im/iwxxm/issues/323)).  Added version number to iwxxm.sch
          * Copied documentation/manual from Branch MoC-FM205 (PR [#349](https://github.com/wmo-im/iwxxm/pull/349))
    * Review on the updates in the second and subsequent commits on code lists
       * Removed columns "publisher", "manager" and "owner" and rename column "modified" to "publishDate" in container CSV.  Modified makeIWXXMEntities.py to suppress inclusion of content in "publishDate" in TTL and RDF files ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155944370))
