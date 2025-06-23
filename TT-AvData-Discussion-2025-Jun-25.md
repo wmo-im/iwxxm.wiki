@@ -10,12 +10,18 @@
       * Package VAA:
          * Changed element iwxxm:sourceElevation to iwxxm:sourceElevationAMSL to indicate its vertical reference (Issue [#29](https://github.com/wmo-im/iwxxm-modelling/issues/29))
          * Made corresponding changes to va-advisory-A7-2.xml
+      * Package WAFSSigWxFC (Needs to change version from 1.1.1RC2 to 1.2.0RC2):
+         * Allowing iwxxm:WAFSSignificantWeatherForecast to have extension
       * Package VONA:
          * Replaced enumeration of Colour Code in VONA with codelist iwxxm/AviationColourCode derived from 49-2/AviationColourCode the latter of which has been deprecated with the removal of the Colour Code item in VAA
          * Made corresponding changes to vona-A7-1.xml
+         * Allowing iwxxm:VolcanoObservatoryNoticeForAviation to have extension
+      * Package QVA:
+         * Allowing iwxxm:QuantitativeVolcanicAshConcentrationInformation to have extension
       * Package MeteorologicalFeature:
          * Changed the reference of codelist MeteorologicalPhenomenon from 49-2/MeteorologicalFeature to iwxxm/MeteorologicalFeature.
          * Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
+         * Allowing iwxxm:MeteorologicalFeature to have extensions
       * Packages measure.xsd and common.xsd (Not implemented.  Decision required):
          * Mark in Issue [#340](https://github.com/wmo-im/iwxxm/issues/340) suggested to include measure.xsd in common.xsd.  A more complete way is to move all 5 features in measure.xsd to common.xsd.  By doing so and deleting the empty measure.xsd we can have a simpler schema structure too.  Shall we proceed?
       * General:
