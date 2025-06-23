@@ -7,7 +7,7 @@
       * Comments in [PR](https://github.com/wmo-im/iwxxm/pull/357):
          * Made editorial changes as suggested ([by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157934430), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157935466), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157936609), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157958200), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2158067223), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157962519), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157963701) and [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157966361))
       * Package SIGMET:
-         * Corrected all latitudes and longitudes (the figures in the original TAC are in degrees and minutes) in sigmet-multi-location-VA.xml
+         * Corrected all latitudes and longitudes (the figures in the original TAC are in degrees and minutes) in sigmet-multi-location-VA.xml (Issue [#339](https://github.com/wmo-im/iwxxm/issues/339))
       * Package VAA:
          * Changed element iwxxm:sourceElevation to iwxxm:sourceElevationAMSL to indicate its vertical reference (Issue [#29](https://github.com/wmo-im/iwxxm-modelling/issues/29))
          * Made corresponding changes to va-advisory-A7-2.xml
