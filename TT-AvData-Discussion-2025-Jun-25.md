@@ -14,6 +14,8 @@
       * Package MeteorologicalFeature:
          * Changed the reference of codelist MeteorologicalPhenomenon from 49-2/MeteorologicalFeature to iwxxm/MeteorologicalFeature.
          * Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
+      * Packages measure.xsd and common.xsd (Not implemented.  Decision required):
+         * Mark in Issue [#340](https://github.com/wmo-im/iwxxm/issues/340) suggested to include measure.xsd in common.xsd.  A more complete way is to move all 5 features in measure.xsd to common.xsd.  By doing so and deleting the empty measure.xsd we can have a simpler schema structure too.  Shall we proceed?
       * General:
          * Split schematron rule IWXXM.nilReasonCheck into two: IWXXM.nilReasonCheckLegacy checks nilReason in Legacy reports (METAR, SPECI, SIGMET, AIRMET, VAA, TCA and SWA) and IWXXM.nilReasonCheck checks the rest.  Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
          * Fixed schematron rule TAF.TAF-2 which fires wrongly (Issue [#323](https://github.com/wmo-im/iwxxm/issues/323)).  Added version number to iwxxm.sch
