@@ -46,6 +46,7 @@
 2. Decisions to be made
 
    1. IWXXM
+      * Include measure.xsd in common.xsd?
 
    2. Code lists transition plan
       * Create new/fork existing code lists and put under http://codes.wmo.int/iwxxm for new packages
