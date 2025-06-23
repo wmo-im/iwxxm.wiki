@@ -48,7 +48,7 @@
       * What about in case there is a need of updating one or more code lists without the need of updating the schemas?  Do we need to refresh the IWXXM version?  In that case code lists will effectively be another column in the IWXXM compatibility table
 
    4. Are we going to submit information on Aviation Headings to be posted on the WMO Community website through FT2025-2 too?
-      * An Appendix to ICAO Doc.9766 is being prepared and on it there will be descriptions on the new WMO Headings.  It originally points to WMO No.386, but as there is no information on the new headings they will change it to the URL of this part of the WMO Community website.
+      * An Appendix to ICAO Doc.9766 is being prepared and on it there will be descriptions on the new WMO Headings.  It originally points to WMO No.386, but as there is no information on the new headings they will change it to the URL of this part of the WMO Community website.  This appendix is supposed to be published by Nov 2025.
       * Shall we put an "under construction" web page before we have approval to post Aviation Headings there?
 
 
