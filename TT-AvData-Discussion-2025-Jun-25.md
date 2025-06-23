@@ -4,7 +4,8 @@
 ## Agenda
 1. IWXXM 2025-2:
    * Review on the updates in the second commit on IWXXM schemas
-      * Made editorial changes as suggested ([by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157934430), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157935466), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157936609), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157958200), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2158067223), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157962519), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157963701) and [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157966361))
+      * Comments in [PR](https://github.com/wmo-im/iwxxm/pull/357):
+         * Made editorial changes as suggested ([by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157934430), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157935466), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157936609), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157958200), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2158067223), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157962519), [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157963701) and [by Anna](https://github.com/wmo-im/iwxxm/pull/357#discussion_r2157966361))
       * Package SIGMET:
          * Corrected all latitudes and longitudes (the figures in the original TAC are in degrees and minutes) in sigmet-multi-location-VA.xml
       * Package VAA:
@@ -29,14 +30,15 @@
          * Fixed schematron rule TAF.TAF-2 which fires wrongly (Issue [#323](https://github.com/wmo-im/iwxxm/issues/323)).  Added version number to iwxxm.sch
          * Copied documentation/manual from Branch MoC-FM205 (PR [#349](https://github.com/wmo-im/iwxxm/pull/349))
    * Review on the updates in the second and subsequent commits on code lists
-      * Removed columns "publisher", "manager" and "owner" and rename column "modified" to "publishDate" in container CSV.  Modified makeIWXXMEntities.py to suppress inclusion of content in "publishDate" in TTL and RDF files ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155944370))
-      * Changed http://www.wmo.int/pages/prog/www/WMOCodes/WMO306_vI1/VolumeI.1.html to https://library.wmo.int/idurl/4/35713 in 306_container.csv ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155978559))
-      * Changed WMO No.49-2 to Annex 3 + PANS-MET and made relevant adjustments in 49-2_container.csv ([by Choy](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156441193))
-      * Emptied cells in column "related" if it is the same as those in column "URI" in entity CSV ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156001612))
-      * Changed 30\u00B0N to 30 degrees N ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156004825))
-      * Removed 49-2/VolcanicAshConcentrations and iwxxm/VolcanicAshConcentrations code lists as they are no longer required ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156011841))
-      * Removed 49-2/observation-type and 49-2/observation-property code lists ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156044025) and [by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2148953766))
-      * Changed column id to URI and reorder the columns ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#issuecomment-2974940938))
+      * Comments in [PR}(https://github.com/wmo-im/iwxxm-codelists/pull/20):
+         * Removed columns "publisher", "manager" and "owner" and rename column "modified" to "publishDate" in container CSV.  Modified makeIWXXMEntities.py to suppress inclusion of content in "publishDate" in TTL and RDF files ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155944370))
+         * Changed http://www.wmo.int/pages/prog/www/WMOCodes/WMO306_vI1/VolumeI.1.html to https://library.wmo.int/idurl/4/35713 in 306_container.csv ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2155978559))
+         * Changed WMO No.49-2 to Annex 3 + PANS-MET and made relevant adjustments in 49-2_container.csv ([by Choy](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156441193))
+         * Emptied cells in column "related" if it is the same as those in column "URI" in entity CSV ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156001612))
+         * Changed 30\u00B0N to 30 degrees N ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156004825))
+         * Removed 49-2/VolcanicAshConcentrations and iwxxm/VolcanicAshConcentrations code lists as they are no longer required ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156011841))
+         * Removed 49-2/observation-type and 49-2/observation-property code lists ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2156044025) and [by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#discussion_r2148953766))
+         * Changed column id to URI and reorder the columns ([by Anna](https://github.com/wmo-im/iwxxm-codelists/pull/20#issuecomment-2974940938))
       * Created iwxxm/nil and iwxxm/MeteorologicalFeatures code lists to prepare for transition from common and 49-2, as well as iwxxm/AviationColourCode (derived from previous 49-2/AviationColourCode which has been deprecated due to its removal from VAA) to replace an enumeration in VOAN
       * Updated makeIWXXMEntities.py to suppress the generation of TTL files for common/nil and bufr/codeflag as they are not supposed to be under TT-AvData's purview, but their RDF files are still generated for use with iwxxm.sch
       * Created workflow build.yml to run makeIWXXMEntities.py after a PUSH to GitHub
