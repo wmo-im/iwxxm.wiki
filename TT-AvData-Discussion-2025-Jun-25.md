@@ -11,6 +11,7 @@
       * Package VAA:
          * Changed element iwxxm:sourceElevation to iwxxm:sourceElevationAMSL to indicate its vertical reference (Issue [#29](https://github.com/wmo-im/iwxxm-modelling/issues/29))
          * Made corresponding changes to va-advisory-A7-2.xml
+         * (Not implemented.  Decision required) iwxxm:volcano which uses metce:EruptingVolcano is having an element which is not nillable (but is required to be nil under certain situations) (see Issue [#344](https://github.com/wmo-im/iwxxm/issues/344#issuecomment-2998737215)).  Two possible solutions: Update METCE or create elements in VAA schema to replace metce:EruptingVolcano.  What would be our preference?
       * Package WAFSSigWxFC (Needs to change version from 1.1.1RC2 to 1.2.0RC2):
          * Allowing iwxxm:WAFSSignificantWeatherForecast to have extension
       * Package VONA:
@@ -23,8 +24,8 @@
          * Changed the reference of codelist MeteorologicalPhenomenon from 49-2/MeteorologicalFeature to iwxxm/MeteorologicalFeature.
          * Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
          * Allowing iwxxm:MeteorologicalFeature to have extensions
-      * Packages measure.xsd and common.xsd (Not implemented.  Decision required):
-         * Mark in Issue [#340](https://github.com/wmo-im/iwxxm/issues/340) suggested to include measure.xsd in common.xsd.  A more complete way is to move all 5 features in measure.xsd to common.xsd.  By doing so and deleting the empty measure.xsd we can have a simpler schema structure too.  Shall we proceed?
+      * Packages measure and common:
+         * (Not implemented.  Decision required) Mark in Issue [#340](https://github.com/wmo-im/iwxxm/issues/340) suggested to include measure.xsd in common.xsd.  A more complete way is to move all 5 features in measure.xsd to common.xsd.  By doing so and deleting the empty measure.xsd we can have a simpler schema structure too.  Shall we proceed?
       * General:
          * Split schematron rule IWXXM.nilReasonCheck into two: IWXXM.nilReasonCheckLegacy checks nilReason in Legacy reports (METAR, SPECI, SIGMET, AIRMET, VAA, TCA and SWA) and IWXXM.nilReasonCheck checks the rest.  Made corresponding changes in WAFS-Example.xml, qvaci-Example.xml and vona-A7-1.xml
          * Fixed schematron rule TAF.TAF-2 which fires wrongly (Issue [#323](https://github.com/wmo-im/iwxxm/issues/323)).  Added version number 1.0.0RC2 to iwxxm.sch
@@ -47,6 +48,7 @@
 
    1. IWXXM
       * Include measure.xsd in common.xsd?
+      * Make metce:EruptingVolcano/metce:eruptionDate nillable or replace it by new elements in VAA?
 
    2. Code lists transition plan
       * Create new/fork existing code lists and put under http://codes.wmo.int/iwxxm for new packages
