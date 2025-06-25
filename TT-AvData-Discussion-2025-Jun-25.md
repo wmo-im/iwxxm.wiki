@@ -72,6 +72,8 @@
 ## Notes
 - Choy welcomed the team
 - Choy talked about the recent changes on the schemas and examples
+  - the team discussed issue https://github.com/wmo-im/iwxxm/issues/344 (see note in issue)
+  - Choy explained that unchanged packages will not be updated to have new iwxxm codelists, the introduction of iwxxm codelists will be applied to the newer packages that are not in production yet
 
 ## Actions
 (TBI)
