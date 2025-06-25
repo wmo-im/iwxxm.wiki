@@ -75,7 +75,7 @@
   - the team discussed issue https://github.com/wmo-im/iwxxm/issues/344 (see note in issue)
   - Choy explained that unchanged packages will not be updated to have new iwxxm codelists, the introduction of iwxxm codelists will be applied to the newer packages that are not in production yet
 - the team decided to remove measures.xsd see notes in https://github.com/wmo-im/iwxxm/issues/340
-- the team continued to discuss the plan for moving codes into the iwxxm registry
+- the team continued to discuss the plan for moving codes into the iwxxm registry and how to introduce versioning to the iwxxm codelists
  
 
 ## Actions
