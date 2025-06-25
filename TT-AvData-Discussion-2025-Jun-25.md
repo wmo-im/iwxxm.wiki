@@ -76,7 +76,8 @@
   - Choy explained that unchanged packages will not be updated to have new iwxxm codelists, the introduction of iwxxm codelists will be applied to the newer packages that are not in production yet
 - the team decided to remove measures.xsd see notes in https://github.com/wmo-im/iwxxm/issues/340
 - the team continued to discuss the plan for moving codes into the iwxxm registry and how to introduce versioning to the iwxxm codelists
- 
+  - Choy also added a version to the schematron; should these versions be listed in the compatibility table? 
+- the team discussed the new web page for ICAO AHLs
 
 ## Actions
 (TBI)
