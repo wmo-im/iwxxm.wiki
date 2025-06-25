@@ -84,9 +84,9 @@
 ## Invitees / Attendance
 Name | Country/Affiliation | Attendance
 -- | -- | --
-Boon-leung CHOY (Chair) | Hong Kong, China |
+Boon-leung CHOY (Chair) | Hong Kong, China |X
 Wilberforce KIKWASI (Member) | Tanzania |  
-Jan KOROSI (Member) | HMEI/IBL | 
+Jan KOROSI (Member) | HMEI/IBL | X
 Mark OBERFIELD (Member) | USA |  (Retired)
 Raquel SALAZAR (Member) | Costa Rica |  
 Boonchai TEPYOSE (Member) | Thailand |  
@@ -94,7 +94,7 @@ Dirk ZINKHAN (Member) | Germany |  
 Albert MOLOTO (Member) | South Africa |  
 Shan CAO (Member) | China |
 Sunny CHAN (Guest) | Hong Kong, China |
-Paul HERSHBERG (Guest) | USA |  
-Anna MILAN (Secretariat) | WMO | 
-Martin Michalek (Guest) | HMEI/IBL |
+Paul HERSHBERG (Guest) | USA |  X
+Anna MILAN (Secretariat) | WMO | X
+Martin Michalek (Guest) | HMEI/IBL |X
 Boris BURGER (Guest)  | HMEI/IBL | 
