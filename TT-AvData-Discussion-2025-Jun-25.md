@@ -80,7 +80,7 @@
 - the team discussed the new web page for ICAO AHLs
 
 ## Actions
-- [@TT-AvData](https://github.com/orgs/wmo-im/teams/tt-avdata) review [2025-2RC2](https://github.com/wmo-im/iwxxm/pull/357)
+- [@TT-AvData](https://github.com/orgs/wmo-im/teams/tt-avdata) review [2025-2RC2](https://github.com/wmo-im/iwxxm/pull/357) by July 10
 
 ## Next Meetings
 (TBI)
