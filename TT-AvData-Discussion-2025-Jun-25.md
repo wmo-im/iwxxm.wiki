@@ -70,8 +70,8 @@
 
 
 ## Notes
-(TBI)
-
+- Choy welcomed the team
+- Choy talked about the recent changes on the schemas and examples
 
 ## Actions
 (TBI)
