@@ -77,7 +77,8 @@
 - the team decided to remove measures.xsd see notes in https://github.com/wmo-im/iwxxm/issues/340
 - the team continued to discuss the plan for moving codes into the iwxxm registry and how to introduce versioning to the iwxxm codelists
   - Choy also added a version to the schematron; should these versions be listed in the compatibility table? 
-- the team discussed the new web page for ICAO AHLs
+- the team discussed the new web page for ICAO AHLs and decided to post it in the WIS activity area
+- the team discussed the plan for finalizing the proposal for fast-track- Choy will send out an email to the team next week, inviting the team to review by July 10 with the goal to circulate this proposal by end of July. 
 
 ## Actions
 - [@TT-AvData](https://github.com/orgs/wmo-im/teams/tt-avdata) review [2025-2RC2](https://github.com/wmo-im/iwxxm/pull/357) by July 10
