@@ -1,10 +1,13 @@
 __NOTOC__
 The intention of this page is to record consolidated plans and activities with regard to development of IWXXM.  Readers should note that items on this page may change from time to time.  Furthermore, items and milestones indicated do not imply commitments by the development team.  Always refer to the release notes for detailed and more accurate description of features of individual version of IWXXM.
 
-=== IWXXM 2025-1 ===
+=== IWXXM 2025-2 ===
 (To be published in Nov 2025)
 
-=== IWXXM 2025-1RC1 ===
+=== IWXXM 2025-2RC2 ===
+(To be published in Jul 2025)
+
+=== IWXXM 2025-2RC1 ===
 (Published in Mar 2024)
 
 Package METAR/SPECI (Version 3.2.0RC1)
