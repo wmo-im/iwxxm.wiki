@@ -92,11 +92,11 @@ This is a discussion on the anticipated contribution of TT-AvData to the develop
 
 
 ## Notes
-(TBI)
+* An initial consensus is that initial development of IWXXM schemas for AMOIS and AMFIS will commence in the latter part of Q3 2025 targeting a first publication of the schemas by Q1 2026.
 
 
 ## Actions
-(TBI)
+Choy to start inviting experts to participate in the development activities.
 
 
 ## Next Meeting
