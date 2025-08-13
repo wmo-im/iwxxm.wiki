@@ -106,9 +106,9 @@ Not expected but will be held again as necessary.
 ## Invitees / Attendance
 Name | Group | Attendance
 -- | -- | --
-Rosalind Lapsley | WG-MRAD |
-Tim Hailes | WG-MIE |
-Becky Kotten | WG-MIE |
-Dirk Zinkhan | TT-AvData |
-Anna Milan | WMO Secretariat |
-Boon-leung Choy | TT-AvData |
+Rosalind Lapsley | WG-MRAD | X
+Tim Hailes | WG-MIE | X
+Becky Kotten | WG-MIE | X
+Dirk Zinkhan | TT-AvData | X
+Anna Milan | WMO Secretariat | X
+Boon-leung Choy | TT-AvData | X
