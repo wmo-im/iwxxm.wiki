@@ -14,7 +14,7 @@
 1. Preparation for development of IWXXM to support AMOIS, AMFIS and HWIS (Dirk and Choy)
 
 
-## Notes (Draft)
+## Notes
 - Choy opened the meeting with greetings to all
 - Choy described the work done so far on the 
    - consolidation of the iwxxm codelists - see [issue 355](https://github.com/wmo-im/iwxxm/issues/355)
