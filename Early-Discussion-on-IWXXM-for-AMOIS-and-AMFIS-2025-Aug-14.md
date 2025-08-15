@@ -71,6 +71,6 @@ Dirk ZINKHAN | Germany | X
 Joonas Eklund | Finland | X
 Tom Helms | United States | X
 Amanda Hoprich | United States | X
-Maluta Tshifaro | South Africa | X
+Maluta Tshifaro | South Africa | 
 Shan CAO | China | X
 Sunny CHAN | Hong Kong, China | X
