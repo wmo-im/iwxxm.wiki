@@ -6,8 +6,9 @@ This is a kickoff discussion on how to proceed with the development of IWXXM sch
 
 
 ## Notes
-1. Choy presented some initial thoughts as well as inputs and advises anticipated from other experts (see [slides](https://github.com/user-attachments/files/21782670/Early.discussion.on.IWXXM.for.AMOIS.and.AMFIS.pdf)).
-2. Salient points discussed:
+1. The planned schedule to have the first IWXXM schemas published by Q1 2026 for testing is good enough.
+2. Choy presented some initial thoughts as well as inputs and advises anticipated from other experts (see [slides](https://github.com/user-attachments/files/21782670/Early.discussion.on.IWXXM.for.AMOIS.and.AMFIS.pdf)).
+3. Salient points discussed:
    * iwxxm:MeteorologicalFeature (WxObject) is the container of a single meteorological phenomenon which is expected to be the smallest transportable entity in IWXXM format.  To allow it to be used standalone it comes with descriptors like issuing organization, time, etc.
    * In developing AMOIS and AMOFS we need to develop property descriptors for each phenomenon, and check if the current predefined geometric descriptions are enough.
    * Property descriptors should cover (i) representation of the phenomenon, (ii) (as necessary) metric (e.g. unit of measure), (iii) (as necessary) procedure in arriving at the represented data (e.g. for observations the averaging period), (iv) (as necessary) probabilistic information, (v) (as necessary) spatial/temporal variations (e.g. timeseries), etc.
