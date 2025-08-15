@@ -6,7 +6,7 @@ This is a kickoff discussion on how to proceed with the development of IWXXM sch
 
 
 ## Notes
-1. Choy presented some initial thoughts as well as inputs and advises anticipated from other experts (see [slides](https://github.com/user-attachments/files/21782670/Early.discussion.on.IWXXM.for.AMOIS.and.AMFIS.pd)).
+1. Choy presented some initial thoughts as well as inputs and advises anticipated from other experts (see [slides](https://github.com/user-attachments/files/21782670/Early.discussion.on.IWXXM.for.AMOIS.and.AMFIS.pdf)).
 2. Salient points discussed:
    * iwxxm:MeteorologicalFeature (WxObject) is the container of a single meteorological phenomenon which is expected to be the smallest transportable entity in IWXXM format.  To allow it to be used standalone it comes with descriptors like issuing organization, time, etc.
    * In developing AMOIS and AMOFS we need to develop property descriptors for each phenomenon, and check if the current predefined geometric descriptions are enough.
