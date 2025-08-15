@@ -69,6 +69,7 @@ Tim Hailes | Australia | X
 Rosalind Lapsley | EUROCONTROL | X
 Dirk ZINKHAN | Germany | X
 Joonas Eklund | Finland | X
+Rebecca Kotten | United States | X
 Tom Helms | United States | X
 Amanda Hoprich | United States | X
 Maluta Tshifaro | South Africa | 
