@@ -2,8 +2,8 @@
 2026-Jan-1x, 12:00-13:30 UTC, Microsoft Teams
 
 ## Agenda
-1. FT2025-2 follow up
-   * [Comment received](https://github.com/user-attachments/files/23372174/Comment_IWXXM_2025-2.pdf) ([Attachment](https://github.com/user-attachments/files/23372133/IWXXM_Amendment_Proposal_JafarOmidiGargari_v2.pdf))
+1. Follow up items
+   * FT2025-2: [Comment received](https://github.com/user-attachments/files/23372174/Comment_IWXXM_2025-2.pdf) ([Attachment](https://github.com/user-attachments/files/23372133/IWXXM_Amendment_Proposal_JafarOmidiGargari_v2.pdf))
    * Development of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
 2. Outcome of ICAO WG-MIE/13
    * Creation of namespaces for individual package
