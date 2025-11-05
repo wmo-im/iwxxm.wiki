@@ -4,7 +4,7 @@
 ## Agenda
 1. Follow up of comments received in FT2025-2
 2. Outcome of ICAO WG-MIE/13
-   * Creation of namespaces for individual packages
+   * Creation of namespaces for individual package
 3. Development of IWXXM packages for AMOIS and AMFIS
 4. Preparation for the next release of IWXXM
 
