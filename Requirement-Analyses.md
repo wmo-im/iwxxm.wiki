@@ -6,6 +6,6 @@ Readers are reminded that the requests indicated on this page may be incomplete 
 
 * [Annex 3 Am79](https://github.com/wmo-im/iwxxm/wiki/RA-2019_01) (First created on 20 May 2019)
 * [SWxA](https://github.com/wmo-im/iwxxm/wiki/RA-2020_01) (First created on 20 Apr 2020)
-* Annex 3 Am81
+* Annex 3 Am82 (Previously planned for publication in Am81)
    * [Proposals approved by ICAO METP](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01) (First created on 21 Jul 2021)
    * [Proposals authorized by ICAO Commission for comments](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01-rev1) (First created on 19 Feb 2023)
