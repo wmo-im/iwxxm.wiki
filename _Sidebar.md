@@ -13,5 +13,6 @@
     *   [Validation Workflow](https://github.com/wmo-im/iwxxm/wiki/Validation-Workflow)
     *   [Release Communication Plan](https://github.com/wmo-im/iwxxm/wiki/IWXXM-Release-Communication-Plan)
 *   Guidance:
-    *   [AHLs for aviation data over ICAO AFS](https://community.wmo.int/en/activity-areas/wis/iwxxm/ahl-icao-data)
     *   [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
+*   Reference:
+    *   [AHLs for aviation data over ICAO AFS](https://community.wmo.int/en/activity-areas/wis/iwxxm/ahl-icao-data)
