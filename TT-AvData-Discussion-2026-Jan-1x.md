@@ -6,6 +6,7 @@
 2. Outcome of ICAO WG-MIE/13
    * Creation of namespaces for individual packages
 3. Development of IWXXM packages for AMOIS and AMFIS
+4. Preparation for the next release of IWXXM
 
 ## Notes
 (TBI)
