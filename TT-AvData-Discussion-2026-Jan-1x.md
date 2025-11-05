@@ -3,6 +3,7 @@
 
 ## Agenda
 1. Follow up of comments received in FT2025-2
+   * [Comment received](https://github.com/user-attachments/files/23372174/Comment_IWXXM_2025-2.pdf) ([Attachment](https://github.com/user-attachments/files/23372133/IWXXM_Amendment_Proposal_JafarOmidiGargari_v2.pdf))
 2. Outcome of ICAO WG-MIE/13
    * Creation of namespaces for individual package
 3. Development of IWXXM packages for AMOIS and AMFIS
