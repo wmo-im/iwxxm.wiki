@@ -14,5 +14,5 @@
     *   [Release Communication Plan](https://github.com/wmo-im/iwxxm/wiki/IWXXM-Release-Communication-Plan)
 *   Guidance:
     *   [Geospatial objects in IWXXM](https://github.com/wmo-im/iwxxm/wiki/Geospatial-objects-in-IWXXM)
-*   Reference:
+*   Related:
     *   [AHLs for aviation data over ICAO AFS](https://community.wmo.int/en/activity-areas/wis/iwxxm/ahl-icao-data)
