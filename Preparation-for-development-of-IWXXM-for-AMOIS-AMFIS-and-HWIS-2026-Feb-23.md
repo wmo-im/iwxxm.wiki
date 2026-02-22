@@ -15,8 +15,8 @@
          * Do we need a set of such attributes which could be applied beyond IWXXM (c.f. [NetCDF Climate and Forecast (CF) Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html))?  Note that such vocabularies in IWXXM is being controlled by WMO.
 2. Development of IWXXM packages for AMOIS and AMFIS (as well as HWIS)
    * Preparation for releasing a trial version of IWXXM
-      * Individual namespaces for the packages
-      * External packages to be imported (or assimilated)
+      * Individual namespaces for the packages (e.g. http://icao.int/iwxxm/amois/1.0)
+      * External packages to be imported or assimilated
 
 ## Notes
 (TBI)
