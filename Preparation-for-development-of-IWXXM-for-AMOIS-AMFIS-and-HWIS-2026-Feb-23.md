@@ -46,12 +46,17 @@
          </iwxxm:AMOIS_AMFIS_Geometry>
       </iwxxm:phenomenonGeometry>
       <iwxxm:phenomenonProperty>
-         ... Descriptions on sensor measurements
-         <iwxxm:sensorLocation>
-            ... Descriptions on sensor location
-         </iwxxm:sensorLocation>
+         <iwxxm:primary>
+            ... Descriptions on sensor measurements
+            <iwxxm:sensorLocation>
+               ... Descriptions on sensor location
+            </iwxxm:sensorLocation>
+         </iwxxm:primary>
+         <iwxxm:secondary>
+            ... Additional phenomenonProperty for other supplementary sensors in a multiple sensor report
+         </iwxxm:secondary>
+         ...
       </iwxxm:phenomenonProperty>
-      ... Additional phenomenonProperty for other supplementary sensors in a multiple sensor report
    </iwxxm:MeteorologicalFeature ...>
 ```
 
