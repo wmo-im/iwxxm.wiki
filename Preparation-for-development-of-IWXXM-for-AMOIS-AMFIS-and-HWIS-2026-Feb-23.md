@@ -16,6 +16,10 @@
 2. Development of IWXXM packages for AMOIS and AMFIS (as well as HWIS)
 3. Preparation for the next release of IWXXM
    * Creation of namespaces for individual package
+      * An opportunity to have standalone packages for AMOIS, AMFIS and HWIS (as well as other message types)
+      * Initial thoughts:
+         * Namespace for IWXXM releases: http://icao.int/iwxxm/[Release ID].  For example: http://icao.int/iwxxm/2025-2
+         * Namespace for IWXXM packages: http://icao.int/iwxxm/[Abbreviated name of package]/[Version number].  For example: http://icao.int/iwxxm/amois/1.0.0
    * Creation of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
 
 ## Notes
