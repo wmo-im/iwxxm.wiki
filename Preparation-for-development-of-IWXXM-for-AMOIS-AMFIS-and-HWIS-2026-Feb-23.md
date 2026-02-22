@@ -15,7 +15,10 @@
    * Final version of the AMOIS and AMFIS requirements spreadsheets, as agreed during MRAD/5:
       * AMOIS [Mandatory](https://github.com/user-attachments/files/25468420/AMOIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468421/AMOIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements
       * AMFIS [Mandatory](https://github.com/user-attachments/files/25468422/AMFIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468423/AMFIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements
-   * As mentioned in Study Note [MIE13 SN103 - New IWXXM Design: WXXM Schema for AMOIS and AMFIS](https://github.com/user-attachments/files/25468480/MIE13-SN103_New.IWXXM.Design.Rev1.pdf), a refactoring of the requirements is required to reveal the anticipated description of the properties of a phenomenon (e.g. how to bring out the idea that a site observation is representative of an extended area/volume, essential properties to be included in an observation/forecast and necessity to put certain phenomena in a collection to form collated information).
+   * As mentioned in Study Note [MIE13 SN103 - New IWXXM Design: WXXM Schema for AMOIS and AMFIS](https://github.com/user-attachments/files/25468480/MIE13-SN103_New.IWXXM.Design.Rev1.pdf), a refactoring of the requirements is required to reveal the anticipated description of the properties of a phenomenon.  For example:
+      * How to bring out the idea that a site observation is representative of an extended area/volume
+      * Essential properties to be included in an observation/forecast
+      * Necessity to put certain phenomena in a collection to form collated information
    * Preparation for releasing a trial version of IWXXM
       * Individual namespaces and abreviations for the packages and location of schemas (e.g. http://icao.int/iwxxm/amois/1.0, amois and http://schemas.wmo.int/iwxxm/amois/1.0.0/amois.xsd)
       * External packages to be imported or assimilated
