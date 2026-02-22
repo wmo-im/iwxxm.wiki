@@ -7,7 +7,7 @@
    * Outcome of WG-MRAD/13
    * Discussions in MET3SG TT on Service Architecture
       * **MET3SG/8-1 - IWXXM Version Change Process for European Stakeholders:**
-         * Mentioned *WMO change control process and guidance from ICAO*.
+         * Mentioned *investigate options and process... taking into account the existing WMO change control process and guidance from ICAO*.
          * Choy's response would be *unless it is a bug fix, the change control process should start from ICAO's preparation of respective requirements to be included in amendments to Annex 3 and PANS-MET* as these are the main triggers to changes in IWXXM.  Compared with the change control procedures in AIXM and FIXM CCBs the early disclosure of such requirements and changes to IWXXM would be the key factors.
       * **AMQP subscription and OGC-EDR request/reply functionalities:**
          * Need to integrate IWXXM metadata supporting information exchange/transaction (e.g. iwxxm:permissibleUsage (describing message status), iwxxm:boundingPeriod and iwxxm:boundingVolume (describing temporal and spatial extent of content), may be also attributes describing policies on use and distribution too?) with MQ and API operations?
@@ -29,7 +29,7 @@
 (TBI)
 
 ## Next Meetings
-(TBI)
+N/A
 
 
 ## Invitees / Attendance
