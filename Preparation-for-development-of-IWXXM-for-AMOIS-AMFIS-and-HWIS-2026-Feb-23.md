@@ -16,6 +16,7 @@
 2. Development of IWXXM packages for AMOIS and AMFIS (as well as HWIS)
    * Preparation for releasing a trial version of IWXXM
       * Individual namespaces for the packages
+      * External packages to be imported (or assimilated)
 
 ## Notes
 (TBI)
