@@ -6,8 +6,13 @@
    * Outcome of WG-MIE/13
    * Outcome of WG-MRAD/13
    * Discussions in MET3SG TT on Service Architecture
-      * **MET3SG/8-1 - IWXXM Version Change Process for European Stakeholders:** Mentioned *WMO change control process and guidance from ICAO*.  TT-AvData's response would be *unless it is a bug fix, the change control process should start from ICAO's preparation of respective requirements to be included in amendments to Annex 3 and PANS-MET* as these are the main triggers to changes in IWXXM.  Compared with the change control procedures in AIXM and FIXM CCBs the early disclosure of such requirements and changes to IWXXM would be the key factors.
-      * **AMQP subscription and OGC-EDR request/reply functionalities** - Need to integrate IWXXM metadata supporting information exchange/transaction (e.g. iwxxm:permissibleUsage (describing message status), iwxxm:boundingPeriod and iwxxm:boundingVolume (describing temporal and spatial extent of content), may be also attributes describing policies on use and distribution too?) with MQ and API operations?  Do we need a set of such attributes which could be applied beyond IWXXM (c.f. [NetCDF Climate and Forecast (CF) Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html))?
+      * **MET3SG/8-1 - IWXXM Version Change Process for European Stakeholders:**
+         * Mentioned *WMO change control process and guidance from ICAO*.
+         * Choy's response would be *unless it is a bug fix, the change control process should start from ICAO's preparation of respective requirements to be included in amendments to Annex 3 and PANS-MET* as these are the main triggers to changes in IWXXM.  Compared with the change control procedures in AIXM and FIXM CCBs the early disclosure of such requirements and changes to IWXXM would be the key factors.
+      * **AMQP subscription and OGC-EDR request/reply functionalities:**
+         * Need to integrate IWXXM metadata supporting information exchange/transaction (e.g. iwxxm:permissibleUsage (describing message status), iwxxm:boundingPeriod and iwxxm:boundingVolume (describing temporal and spatial extent of content), may be also attributes describing policies on use and distribution too?) with MQ and API operations?
+         * If so shall we need to document the above in the *Guidance to IWXXM implementation* to facilitate developers to implement their MQs and APIs?
+         * Do we need a set of such attributes which could be applied beyond IWXXM (c.f. [NetCDF Climate and Forecast (CF) Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html))?
 2. Development of IWXXM packages for AMOIS and AMFIS (as well as HWIS)
 3. Preparation for the next release of IWXXM
    * Creation of namespaces for individual package
