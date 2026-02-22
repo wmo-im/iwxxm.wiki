@@ -13,18 +13,24 @@
          * Do we need a set of such attributes which could be applied beyond IWXXM (c.f. [NetCDF Climate and Forecast (CF) Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html))?  Note that such vocabularies in IWXXM are being controlled by WMO.
 2. Development of IWXXM packages for AMOIS and AMFIS (as well as HWIS)
    * Final version of the AMOIS and AMFIS requirements spreadsheets, as agreed during MRAD/5:
-      * AMOIS [Mandatory](https://github.com/user-attachments/files/25468420/AMOIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468421/AMOIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements
-      * AMFIS [Mandatory](https://github.com/user-attachments/files/25468422/AMFIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468423/AMFIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements
-   * As mentioned in Study Note [MIE13 SN103 - New IWXXM Design: WXXM Schema for AMOIS and AMFIS](https://github.com/user-attachments/files/25468480/MIE13-SN103_New.IWXXM.Design.Rev1.pdf), a refactoring of the requirements is required to reveal the anticipated description of the properties of a phenomenon.  For example:
-      * How to bring out the idea that a site observation is representative of an extended area/volume
-      * Essential properties to be included in an observation/forecast (Measurement, Unit of Measurement, Measurement Procedure, and other metadata to support evaluation, interpretation and use of the measurement)
-      * Necessity to put certain phenomena in a collection to form collated information
+      * AMOIS [Mandatory](https://github.com/user-attachments/files/25468420/AMOIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468421/AMOIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements, as well as AMFIS [Mandatory](https://github.com/user-attachments/files/25468422/AMFIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468423/AMFIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements
+      * As mentioned in Study Note [MIE13 SN103 - New IWXXM Design: WXXM Schema for AMOIS and AMFIS](https://github.com/user-attachments/files/25468480/MIE13-SN103_New.IWXXM.Design.Rev1.pdf), a refactoring of the requirements is required to reveal the anticipated description of the properties of a phenomenon.  For example:
+         * How to bring out the idea that a site observation is representative of an extended area/volume
+         * Essential properties to be included in an observation/forecast (Measurement, Unit of Measurement, Measurement Procedure, and other metadata to support evaluation, interpretation and use of the measurement)
+         * Necessity to put certain phenomena in a collection to form collated information
    * Preparation for releasing a trial version of IWXXM
       * Individual namespaces and abreviations for the packages and location of schemas (e.g. http://icao.int/iwxxm/amois/1.0, amois and http://schemas.wmo.int/iwxxm/amois/1.0.0/amois.xsd)
       * External packages to be imported or assimilated
 
 ## Notes
-(TBI)
+* Interpretation of the AMOIS requirements:
+<img src="https://github.com/user-attachments/assets/06830a63-1f42-4408-8475-3fe1c40a90e2" />
+
+   1. Location of the sensor = Supplementary Observation Instrument Coordinates
+   2. Coverage used when the sensor data is being used to represent the aerodrome = Coordinates + Minimum Horizontal Extent
+   3. Coverage used when the sensor data is being used to represent the runway section = Runway Identifier + Runway Section (Textual reference only, no coordinates involved)
+
+   * There is only one geometry involved in a WxObject.  Which should we use as the primary one, or we need to create a new geometry to separately describe the coverage of the observation and the coverage it is representing?
 
 ## Actions
 (TBI)
