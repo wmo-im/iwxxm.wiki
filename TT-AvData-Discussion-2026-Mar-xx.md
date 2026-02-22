@@ -21,9 +21,11 @@
       * Trial implementation: (TBI)
       * Technical solution to be presented in WG-MIE/14.
 3. Development of IWXXM packages for AMOIS and AMFIS
-   * Conversion of the requirements Excel tables
-   * Coverage to be used for individual WxObject of AMOIS and AMFIS, and its variations for WxObject related but located out of the well known places within or outside an aerodrome
-   * Treatment of phenomenon with multiple measurements/values, like multiple sensors (e.g. priority or mean) or forecasts (e.g. ensemble forecast), which are considered to be at single spatial and temporal point, or distributed
+   * Conversion of the requirements Excel tables.
+   * Coverage to be used for individual WxObject of AMOIS and AMFIS, and its variations for WxObject related but located out of the well known places within or outside an aerodrome.
+   * Treatment of phenomenon with multiple measurements/values, like multiple sensors (e.g. priority or mean) or forecasts (e.g. ensemble forecast), which are considered to be at single spatial and temporal point, or distributed.
+   * Sample implementation: (TBI)
+   * Technical solution to be presented in WG-MIE/14.
 4. Preparation for the next release of IWXXM
    * Subject to the need to update Space Weather Advisory, there may be a need to publish a new version of IWXXM in 2027.
 
