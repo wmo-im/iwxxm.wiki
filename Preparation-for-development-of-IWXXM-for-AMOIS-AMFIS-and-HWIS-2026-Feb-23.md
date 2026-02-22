@@ -18,7 +18,7 @@
    * Creation of namespaces for individual package
       * An opportunity to have standalone packages for AMOIS, AMFIS and HWIS (as well as other message types)
       * Initial thoughts:
-         * Namespace for IWXXM releases: http://icao.int/iwxxm/[Release_ID].  For example: http://icao.int/iwxxm/2025-2.  It will be linked, through schemaLocation, to the respective schema like http://schemas.wmo.int/iwxxm/2025-2/iwxxm.sch.
+         * Namespace for IWXXM releases: http://icao.int/iwxxm/[Release_ID].  For example: http://icao.int/iwxxm/2030-2.  It will be linked, through schemaLocation, to the respective schema like http://schemas.wmo.int/iwxxm/2030-2/iwxxm.sch.  iwxxm.sch will be the top level schema that includes schemas of all packages released at the same time.
          * Namespace for IWXXM packages: http://icao.int/iwxxm/[Abbreviated_name_of_package]/[Version_major_and_minor_numbers].  For example: http://icao.int/iwxxm/amois/1.0.  It will be linked, through schemaLocation, to the respective schema like http://schemas.wmo.int/iwxxm/amois/1.0.0/amois.sch.
    * Creation of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
 
