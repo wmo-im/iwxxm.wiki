@@ -7,6 +7,8 @@
    * Development of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
       * Base on [OGC Use of GML for Aviation Data](https://portal.ogc.org/files/?artifact_id=62852).
       * Incorporate [TAC-to-XML-Guidance.txt](https://schemas.wmo.int/iwxxm/2025-2/examples/TAC-to-XML-Guidance.txt) of IWXXM 2025-2, as well as [tutorials made for previous version(s) of IWXXM](https://old.wmo.int/wiswiki/tiki-index.php%3Fpage=IWXXM-3.0-Tutorial&structure=WIS+up.html).
+      * Sunny is taking the lead.
+      * Draft document: (TBI)
       * Initial draft to be presented in WG-MIE/14 (May 2026).
 2. Outcome of ICAO WG-MIE/13
    * Creation of namespaces for individual package.
