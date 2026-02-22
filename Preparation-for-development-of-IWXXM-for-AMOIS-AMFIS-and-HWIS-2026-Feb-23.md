@@ -59,7 +59,7 @@
       </iwxxm:phenomenonProperty>
    </iwxxm:MeteorologicalFeature ...>
 ```
-* Potential need to put parameters (WxObjects) together in a collection to form collated information.  For example METAR or LRR.
+* Potential need to put parameters (WxObjects) together in a collection to form collated information.  For example METAR or LRR as well as TAF.
 
 
 ## Actions
