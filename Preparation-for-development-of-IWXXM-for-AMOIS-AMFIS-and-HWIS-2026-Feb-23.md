@@ -30,7 +30,7 @@
    2. Coverage used when the sensor data is being used to represent the aerodrome = Coordinates + Minimum Horizontal Extent
    3. Coverage used when the sensor data is being used to represent the runway section = Runway Identifier + Runway Section (Textual reference only, no coordinates involved)
 
-   * There is only one geometry involved in a WxObject.  Which should we use as the primary one, or we need to create a new geometry to separately describe the coverage of the observation and the coverage it is representing?
+   * There is only one geometry involved in a WxObject.  Which of the above should we use as the primary, or do we need to create a new geometry to separately describe the coverage of the observation and the coverage it is representing?  If one take the WxObject as a resource in a database, then most likely the geometry one would like to it be indexed (or as key) would be the aerodrome with the runway section being the sub-key.  Personally, the location of the sensor has the lowest need to be referenced, may be in the multiple sensor case to discriminate multiple report values?
 
 ## Actions
 (TBI)
