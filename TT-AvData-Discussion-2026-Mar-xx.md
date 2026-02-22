@@ -5,7 +5,7 @@
 1. Follow up items
    * FT2025-2: [Comment received](https://github.com/user-attachments/files/23372174/Comment_IWXXM_2025-2.pdf) ([Attachment](https://github.com/user-attachments/files/23372133/IWXXM_Amendment_Proposal_JafarOmidiGargari_v2.pdf))
    * Development of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
-      * To formalise the documentation on encoding IWXXM, with a view to move away from providing information to move from TAC to IWXXM.
+      * To formalise the documentation on encoding IWXXM, with a view to move away from providing information on translation from TAC to IWXXM.
       * Base on [OGC Use of GML for Aviation Data](https://portal.ogc.org/files/?artifact_id=62852).
       * Incorporate [TAC-to-XML-Guidance.txt](https://schemas.wmo.int/iwxxm/2025-2/examples/TAC-to-XML-Guidance.txt) of IWXXM 2025-2, as well as [tutorials made for previous version(s) of IWXXM](https://old.wmo.int/wiswiki/tiki-index.php%3Fpage=IWXXM-3.0-Tutorial&structure=WIS+up.html).
       * Sunny is taking the lead.
