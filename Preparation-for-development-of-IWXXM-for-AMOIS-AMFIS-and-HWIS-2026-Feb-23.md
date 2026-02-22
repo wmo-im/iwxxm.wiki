@@ -12,7 +12,7 @@
       * **AMQP subscription and OGC-EDR request/reply functionalities:**
          * Need to integrate IWXXM metadata supporting information exchange/transaction with MQ and API operations? (e.g. iwxxm:permissibleUsage (describing message status), iwxxm:boundingPeriod and iwxxm:boundingVolume (describing temporal and spatial extent of content), may be also attributes describing policies on use and distribution too?)  This is going to affect functionality (e.g. filtering) and behaviour (e.g. treatment of messages with TEST/EXERCISE status).
          * If so shall we need to document the above in the **Guidance for MET-SWIM Implementation** to facilitate developers to implement their MQs and APIs (e.g. To clarify how to handle IWXXM messages with TEST/EXERCISE status as mentioned by Boris)?
-         * Do we need a set of such attributes which could be applied beyond IWXXM (c.f. [NetCDF Climate and Forecast (CF) Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html))?  Note that such vocabularies in IWXXM is being controlled by WMO.
+         * Do we need a set of such attributes which could be applied beyond IWXXM (c.f. [NetCDF Climate and Forecast (CF) Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html))?  Note that such vocabularies in IWXXM are being controlled by WMO.
 2. Development of IWXXM packages for AMOIS and AMFIS (as well as HWIS)
    * Re-structure of the "requirements" documentation
    * Preparation for releasing a trial version of IWXXM
