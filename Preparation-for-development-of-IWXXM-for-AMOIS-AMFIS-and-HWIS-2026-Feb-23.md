@@ -14,6 +14,7 @@
          * If so shall we need to document the above in the **Guidance for MET-SWIM Implementation** to facilitate developers to implement their MQs and APIs (e.g. To clarify how to handle IWXXM messages with TEST/EXERCISE status as mentioned by Boris)?
          * Do we need a set of such attributes which could be applied beyond IWXXM (c.f. [NetCDF Climate and Forecast (CF) Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html))?  Note that such vocabularies in IWXXM is being controlled by WMO.
 2. Development of IWXXM packages for AMOIS and AMFIS (as well as HWIS)
+   * Re-structure of the "requirements" documentation
    * Preparation for releasing a trial version of IWXXM
       * Individual namespaces and abreviations for the packages and location of schemas (e.g. http://icao.int/iwxxm/amois/1.0, amois and http://schemas.wmo.int/iwxxm/amois/1.0.0/amois.xsd)
       * External packages to be imported or assimilated
