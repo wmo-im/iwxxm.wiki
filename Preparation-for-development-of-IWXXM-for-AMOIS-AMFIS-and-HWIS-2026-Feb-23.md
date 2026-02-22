@@ -17,7 +17,7 @@
       * AMFIS [Mandatory](https://github.com/user-attachments/files/25468422/AMFIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468423/AMFIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements
    * As mentioned in Study Note [MIE13 SN103 - New IWXXM Design: WXXM Schema for AMOIS and AMFIS](https://github.com/user-attachments/files/25468480/MIE13-SN103_New.IWXXM.Design.Rev1.pdf), a refactoring of the requirements is required to reveal the anticipated description of the properties of a phenomenon.  For example:
       * How to bring out the idea that a site observation is representative of an extended area/volume
-      * Essential properties to be included in an observation/forecast
+      * Essential properties to be included in an observation/forecast (Measurement, Unit of Measurement, Measurement Procedure, and other metadata to support evaluation, interpretation and use of the measurement)
       * Necessity to put certain phenomena in a collection to form collated information
    * Preparation for releasing a trial version of IWXXM
       * Individual namespaces and abreviations for the packages and location of schemas (e.g. http://icao.int/iwxxm/amois/1.0, amois and http://schemas.wmo.int/iwxxm/amois/1.0.0/amois.xsd)
