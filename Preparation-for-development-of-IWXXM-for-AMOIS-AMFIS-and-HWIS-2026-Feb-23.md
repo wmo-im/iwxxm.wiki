@@ -38,19 +38,7 @@
       <iwxxm:phenomenonGeometry>
          <iwxxm:AMOIS_AMFIS_Geometry>
             <iwxxm:primary>
-               <aixm:AirportHeliport ...>
-                  <aixm:timeSlice>
-                     <aixm:AirportHeliportTimeSlice ...>
-                        ...
-                        <aixm:ARP>
-                           <aixm:ElevatedPoint ...>
-                              <gml:pos .../>
-                           </aixm:ElevatedPoint>
-                           ...
-                        </aixm:ARP>
-                     </aixm:AirportHeliportTimeSlice>
-                  </aixm:timeSlice>
-               </aixm:AirportHeliport>
+               ... Descriptions on aerodrome coverage (ARP location + radius or polygon)
             </iwxxm:primary>
             <iwxxm:secondary>
                ... Descriptions on runway direction and section
@@ -63,7 +51,7 @@
             ... Descriptions on sensor location
          </iwxxm:sensorLocation>
       </iwxxm:phenomenonProperty>
-      ... Other supplementary sensors to be included here in a multiple sensor report
+      ... Additional phenomenonProperty for other supplementary sensors in a multiple sensor report
    </iwxxm:MeteorologicalFeature ...>
 ```
 
