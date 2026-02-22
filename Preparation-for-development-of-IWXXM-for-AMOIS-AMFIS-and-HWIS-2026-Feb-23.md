@@ -3,8 +3,6 @@
 
 ## Agenda
 1. Recent developments
-   * Outcome of WG-MIE/13
-   * Outcome of WG-MRAD/13
    * Discussions in MET3SG TT on Service Architecture
       * **MET3SG/8-1 - IWXXM Version Change Process for European Stakeholders:**
          * Mentioned *investigate options and process... taking into account the existing WMO change control process and guidance from ICAO*.
@@ -14,7 +12,9 @@
          * If so shall we need to document the above in the **Guidance for MET-SWIM Implementation** to facilitate developers to implement their MQs and APIs (e.g. To clarify how to handle IWXXM messages with TEST/EXERCISE status as mentioned by Boris)?
          * Do we need a set of such attributes which could be applied beyond IWXXM (c.f. [NetCDF Climate and Forecast (CF) Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html))?  Note that such vocabularies in IWXXM are being controlled by WMO.
 2. Development of IWXXM packages for AMOIS and AMFIS (as well as HWIS)
-   * Re-structure of the "requirements" documentation
+   * Final version of the AMOIS and AMFIS requirements spreadsheets, as agreed during MRAD/5:
+      * AMOIS [Mandatory](https://github.com/user-attachments/files/25468420/AMOIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468421/AMOIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements
+      * AMFIS [Mandatory](https://github.com/user-attachments/files/25468422/AMFIS.Requirements.-.Mandatory.Reqs_Rev1_20251210.xlsx) and [Optional](https://github.com/user-attachments/files/25468423/AMFIS.Requirements.-.Optional.Reqs_Rev1_20251210.xlsx) requirements
    * Preparation for releasing a trial version of IWXXM
       * Individual namespaces and abreviations for the packages and location of schemas (e.g. http://icao.int/iwxxm/amois/1.0, amois and http://schemas.wmo.int/iwxxm/amois/1.0.0/amois.xsd)
       * External packages to be imported or assimilated
