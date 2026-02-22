@@ -4,7 +4,10 @@
 ## Agenda
 1. Follow up items
    * FT2025-2: [Comment received](https://github.com/user-attachments/files/23372174/Comment_IWXXM_2025-2.pdf) ([Attachment](https://github.com/user-attachments/files/23372133/IWXXM_Amendment_Proposal_JafarOmidiGargari_v2.pdf))
-   * Development of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt).  Initial draft to be presented in WG-MIE/14 (May 2026).
+   * Development of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
+      * Base on [OGC Use of GML for Aviation Data](https://portal.ogc.org/files/?artifact_id=62852).
+      * Incorporate [TAC-to-XML-Guidance.txt](https://schemas.wmo.int/iwxxm/2025-2/examples/TAC-to-XML-Guidance.txt) of IWXXM 2025-2, as well as [tutorials made for previous version(s) of IWXXM](https://old.wmo.int/wiswiki/tiki-index.php%3Fpage=IWXXM-3.0-Tutorial&structure=WIS+up.html).
+      * Initial draft to be presented in WG-MIE/14 (May 2026).
 2. Outcome of ICAO WG-MIE/13
    * Creation of namespaces for individual package.
       * An opportunity to have standalone packages for AMOIS, AMFIS and HWIS (as well as other message types)
@@ -12,6 +15,7 @@
          * Namespace for IWXXM releases: http://icao.int/iwxxm/[Release_ID].  For example: http://icao.int/iwxxm/2030-2.  It will be linked, through schemaLocation, to the respective schema like http://schemas.wmo.int/iwxxm/2030-2/iwxxm.xsd.  This iwxxm.xsd will be the top level schema that includes schema of all packages released at the same time.
          * Namespace for IWXXM packages: http://icao.int/iwxxm/[Abbreviated_name_of_package]/[Version_major_and_minor_numbers].  For example: http://icao.int/iwxxm/amois/1.0.  It will be linked, through schemaLocation, to the respective schema like http://schemas.wmo.int/iwxxm/amois/1.0.0/amois.xsd.
          * Each package will have its own namespace abbreviation.  For common packages (e.g. common and meteorologicalFeature), they will continue to be sub-packages of IWXXM with the same namespace and abbreviation as IWXXM (e.g. http://icao.int/iwxxm/2030-2).
+      * Trial implementation: (TBI)
       * Technical solution to be presented in WG-MIE/14.
 3. Development of IWXXM packages for AMOIS and AMFIS
 4. Preparation for the next release of IWXXM
