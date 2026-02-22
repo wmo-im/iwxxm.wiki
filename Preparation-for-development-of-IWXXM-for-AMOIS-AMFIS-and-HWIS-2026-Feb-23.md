@@ -20,7 +20,7 @@
       * Initial thoughts:
          * Namespace for IWXXM releases: http://icao.int/iwxxm/[Release_ID].  For example: http://icao.int/iwxxm/2030-2.  It will be linked, through schemaLocation, to the respective schema like http://schemas.wmo.int/iwxxm/2030-2/iwxxm.xsd.  This iwxxm.xsd will be the top level schema that includes schema of all packages released at the same time.
          * Namespace for IWXXM packages: http://icao.int/iwxxm/[Abbreviated_name_of_package]/[Version_major_and_minor_numbers].  For example: http://icao.int/iwxxm/amois/1.0.  It will be linked, through schemaLocation, to the respective schema like http://schemas.wmo.int/iwxxm/amois/1.0.0/amois.xsd.
-         * Each package will has its own namespace abbreviation.  For common packages (e.g. common and meteorologicalFeature), they will continue to be sub-packages of IWXXM with the same namespace as IWXXM (e.g. http://icao.int/iwxxm/2030-2).
+         * Each package will have its own namespace abbreviation.  For common packages (e.g. common and meteorologicalFeature), they will continue to be sub-packages of IWXXM with the same namespace and abbreviation as IWXXM (e.g. http://icao.int/iwxxm/2030-2).
    * Creation of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
 
 ## Notes
