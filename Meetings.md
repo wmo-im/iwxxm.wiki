@@ -1,7 +1,7 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
 
 *   [2026-Mar-xx](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2026-Mar-xx): TT-AvData teleconference (Agenda)
-*   [2026-Feb-23](https://github.com/wmo-im/iwxxm/wiki/Preparation-for-development-of-IWXXM-for-AMOIS-AMFIS-and-HWIS-2026-Feb-23): Preparation for development of IWXXM for AMOIS, AMFIS and HWIS teleconference (Agenda)
+*   [2026-Feb-23](https://github.com/wmo-im/iwxxm/wiki/Preparation-for-development-of-IWXXM-for-AMOIS-AMFIS-and-HWIS-2026-Feb-23): Preparation for development of IWXXM for AMOIS, AMFIS and HWIS teleconference (Draft minutes for comment)
 *   [2025-Aug-14](https://github.com/wmo-im/iwxxm/wiki/Early-Discussion-on-IWXXM-for-AMOIS-and-AMFIS-2025-Aug-14): Early discussion on IWXXM for AMOIS and AMFIS teleconference (Minutes finalized)
 *   [2025-Jun-25](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2025-Jun-25): TT-AvData teleconference (Minutes finalized)
 *   [2025-Jun-18](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Adhoc-Discussion-2025-Jun-18): TT-AvData adhoc teleconference with WG-MRAD and WG-MIE (Minutes finalized)
