@@ -23,7 +23,11 @@
       * External packages to be imported or assimilated
 
 ## Notes
-* Interpretation of the AMOIS requirements:
+* It was noticed that system owners as well as developers won't work on IWXXM Release Candidates; they will wait until the new version of IWXXM has been formally published.  So even though TT-AvData has taken steps to advance IWXXM development work, the actual publishing date of the new schema is still very close to the Annex 3/PANS-MET amendment applicable date which is barely enough for the implementation-trial-operation workflow.  Comparing the whole ICAO-WMO workflow with the change control workflow of AIXM/FIXM CCB, inputs regarding the amount of changes to IWXXM required, the time required for preparing new schemas and the necessary time to implement will need to be considered in the ICAO-WMO workflow.  The discussions in previous MET3SG meetings may need to bring up once again via WG-MIE for METP's consideration.
+* At this moment there is no document giving the necessary details on implementation of MET-SWIM.  It is hoped that changes to *Guidelines for MET-SWIM Implementation* with the introduction of AMOIS and AMFIS currently being prepared by WG-MRAD can improve the situation.  Though not entirely relevant, Choy was of the view that the guidelines should have [this level of details](https://www.icao.int/sites/default/files/APAC/Documents/edocs/APX-E-AFTNAMHS-based-ICD-for-ATFM-Ver.2.pdf) to be useful.
+* In fact, even though documented in ICAO Doc 10003, no one knows the presence of iwxxm:permissibleUsage in all IWXXM messages, not to say how to properly implement relevant functionality and behaviour in MQs, APIs, and client software.
+* Further development of IWXXM metadata supporting information exchange/transaction require inputs from developers, as well as ICAO who should have a view on the functioning of MET-SWIM.
+* Regarding interpretation of the AMOIS requirements:
 <img src="https://github.com/user-attachments/assets/06830a63-1f42-4408-8475-3fe1c40a90e2" />
 
    1. Location of the sensor = Supplementary Observation Instrument Coordinates
@@ -59,11 +63,12 @@
       </iwxxm:phenomenonProperty>
    </iwxxm:MeteorologicalFeature ...>
 ```
-* Potential need to put parameters (WxObjects) together in a collection to form collated information.  For example METAR or LRR as well as TAF.
-
+* There is also a potential need to put parameters (WxObjects) together in a collection to form collated information.  For example METAR or LRR as well as TAF.
+* To summarize, the structure of the resulting XML document should support efficient functioning of the MQs and APIs (i.e. optimized for performance in first place).
 
 ## Actions
-(TBI)
+* Dirk will prepare a study note for WG-MIE/14 on the time (between IWXXM publication date and Annex 3/PANS-MET applicable date) required for implementation.  Choy would be pleased to give a helping hand.
+* A small group meeting will be held at around mid-March to collect feedback on MQ and API design to facilitate the design of new IWXXM schema (especially on IWXXM metadata supporting information exchange/transaction and IWXXM representations that will facilitate the functioning of MQs and APIs (e.g. filtering).  The collected information will be used in IWXXM for AMOIS and AMFIS for further discussion in WG-MIE/14.
 
 ## Next Meetings
 N/A
@@ -72,6 +77,6 @@ N/A
 ## Invitees / Attendance
 Name | Country/Affiliation | Attendance
 -- | -- | :-:
-Boon-leung CHOY | Hong Kong, China | 
-Dirk ZINKHAN | Germany | 
-Joonas Eklund | Finland | 
+Boon-leung CHOY | Hong Kong, China | X
+Dirk ZINKHAN | Germany | X
+Joonas Eklund | Finland | X
