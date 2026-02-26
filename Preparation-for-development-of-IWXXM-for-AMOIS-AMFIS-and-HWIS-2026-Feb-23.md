@@ -69,7 +69,7 @@
 ## Actions (Draft)
 * Dirk will prepare a study note for WG-MIE/14 on the time (between IWXXM publication date and Annex 3/PANS-MET applicable date) required for implementation.  Choy would be pleased to give a helping hand.
 * A small group meeting will be held at around mid-March to collect feedback on MQ and API design to facilitate the design of new IWXXM schema (especially on IWXXM metadata supporting information exchange/transaction and IWXXM representations that will facilitate the functioning of MQs and APIs (e.g. filtering).  The collected information will be used in IWXXM for AMOIS and AMFIS for further discussion in WG-MIE/14.
-* [Post meeting note] Choy has invited Christy in his organisation to seek views from WG-MRAD on the need of metadata to describe specifications of a measurement (e.g. wind direction in steps of 10 degrees).  Currently reference is made to Annex 3/PANS-MET which is not machine readable.  A balance between the size of an IWXXM instance and how such metadata is specified (e.g. using blank/an xlink for commonly known specifications and in details for aerodrome specific specifications).
+* [Post meeting note] Choy has invited Christy in his organisation to seek views from WG-MRAD on the need of metadata to describe specifications of a measurement (e.g. wind direction in steps of 10 degrees).  Currently reference is made to Annex 3/PANS-MET which is not machine readable.  A balance between the size of an IWXXM instance and how such metadata is specified (e.g. using blank/an xlink for commonly known specifications and in details for aerodrome specific specifications) should be addressed.
 
 ## Next Meetings
 N/A
