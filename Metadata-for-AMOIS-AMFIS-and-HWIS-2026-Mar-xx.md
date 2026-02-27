@@ -37,5 +37,7 @@ Name | Country/Affiliation | Attendance
 -- | -- | :-:
 Boon-leung CHOY | Hong Kong, China | 
 Dirk ZINKHAN | Germany | 
-Joonas Eklund | Finland | 
-Boris Burger | IBL | 
+Joonas EKLUND | Finland | 
+Boris BURGER | IBL | 
+Dario DI CRESCENZO | EUROCONTROL | 
+Michael PICHLER | SESAR | 
