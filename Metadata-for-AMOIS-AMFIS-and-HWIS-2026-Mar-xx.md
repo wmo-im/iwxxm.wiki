@@ -14,10 +14,10 @@
    1. Permissible usage information (iwxxm:permissibleUage, etc.):
       * Introduced in IWXXM 2.1 in 2017 to indicate the operational status of an IWXXM message.
       * The idea had been back ported to TAC SIGMET, AIRMET, Volcanic Ash Advisory, Tropical Cyclone Advisory and Space Weather Advisory messages in Amendment 78 to ICAO Annex 3 in 2018.
-      * Documented in Appendix D of the Manual on the ICAO IWXXM (Doc 10003).  There was no documentation on how the metadata affects exchanges/transaction as well as downstream processing.
+      * Documented in Appendix D of the Manual on the ICAO IWXXM (Doc 10003).  There was no documentation on how the metadata affects exchange/transaction as well as downstream processing.
    1. TAC-to-IWXXM translation outcome (iwxxm:translatedBulletinID, etc.):
       * Introduced in IWXXM 2.1 in 2017 to indicate the outcome of translation from respective TAC messages if applicable.
-      * Documented in Appendix E of the Manual on the ICAO IWXXM (Doc 10003).  There was no documentation on how the metadata affects exchanges/transaction as well as downstream processing.
+      * Documented in Appendix E of the Manual on the ICAO IWXXM (Doc 10003).  There was no documentation on how the metadata affects exchange/transaction as well as downstream processing.
    1. (TBI)
 3. The best place to include the implementation details (may be supporting use cases too), like *Guidelines for MET-SWIM Implementation*, CONOPS, ICD, Doc. 10003, etc.
 
