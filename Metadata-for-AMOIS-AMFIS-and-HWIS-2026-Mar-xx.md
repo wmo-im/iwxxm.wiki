@@ -2,7 +2,8 @@
 2026-Mar-xx, xx-xx UTC, Webex
 
 ## Agenda
-1. Metadata needs for IWXXM AMOIS, AMFIS and HWIS packages
+1. While this discussion is on the new IWXXM AMOIS, AFMIS and HWIS packages, it is hoped to provide some insights on what we could do with existing (legacy) IWXXM messages exchanging over SWIM.
+2. Metadata needs for these packages
    * [Previous discussion](https://github.com/wmo-im/iwxxm/wiki/Preparation-for-development-of-IWXXM-for-AMOIS-AMFIS-and-HWIS-2026-Feb-23) suggested that a review of the metadata needs is required to better support their provision over SWIM.
    * The needs may fall into the following categories:
       1. Metadata to support message/object exchange/transaction over SWIM, especially through MQs and APIs (e.g. iwxxm:permissibleUsage, etc.).
@@ -10,7 +11,7 @@
       1. Metadata to improve the description of data in an object (e.g. data specifications, like "measurement accuracy of 0.1 degrees Celcius" or "reporting in steps of 10 degrees angle").
    * This discussion will focus on (a) and (b), as it requires a better understanding of the concepts of operation as well as use cases involving MQs and APIs.
    * For (c), separate discussions is being made within ICAO WG-MRAD.
-2. The following consolidates some initial findings/thoughts for discussion:
+3. The following consolidates some initial findings/thoughts for discussion:
    1. Permissible usage information (iwxxm:permissibleUage, etc.):
       * Introduced in IWXXM 2.1 in 2017 to indicate the operational status of an IWXXM message.
       * The idea had been back ported to TAC SIGMET, AIRMET, Volcanic Ash Advisory, Tropical Cyclone Advisory and Space Weather Advisory messages in Amendment 78 to ICAO Annex 3 in 2018.
@@ -19,7 +20,7 @@
       * Introduced in IWXXM 2.1 in 2017 to indicate the outcome of translation from respective TAC messages if applicable.
       * Documented in Appendix E of the Manual on the ICAO IWXXM (Doc 10003).  There was no documentation on how the metadata affects exchange/transaction as well as downstream processing.
    1. (TBI)
-3. The best place to include the implementation details (may be supporting use cases too), like *Guidelines for MET-SWIM Implementation*, CONOPS, ICD, Doc. 10003, etc.
+4. The best place to include the implementation details (may be supporting use cases too), like *Guidelines for MET-SWIM Implementation*, CONOPS, ICD, Doc. 10003, etc.
 
 ## Notes
 * (TBI)
