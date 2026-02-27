@@ -3,7 +3,7 @@
 
 ## Agenda
 1. While this discussion is on the new IWXXM AMOIS, AFMIS and HWIS packages, it is hoped to provide some insights on what we could do with existing (legacy) IWXXM messages exchanging over SWIM.
-2. Metadata needs for these packages
+2. Metadata needs for these packages:
    * [Previous discussion](https://github.com/wmo-im/iwxxm/wiki/Preparation-for-development-of-IWXXM-for-AMOIS-AMFIS-and-HWIS-2026-Feb-23) suggested that a review of the metadata needs is required to better support their provision over SWIM.
    * The needs may fall into the following categories:
       1. Metadata to support message/object exchange/transaction over SWIM, especially through MQs and APIs (e.g. iwxxm:permissibleUsage, etc.).
