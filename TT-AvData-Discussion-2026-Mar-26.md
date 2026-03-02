@@ -1,5 +1,5 @@
 ## Details
-2026-Mar-xx, 12:00-13:30 UTC, Microsoft Teams
+2026-Mar-26, 12:00-13:30 UTC, Microsoft Teams
 
 ## Agenda
 1. Follow up items
