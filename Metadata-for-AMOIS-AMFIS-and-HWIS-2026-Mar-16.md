@@ -1,5 +1,5 @@
 ## Details
-2026-Mar-xx, xx-xx UTC, Webex
+2026-Mar-16, 14:30-15:30 UTC, Webex
 
 ## Agenda
 1. While this discussion is on the new IWXXM AMOIS, AFMIS and HWIS packages, it is hoped to also provide some insights on what we could do with existing (legacy) IWXXM messages exchanging over SWIM.
