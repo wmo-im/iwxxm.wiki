@@ -23,7 +23,13 @@
 4. The best place to include the implementation details (may be supporting use cases too), like *Guidelines for MET-SWIM Implementation*, CONOPS, ICD, Doc. 10003, etc.
 
 ## Notes
-* (TBI)
+1. Regarding MET3SG TT Service Architecture's view on:
+   * Agreed AMQP (and EDR too) application properties and properties for already apparent or future use cases
+      * (TBI)
+   * How to handle existing IWXXM operational metadata like `iwxxm:permissibleUsage` and use of xlink to reference online resources
+      * (TBI)
+2. Need for other operational metadata, as well as structure of IWXXM instances, to support AMQP and EDR operation (e.g. indication of data policy, filtering)
+   * (TBI)
 
 ## Actions
 * (TBI)
