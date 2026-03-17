@@ -62,22 +62,14 @@
      | properties.icao_location_type | METAR, SPECI, TAF | ```"AD"``` |
      | properties.icao_location_type | SIGMET | ```/iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:type``` |
    * For EDR, except for geospatial properties, other transport specific functionalities will have to be implemented by the service provider.
-4. Although the set up for transport specific functionalities like filtering are different for AMQP and EDR, there is indeed a need to consolidate where such information can be found in IWXXM instances, as well as their nomenclature (e.g. properties.end_datetime) which should be consistent across transports.
-5. Other operational metadata like ```iwxxm:permissibleUsage``` is also useful and should be promoted to 
-
-
-Regarding MET3SG TT Service A
-
-1. Regarding MET3SG TT Service Architecture's view on:
-   * Agreed AMQP (and EDR too) application properties and properties for already apparent or future use cases
-      * (TBI)
-   * How to handle existing IWXXM operational metadata like `iwxxm:permissibleUsage` and use of xlink to reference online resources
-      * (TBI)
-2. Need for other operational metadata, as well as structure of IWXXM instances, to support AMQP and EDR operation (e.g. indication of data policy, filtering)
-   * (TBI)
+4. Although the set up for transport specific functionalities like filtering are different for AMQP and EDR, there is indeed a need to consolidate the location for such information in IWXXM instances, as well as their nomenclature (e.g. properties.end_datetime) which should be consistent across transports.
+5. Other existing operational metadata like ```iwxxm:permissibleUsage``` is also useful and should be promoted for use in AMQP and EDR, as well as client device.  Future needs (e.g. metadata for data policy) should also be taken into account.
+6. Regarding the use of WMO AHL in exchange of bulletins over AFS, while there is no such need (bulletinizing and routing) for exchange over AMQP and EDR, the presence of CCx and RRx does show the full chain of messages involved (from original to CCA to CCB, etc.) which is a benefit in some situations.  TT-AvData will see if relevant operational metadata can be included in future versions of IWXXM messages.
+7. There were also discussions on the level of details to be documented on transport implementation requirements.  Those on SWIM Wiki could be regarded as the minimal set.  Further discussions in WG-MIE would be required to find the best place to hold such information (e.g. The ICAO Guidance for MET-SWIM implementation).
 
 ## Actions
-* (TBI)
+* Choy and Dirk to see if there is a need to bring up the need to document AMQP and EDR implementation details in ICAO documents.
+* Choy to consider introducing new operational metadata in future IWXXM messages, including indication of CCx or RRx chains.
 
 ## Next Meetings
 N/A
