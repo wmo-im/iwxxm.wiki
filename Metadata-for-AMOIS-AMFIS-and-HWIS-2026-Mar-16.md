@@ -19,7 +19,6 @@
    1. TAC-to-IWXXM translation outcome (iwxxm:translatedBulletinID, etc.):
       * Introduced in IWXXM 2.1 in 2017 to indicate the outcome of translation from respective TAC messages if applicable.
       * Documented in Appendix E of the Manual on the ICAO IWXXM (Doc 10003).  There was no documentation on how the metadata affects exchange/transaction as well as downstream processing.
-   1. (TBI)
 4. The best place to include the implementation details (may be supporting use cases too), like *Guidelines for MET-SWIM Implementation*, CONOPS, ICD, Doc. 10003, etc.
 
 ## Notes
@@ -55,13 +54,13 @@
      | AMQP Property | Report Types | XPath Expression |
      | -- | -- | -- |
      | properties.issue_time | ALL | ```/iwxxm:*/iwxxm:issueTime``` |
-     | properties.datetime | METAR, SPECI | /iwxxm:METAR/iwxxm:observationTime |
-     | properties.start_datetime | TAF, SIGMET | /iwxxm:*/iwxxm:validPeriod/gml:beginPosition |
-     | properties.end_datetime | TAF, SIGMET | /iwxxm:*/iwxxm:validPeriod/gml:endPosition |
-     | properties.icao_location_identifier | METAR, SPECI, TAF | /iwxxm:*/iwxxm:aerodrome/aixm:AirportHeliport/aixm:locationIndicatorICAO |
-     | properties.icao_location_identifier | SIGMET | /iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:designator |
-     | properties.icao_location_type | METAR, SPECI, TAF | "AD" |
-     | properties.icao_location_type | SIGMET | /iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:type |
+     | properties.datetime | METAR, SPECI | ```/iwxxm:METAR/iwxxm:observationTime``` |
+     | properties.start_datetime | TAF, SIGMET | ```/iwxxm:*/iwxxm:validPeriod/gml:beginPosition``` |
+     | properties.end_datetime | TAF, SIGMET | ```/iwxxm:*/iwxxm:validPeriod/gml:endPosition``` |
+     | properties.icao_location_identifier | METAR, SPECI, TAF | ```/iwxxm:*/iwxxm:aerodrome/aixm:AirportHeliport/aixm:locationIndicatorICAO``` |
+     | properties.icao_location_identifier | SIGMET | ```/iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:designator``` |
+     | properties.icao_location_type | METAR, SPECI, TAF | ```"AD"``` |
+     | properties.icao_location_type | SIGMET | ```/iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:type``` |
 
 
 Regarding MET3SG TT Service A
@@ -84,9 +83,10 @@ N/A
 ## Invitees / Attendance
 Name | Country/Affiliation | Attendance
 -- | -- | :-:
-Boon-leung CHOY | Hong Kong, China | 
-Dirk ZINKHAN | Germany | 
-Joonas EKLUND | Finland | 
-Boris BURGER | IBL | 
-Dario DI CRESCENZO | EUROCONTROL | 
-Michael PICHLER | SESAR | 
+Boon-leung CHOY | Hong Kong, China | X
+Dirk ZINKHAN | Germany | X
+Joonas EKLUND | Finland | X
+Boris BURGER | IBL | X
+Jan KOROSI | IBL | X
+Dario DI CRESCENZO | EUROCONTROL | X
+Michael PICHLER | SESAR | X
