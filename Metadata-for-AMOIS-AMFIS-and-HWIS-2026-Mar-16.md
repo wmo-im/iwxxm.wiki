@@ -61,6 +61,9 @@
      | properties.icao_location_identifier | SIGMET | ```/iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:designator``` |
      | properties.icao_location_type | METAR, SPECI, TAF | ```"AD"``` |
      | properties.icao_location_type | SIGMET | ```/iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:type``` |
+   * For EDR, except for geospatial properties, other transport specific functionalities will have to be implemented by the service provider.
+4. Although the set up for transport specific functionalities like filtering are different for AMQP and EDR, there is indeed a need to consolidate where such information can be found in IWXXM instances, as well as their nomenclature (e.g. properties.end_datetime) which should be consistent across transports.
+5. Other operational metadata like ```iwxxm:permissibleUsage``` is also useful and should be promoted to 
 
 
 Regarding MET3SG TT Service A
