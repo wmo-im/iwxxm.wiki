@@ -21,7 +21,7 @@
       * Documented in Appendix E of the Manual on the ICAO IWXXM (Doc 10003).  There was no documentation on how the metadata affects exchange/transaction as well as downstream processing.
 4. The best place to include the implementation details (may be supporting use cases too), like *Guidelines for MET-SWIM Implementation*, CONOPS, ICD, Doc. 10003, etc.
 
-## Notes
+## Notes (Draft)
 1. Choy welcomed all to join the discussion.
 2. A general overview of issues discussed at MET3SG regarding implementation of MET-SWIM was given.  There was a general consensus on the need to standardize relevant details on implementing AMQP and EDR or otherwise interoperability issues would emerge.
 3. Guidance materials on EUROCONTROL SWIM Wiki was mentioned.  These include [MET-SWIM OGC EDR Guidance](https://swim-eurocontrol.atlassian.net/wiki/spaces/MSS/pages/630194181/MET+SWIM+OGC+EDR+Guidance) and [AMQP Message Structure in MET-SWIM](https://swim-eurocontrol.atlassian.net/wiki/spaces/MSS/pages/638156804/AMQP+Message+Structure+in+MET-SWIM).  Relevant points discussed include:
