@@ -68,7 +68,7 @@
 7. There were also discussions on the level of details to be documented on transport implementation requirements.  Those on SWIM Wiki could be regarded as the minimal set.  Further discussions in WG-MIE would be required to find the best place to hold such information (e.g. The ICAO Guidance for MET-SWIM implementation).
 
 ## Actions
-* Choy and Dirk to see if there is a need to bring up the need to document AMQP and EDR implementation details in ICAO documents.
+* Choy, Dirk and may be Joonas too to see if there is a need to bring up the need in WG-MIE/14 on documenting AMQP and EDR implementation details in ICAO documents.
 * Choy to consider introducing new operational metadata in future IWXXM messages, including indication of CCx or RRx chains.
 
 ## Next Meetings
