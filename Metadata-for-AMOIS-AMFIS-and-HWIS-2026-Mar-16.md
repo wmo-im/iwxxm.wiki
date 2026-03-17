@@ -23,6 +23,49 @@
 4. The best place to include the implementation details (may be supporting use cases too), like *Guidelines for MET-SWIM Implementation*, CONOPS, ICD, Doc. 10003, etc.
 
 ## Notes
+1. Choy welcomed all to join the discussion.
+2. A general overview of issues discussed at MET3SG regarding implementation of MET-SWIM was given.  There was a general consensus on the need to standardize relevant details on implementing AMQP and EDR or otherwise interoperability issues would emerge.
+3. Guidance materials on EUROCONTROL SWIM Wiki was mentioned.  These include [MET-SWIM OGC EDR Guidance](https://swim-eurocontrol.atlassian.net/wiki/spaces/MSS/pages/630194181/MET+SWIM+OGC+EDR+Guidance) and [AMQP Message Structure in MET-SWIM](https://swim-eurocontrol.atlassian.net/wiki/spaces/MSS/pages/638156804/AMQP+Message+Structure+in+MET-SWIM).  Relevant points discussed include:
+   * For AMQP, available transport specific functionalities require appropriately structured messages to operate.  The following is an example proposed on the SWIM Wiki:
+      ```
+      # Message Addressing 
+      address: weather.aviation.metar 
+ 
+      # Header 
+      priority: 4 
+ 
+      # Message Properties 
+      subject: "weather.aviation.metar" 
+      content-type: "application/xml" 
+      content-encoding: "gzip" 
+      absolute-expiry-time: 1744823400 
+ 
+      # Application Properties 
+      conformsTo: "https://eur-registry.swim.aero/services/eurocontrol-iwxxm-metar-speci-subscription-and-request-service-10" 
+      properties.issue_datetime: "2025-04-15T12:02:00Z" 
+      properties.datetime: "2025-04-15T12:00:00Z" 
+      properties.icao_location_identifier: "EBBR" 
+      properties.icao_location_type: "AD" 
+      properties.report_status: "NORMAL" 
+ 
+      # Payload 
+      # [Gzipped IWXXM XML content] 
+      ```
+   * Some of the information, like Application Properties, are extracted from the IWXXM message (as gzipped payload) involved:
+     | AMQP Property | Report Types | XPath Expression |
+     | -- | -- | -- |
+     | properties.issue_time | ALL | ```/iwxxm:*/iwxxm:issueTime``` |
+     | properties.datetime | METAR, SPECI | /iwxxm:METAR/iwxxm:observationTime |
+     | properties.start_datetime | TAF, SIGMET | /iwxxm:*/iwxxm:validPeriod/gml:beginPosition |
+     | properties.end_datetime | TAF, SIGMET | /iwxxm:*/iwxxm:validPeriod/gml:endPosition |
+     | properties.icao_location_identifier | METAR, SPECI, TAF | /iwxxm:*/iwxxm:aerodrome/aixm:AirportHeliport/aixm:locationIndicatorICAO |
+     | properties.icao_location_identifier | SIGMET | /iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:designator |
+     | properties.icao_location_type | METAR, SPECI, TAF | "AD" |
+     | properties.icao_location_type | SIGMET | /iwxxm:SIGMET/iwxxm:issuingAirTrafficServicesRegion/aixm:Airspace/aixm:type |
+
+
+Regarding MET3SG TT Service A
+
 1. Regarding MET3SG TT Service Architecture's view on:
    * Agreed AMQP (and EDR too) application properties and properties for already apparent or future use cases
       * (TBI)
