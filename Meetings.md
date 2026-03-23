@@ -1,7 +1,7 @@
 This page contains draft agendas and notes of meetings for team members' comments and contributions. Official copies of past minutes are available in the team's [SharePoint Directory](https://wmoomm.sharepoint.com/:f:/s/wmocpdb/EkbO5kJoUJFJjsDTjcZCa5YBTjL6P2rGDjMDHhKPXZXUrw?e=rE7KqT).
 
 *   [2026-Mar-26](https://github.com/wmo-im/iwxxm/wiki/TT-AvData-Discussion-2026-Mar-26): TT-AvData teleconference (Agenda)
-*   [2026-Mar-18](https://github.com/wmo-im/iwxxm/wiki/HWIS-requirement-specification-2026-Mar-18): HWIS requirement specification (Notes available)
+*   [2026-Mar-18](https://github.com/wmo-im/iwxxm/wiki/HWIS-requirement-specification-2026-Mar-18): HWIS requirement specification (Meeting materials)
 *   [2026-Mar-16](https://github.com/wmo-im/iwxxm/wiki/Metadata-for-AMOIS-AMFIS-and-HWIS-2026-Mar-16): Metadata for AMOIS, AMFIS and HWIS teleconference (Draft minutes for comment)
 *   [2026-Feb-23](https://github.com/wmo-im/iwxxm/wiki/Preparation-for-development-of-IWXXM-for-AMOIS-AMFIS-and-HWIS-2026-Feb-23): Preparation for development of IWXXM for AMOIS, AMFIS and HWIS teleconference (Draft minutes for comment)
 *   [2025-Aug-14](https://github.com/wmo-im/iwxxm/wiki/Early-Discussion-on-IWXXM-for-AMOIS-and-AMFIS-2025-Aug-14): Early discussion on IWXXM for AMOIS and AMFIS teleconference (Minutes finalized)
