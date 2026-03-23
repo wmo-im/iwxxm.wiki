@@ -4,7 +4,7 @@
 ## Agenda
 This is a follow-up meeting to address the issues identified with current HWIS requirements specifications and to explore possible solutions.
 
-## Notes
+## Salient Points
 **(Extracted from the draft notes of meeting for sharing of topics of interest only.  They should not be considered as decisions of the group)**
 
 The meeting was held to review the current HWIS specification, with particular focus on data formats, metadata requirements, and representation of hazardous weather parameters. The discussion aimed to clarify technical inconsistencies identified during MRAD/5 and to ensure the specification remains compatible with both contributor and integrator capabilities, while meeting user needs.
