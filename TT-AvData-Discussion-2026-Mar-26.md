@@ -3,7 +3,7 @@
 
 ## Agenda
 1. Follow up items
-   * FT2025-2: [Comment received](https://github.com/user-attachments/files/23372174/Comment_IWXXM_2025-2.pdf) ([Attachment](https://github.com/user-attachments/files/23372133/IWXXM_Amendment_Proposal_JafarOmidiGargari_v2.pdf))
+   * FT2025-2: [Comment received 1](https://github.com/user-attachments/files/23372174/Comment_IWXXM_2025-2.pdf) ([Attachment](https://github.com/user-attachments/files/23372133/IWXXM_Amendment_Proposal_JafarOmidiGargari_v2.pdf)), [#379](https://github.com/wmo-im/iwxxm/issues/379), [#380](https://github.com/wmo-im/iwxxm/issues/380), [#381](https://github.com/wmo-im/iwxxm/issues/381)
    * Development of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
       * To formalise the documentation on encoding IWXXM.  To move away from providing information on translation from TAC to IWXXM with the emergence of IWXXM only reports.
       * Base on [OGC Use of GML for Aviation Data](https://portal.ogc.org/files/?artifact_id=62852).
