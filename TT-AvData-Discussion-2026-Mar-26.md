@@ -29,12 +29,12 @@
 4. Preparation for the next release of IWXXM
    * Subject to the need to update Space Weather Advisory, there may be a need to publish a new version of IWXXM in 2027.
 
-## Notes
+## Notes (DRAFT)
 
 ### 1. Opening and Preliminary Matters
 The Chair opened the meeting and noted that one expected team member would not be joining, having taken up a new senior position. The Chair asked whether a formal resignation notice had been received; this was discussed briefly and it was noted the situation remained unclear.
 ### 2. Comments Received on IWXXM 2025-2
-Following publication of IWXXM 2025-2, several comments were received. The Chair outlined three main issues for discussion.
+Following the publication of IWXXM 2025-2, several comments were received. The Chair outlined three main issues for discussion.
 
 ****2.1 Request for New Metadata Field (Public Consultation Comment)****
  * A commenter requested the inclusion of a new metadata field in the schema.
