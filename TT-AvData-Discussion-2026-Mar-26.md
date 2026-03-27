@@ -32,7 +32,8 @@
 ## Notes (DRAFT)
 
 ### 1. Opening and Preliminary Matters
-The Chair opened the meeting and noted that one expected team member would not be joining, having taken up a new senior position. The Chair asked whether a formal resignation notice had been received; this was discussed briefly and it was noted the situation remained unclear.
+The Chair opened the meeting and noted that one team member who had taken up a new senior position may no longer be able to contribute to the team. The Chair would confirm the member's intention.
+
 ### 2. Comments Received on IWXXM 2025-2
 Following the publication of IWXXM 2025-2, several comments were received. The Chair outlined three main issues for discussion.
 
@@ -47,20 +48,23 @@ Following the publication of IWXXM 2025-2, several comments were received. The C
  * The Chair agreed that the schema does not limit geometry to Polygon only – any GML geometry type within the GML context is valid – but that this should be documented clearly.
  * Dirk suggested that guidance on geodesics vs. straight-line representation should also be included in the encoding guidance document (see Item 3).
  * Action: Chair to issue a clarification response to the commenter pointing to the circle-with-zero-radius workaround.
-2.3 Package Compatibility Map and Namespace Restructuring
+
+****2.3 Package Compatibility Map and Namespace Restructuring****
  * Feedback indicated frustration with the current monolithic namespace (e.g. icao/iwxxm/2025-2) shared across all packages.
  * The Chair proposed moving towards individual namespaces per package in future releases, analogous to the way a Linux distribution bundles independently versioned packages. The overall IWXXM version number would then simply denote a collection of package versions.
  * Jan agreed this was the right direction and suggested introducing a shared ‘common’ package that would be referenced by all message-type packages.
  * The Chair noted that implications for UML / Enterprise Architect model management need to be tested before a firm decision is made.
  * Action: Chair to perform test with simple schemas and share results with Jan in April. Jan to check and involve Boris (IBL) as needed.
-### 3. IWXXM Encoding Guidance Document (Sunny’s Document)
-The Chair proposed that ‘Sunny’ (HKO Sunny Chan) lead the development of an IWXXM encoding guidance document covering how to correctly encode meteorological information in IWXXM.
- * Anna confirmed that a formal WMO publication would require a lengthy approval process, including Cg endorsement, translation into all WMO languages, and budget allocation. This was considered impractical for a working document of this nature.
+
+### 3. IWXXM Encoding Guidance Document
+The Chair had invited Sunny to take an initial attempt to develop an IWXXM encoding guidance document covering how to correctly encode meteorological information in IWXXM.
+ * Anna confirmed that a formal WMO publication would require a lengthy approval process, including Congress endorsement, translation into all WMO languages, and budget allocation. This was considered impractical for a working document of this nature.
  * It was agreed that the guidance should be produced as an informal document (not a WMO Regulation or Technical Regulation), and potentially hosted on GitHub or the community pages. Noting that, informal guidance cannot contain ‘shall’ language or requirements.
- * The Chair noted that development of the document is within the TOR of TT-AvData and does not require additional authorisation beyond the SC-IMT Chair.
- * Target: initial draft to be available before MIE-14 (5–8 May) so it can be reported as an activity in the IP.
- * Dirk confirmed it would be useful to include guidance on straight-line vs. geodesic representations, at least until Sunny’s document is available.
+ * The Chair noted that development of the document is within the ToR of TT-AvData and does not require additional authorisation beyond the SC-IMT Chair.
+ * Target: initial draft to be available before MIE-14 (5–8 May) so it can be reported as an activity in the TT-AvData IP.
+ * Dirk mentioned that the document would be the place to include guidance on straight-line vs. geodesic representations, but before it is available it would be included in the Guidance to IWXXM Implementation.
  * Action: Sunny Chan to lead drafting of the IWXXM encoding guidance document. Chair to manage/assign.
+
 ### 4. Outcomes of ICAO WG-MIE/13 Relevant to TT-AvData
 The Chair summarised key ICAO WG-MIE/13 decisions with relevance to this team.
 
@@ -73,32 +77,35 @@ The Chair summarised key ICAO WG-MIE/13 decisions with relevance to this team.
 
 ****4.3 JSON Representation of IWXXM****
  * A dual XML/JSON representation approach was discussed in depth.
- * XML remains the authoritative, ‘vigorous’ format (with schema validation, Schematron, and message integrity checks) and should remain so for peer-to-peer operational exchange (e.g., over AMQP).
- * JSON is preferred by end-user consumers (e.g., iPads, browser applications, APIs). Jan’s IBL API already provides on-the-fly conversion for customers. When converting to JSON, message integrity cannot be guaranteed.
+ * XML remains the authoritative format with high confidence of message integrity (through schema and Schematron validations).  This should be the format of choice for users demanding minimum payload corruption (e.g. MET services, air traffic management, etc.).
+ * JSON does not have the same set of tools to ensure message integrity, but its ease of use is more favourable to end-users devices (e.g., iPads, browser applications, etc.). Service providers were already providing on-the-fly last mile conversion for customers.
  * Anna noted that OGC publishes best-practice guidance on XML-to-JSON schema mapping; the team should reference this.
- * The Chair proposed that the team define a standard conversion approach (XML schema → JSON schema) so that the JSON representation is consistent across implementations, even though JSON will not be a normative schema in the standard.
- * Chair to do initial JSON conversion testing. Jan (+ Boris, IBL) to verify in April.
+ * The Chair mentioned that it would be essential for the team to identify the mapping to be used and create the JSON schema ourselves to ensure a consistent information/content model across the formats.  Whether the JSON schema will become part of the IWXXM standard would be determined later.
 
 ****4.4 Operational Metadata for Transport (AMQP / APIs)****
  * When IWXXM messages are placed on an AMQP message queue, additional ‘operational metadata’ (analogous to the old WMO abbreviated header lines) is needed to support routing and transport.
  * Dirk and IBL have identified the specific properties required for AMQP. These can be derived from the XML message content.
- * The current schema design is considered sufficient for AMQP. The question remains whether APIs (e.g., SWIM services) will require similar additional metadata.
+ * The current schema design is considered sufficient for AMQP. The question remains whether other SWIM services like APIs will require similar additional metadata (e.g. to support filtering in API calls).
  * Dirk confirmed discussions are ongoing in a smaller group and indicated that for new data models, the need for operational metadata should be reconsidered.
- * It was agreed that operational metadata requirements should be flagged in Dirk’s paper rather than as a standalone paper.
+ * It was agreed that operational metadata requirements could be included in Dirk’s paper on AMQP headers.
 
 ****4.5 Space Weather Advisory – 2027 Schema Update****
- * Someone indicated that he would like to develop a ‘space weather information service’, but this does not necessarily require a new schema.
+ * Tom mentioned in one WG-MIE monthly telecon that WG-MOG develop a space weather information service, but setting up an information services does not necessarily require a new schema.
  * Dirk had no specific input. Clarification to be sought from at MIE-14 in London.
- * If no new schema is needed for 2027, work can focus on the schemas targeted for 2030.
-### 5. Development of AMOIS and HWIS Schemas
- * New schemas for AMOIS and HWIS are being developed; target publication is 2030.
+ * If no new schema is needed for 2027, work can focus on development of AMOIS, AMFIS and HWIS schemas targeted for 2030.
+
+### 5. Development of AMOIS and AMFIS Schemas
+ * New schemas for AMOIS and AMFIS are being developed; target publication is 2030.
  * Dirk noted that some European met services wish to provide provisional/experimental implementations and need release candidate schemas made available as soon as possible – not necessarily a final version, but sufficient to guide implementation.
  * Anna confirmed there is no regulatory temporal barrier to making release candidate schemas publicly available for a long time before formal fast-track amendment procedures; this was done for IWXXM 2025-2 RC1/RC2 without a separate approval procedure.
- * The Chair noted one difference: testing may span 1–3 years, which is significantly longer than the RC period for IWXXM. This needs to be factored into the publication approach.
- * Anna noted that no formal pilot programmes for BUFR/GRIB table changes have been used during her six years at WMO but there were some for CF-NetCDF profiles/extensions.
 
 ## Actions
-(TBI)
+1. Choy to confirm if the mentioned team member will continue to contribute to the team or not.
+2. Choy to follow up with the issues raised regarding IWXXM 2025-2.
+3. Sunny to continue drafting the guidance on encoding IWXXM with relevant information to be put into Anna's TT-AvData activity IP for WG-MIE/14.
+4. Choy to work with Dirk to incorporate the need of operational metadata into papers/workshop of WG-MIE/14.
+5. Choy to provide an initial implementation of individual namespace for IWXXM packages for Jan's review in April.  Initial results will be provided in WG-MIE/14.
+6. Choy to continue the development of schemas for AMOIS, AMFIS and HWIS and provide latest updates in WG-MIE/14.
 
 ## Next Meetings
 (TBI)
