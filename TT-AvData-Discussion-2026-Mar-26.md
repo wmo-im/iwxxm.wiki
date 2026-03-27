@@ -3,7 +3,7 @@
 
 ## Agenda
 1. Follow up items
-   * FT2025-2: [Comment received 1](https://github.com/user-attachments/files/23372174/Comment_IWXXM_2025-2.pdf) ([Attachment](https://github.com/user-attachments/files/23372133/IWXXM_Amendment_Proposal_JafarOmidiGargari_v2.pdf)), [#379](https://github.com/wmo-im/iwxxm/issues/379), [#380](https://github.com/wmo-im/iwxxm/issues/380), [#381](https://github.com/wmo-im/iwxxm/issues/381)
+   * FT2025-2: [#378](https://github.com/wmo-im/iwxxm/issues/378), [#379](https://github.com/wmo-im/iwxxm/issues/379), [#380](https://github.com/wmo-im/iwxxm/issues/380), [#381](https://github.com/wmo-im/iwxxm/issues/381)
    * Development of **Guidance to IWXXM Encoding** (aka TAC-to-XML-Guidance.txt)
       * To formalise the documentation on encoding IWXXM.  To move away from providing information on translation from TAC to IWXXM with the emergence of IWXXM only reports.
       * Base on [OGC Use of GML for Aviation Data](https://portal.ogc.org/files/?artifact_id=62852).
@@ -40,7 +40,6 @@ Following the publication of IWXXM 2025-2, several comments were received. The C
 ****2.1 Request for New Metadata Field (Public Consultation Comment)****
  * A commenter requested the inclusion of a new metadata field in the schema.
  * The Chair's view was that this specific field was probably not appropriate in isolation, but that the broader question of metadata review should be deferred until a later development cycle.
- * Anna confirmed no issue had yet been opened to track this comment. It was agreed an issue should be created in the repository, referencing the original e-mail.
 
 ****2.2 GML Geometry for SIGMET/AIRMET – Point Representation****
  * A comment received in February raised the question of whether a ‘point’ geometry could be used in SIGMET/AIRMET encoding (e.g. to represent the initial location of a volcanic ash cloud or a thunderstorm centroid).
