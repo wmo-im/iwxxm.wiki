@@ -59,11 +59,11 @@ Following the publication of IWXXM 2025-2, several comments were received. The C
 ### 3. IWXXM Encoding Guidance Document
 The Chair had invited Sunny to take an initial attempt to develop an IWXXM encoding guidance document covering how to correctly encode meteorological information in IWXXM.
  * Anna confirmed that a formal WMO publication would require a lengthy approval process, including Congress endorsement, translation into all WMO languages, and budget allocation. This was considered impractical for a working document of this nature.
- * It was agreed that the guidance should be produced as an informal document (not a WMO Regulation or Technical Regulation), and potentially hosted on GitHub or the community pages. Noting that, informal guidance cannot contain ‘shall’ language or requirements.
- * The Chair noted that development of the document is within the ToR of TT-AvData and does not require additional authorisation beyond the SC-IMT Chair.
+ * It was agreed that the guidance should be produced as an informal document (not a WMO Regulation or Technical Regulation), and potentially hosted on GitHub, the community pages and the potential iwxxm.aero website being discussed in WG-MIE. Noting that, informal guidance cannot contain ‘shall’ language or requirements.
+ * Anna mentioned that development of the document is within the ToR of TT-AvData and does not require additional authorisation beyond the SC-IMT Chair.
  * Target: initial draft to be available before MIE-14 (5–8 May) so it can be reported as an activity in the TT-AvData IP.
  * Dirk mentioned that the document would be the place to include guidance on straight-line vs. geodesic representations, but before it is available it would be included in the Guidance to IWXXM Implementation.
- * Action: Sunny Chan to lead drafting of the IWXXM encoding guidance document. Chair to manage/assign.
+ * Action: Sunny Chan to continue drafting of the IWXXM encoding guidance document.
 
 ### 4. Outcomes of ICAO WG-MIE/13 Relevant to TT-AvData
 The Chair summarised key ICAO WG-MIE/13 decisions with relevance to this team.
