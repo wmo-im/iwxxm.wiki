@@ -7,7 +7,7 @@ IWXXM Version<br>(Publication date)|METAR/ SPECI|TAF|SIGMET|AIRMET|TCA|VAA|SWA|W
 [3.0](http://schemas.wmo.int/iwxxm/3.0/)<br>(7 Nov 2019)|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|3.0.0|N/A|N/A|N/A|Annex 3 Am78<br>(8 Nov 2018)
 [2021-2](http://schemas.wmo.int/iwxxm/2021-2/)<br>(15 Nov 2021)|3.1.0|3.0.1|4.0.0|3.1.0|3.1.0|3.1.0|3.0.1|1.0.0|N/A|N/A|Annex 3 Am79 + Am80<br>(5 Nov 2020)
 [2023-1](http://schemas.wmo.int/iwxxm/2023-1/)<br>(15 Jul 2023)|3.1.0|3.0.1|4.0.1|3.1.1|3.1.0|3.1.0|3.0.1|1.1.0|N/A|N/A|Annex 3 Am79 + Am80 + Am81<br>(5 Nov 2020)
-[2025-2](https://schemas.wmo.int/iwxxm/2025-2RC2/)<br>(19 Nov 2025)|3.2.0|3.0.2|4.0.2|3.1.2|3.1.1|3.2.0|3.1.0|1.2.0|1.0.0|1.0.0|Annex 3 Am82/PANS-MET first edition*<br>(27 Nov 2025*)
+[2025-2](https://schemas.wmo.int/iwxxm/2025-2RC2/)<br>(19 Nov 2025)|3.2.0|3.0.2|4.0.2|3.1.2|3.1.1|3.2.0|3.1.0|1.2.0|1.0.0|1.0.0|Annex 3 Am82/PANS-MET first edition<br>(27 Nov 2025)
 
 (#) Release Candidates (RC) are published for review and approval purposes.  They are **NOT** for operational use.<br>
-(*) METP/5 endorsed proposals of changes to Annex 3 and first edition of PANS-MET has been delayed and is expected to be published in Amendment 82 and applicable in Nov 2025.
+(*) A decision had been made in ICAO METP WG-MIE that, following the official release of version 2025-2 in November 2025, only versions 2023-1 and later should be exchanged operationally
