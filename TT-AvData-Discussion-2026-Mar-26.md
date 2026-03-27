@@ -108,7 +108,7 @@ The Chair summarised key ICAO WG-MIE/13 decisions with relevance to this team.
 6. Choy to continue the development of schemas for AMOIS, AMFIS and HWIS and provide latest updates in WG-MIE/14.
 
 ## Next Meetings
-(TBI)
+Not until necessary.
 
 
 ## Invitees / Attendance
