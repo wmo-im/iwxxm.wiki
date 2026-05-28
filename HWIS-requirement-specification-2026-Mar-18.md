@@ -30,7 +30,7 @@ While it surely benefits interoperability by mandating a single format, it was r
 Trials should be used to determine the most suitable operational approach.
 
 ### Use of gridded data Vs polygon objects
-Grid and polygon are different ways of describing spatial distribution of a parameter of interest.  Grid works better with continuous parameters such as wind, temperature and turbulence in EDR while polygon works better with ranges and categories.  Having said that, it is possible for grid to carry categories and polygon to carry continuous parameters but operations will become trickier in these situations (e.g. how can one determine the boundary of category ‘1’ in a grid when interpolation does not make sense?).
+Grid and polygon are different ways of describing spatial distribution of a parameter of interest.  Grid works better with continuous parameters such as wind, temperature and turbulence in EDR while polygon works better with ranges and categories.  Having said that, it is possible for grid to carry categories but operations will become trickier (e.g. how can one determine the boundary of category ‘1’ in a grid when interpolation does not make sense?).
 
 End-user applications, including EFB systems, may prefer raw gridded data so that hazard thresholds can be applied according to aircraft type or operator requirements.
 
