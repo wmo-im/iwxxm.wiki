@@ -2,7 +2,9 @@ __NOTOC__
 This page is created to document all confirmed issues which may affect operational use of <b>approved</b> versions of IWXXM.  We hope this will not only facilitate the management of the lifecycle of these issues but raised the awareness of IWXXM users with a view to minimize the impact of incidents that cannot be prevented.  One should note that these confirmed issues will only be addressed in subsequent versions of IWXXM, and for practical reasons we will not fix issues in superseded or going to be replaced versions.
 
 === IWXXM 2025-2 ===
-(Nil so far)
+* Schematron rules are not firing:
+** METAR_SPECI.AerodromeSurfaceWind-2 and Common.AerodromeSurfaceWindForecast-1 ([https://github.com/wmo-im/iwxxm/issues/384 #384])
+** IWXXM.nilReasonCheckLegacy and IWXXM.nilReasonCheck ([https://github.com/wmo-im/iwxxm/issues/385 #385])
 
 === IWXXM 2023-1 ===
 * Documentation of iwxxm:WAFSJetStreamWindSymbol/iwxxm:windSpeed has left out the possible use of knot as unit of measure
