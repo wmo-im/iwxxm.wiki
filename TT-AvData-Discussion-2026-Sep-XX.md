@@ -7,7 +7,7 @@
       * Addition of a new abbreviated heading for exchange of QVA over AFS [#387](https://github.com/wmo-im/iwxxm/issues/387)
       * Schematron rules IWXXM.nilReasonCheckLegacy and IWXXM.nilReasonCheck are not firing [#385](https://github.com/wmo-im/iwxxm/issues/385)
       * Schematron rules METAR_SPECI.AerodromeSurfaceWind-2 and Common.AerodromeSurfaceWindForecast-1 are addressing non-existing attribute [#384](https://github.com/wmo-im/iwxxm/issues/384)
-   * Proposed changes in Amendment 83 to ICAO Annex 3 and Amendment 1 to PANS-MET
+   * Proposed changes in Amendment 83 to ICAO Annex 3 and Amendment 1 to PANS-MET (See [requirement analysis](https://github.com/wmo-im/iwxxm/wiki/RA-2026_01))
 2. Outcome of ICAO WG-MIE/14
    * Creation of namespaces for individual package - Pending development of technical solution by TT-AvData
    * Operational (i.e. transport related) metadata requirements for SWIM exchange patterns especially AMQP
