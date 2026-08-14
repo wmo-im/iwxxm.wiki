@@ -10,4 +10,4 @@ Readers are reminded that the requests indicated on this page may be incomplete 
    * [Proposals approved by ICAO METP](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01) (First created on 21 Jul 2021)
    * [Proposals authorized by ICAO Commission for comments](https://github.com/wmo-im/iwxxm/wiki/RA-2021_01-rev1) (First created on 19 Feb 2023)
 * Annex 3 Am83 and PANS-MET Am1
-   * [Proposals authorized by ICAO Commission for comments]() (First created on 15 Aug 2026)
+   * [Proposals authorized by ICAO Commission for comments](https://github.com/wmo-im/iwxxm/wiki/RA-2026_01) (First created on 15 Aug 2026)
