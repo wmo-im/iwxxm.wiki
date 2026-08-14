@@ -3,7 +3,7 @@
 
 ## Agenda
 1. Follow up items
-   * IWXXM 2025-2 post-publication feedback:
+   * Proposed changes to IWXXM 2025-2 (see [PR #388](https://github.com/wmo-im/iwxxm/pull/388)) regarding post-publication feedback:
       * Addition of a new abbreviated heading for exchange of QVA over AFS [#387](https://github.com/wmo-im/iwxxm/issues/387)
       * Schematron rules IWXXM.nilReasonCheckLegacy and IWXXM.nilReasonCheck are not firing [#385](https://github.com/wmo-im/iwxxm/issues/385)
       * Schematron rules METAR_SPECI.AerodromeSurfaceWind-2 and Common.AerodromeSurfaceWindForecast-1 are addressing non-existing attribute [#384](https://github.com/wmo-im/iwxxm/issues/384)
