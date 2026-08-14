@@ -1,7 +1,7 @@
 ## Details
 2026-Sep-XX, 13:00-14:30 UTC, Microsoft Teams
 
-## Agenda
+## Agenda (DRAFT)
 1. Follow up items
    * Proposed changes to IWXXM 2025-2 (see [PR #388](https://github.com/wmo-im/iwxxm/pull/388)) regarding post-publication feedback:
       * Addition of a new abbreviated heading for exchange of QVA over AFS [#387](https://github.com/wmo-im/iwxxm/issues/387)
@@ -17,7 +17,7 @@
    * For AMOIS we are handling the relationship between "information representative of a certain coverage" and "contributing observations which information is being inferred from".  Introduction of TSML and OM&S concepts
 
 
-## Notes (DRAFT)
+## Notes
 
 
 
