@@ -1,5 +1,5 @@
 ## Details
-2026-Sep-XX, 13:00-14:30 UTC, Microsoft Teams
+2026-Sep-14, 13:00-14:30 UTC, Microsoft Teams
 
 ## Agenda (DRAFT)
 1. Follow up items
